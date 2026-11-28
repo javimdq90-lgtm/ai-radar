@@ -226,43 +226,6 @@
    }
   }
  },
- "169aca9d9c2a": {
-  "storyId": "169aca9d9c2a",
-  "itemIds": [
-   "169aca9d9c2a"
-  ],
-  "writtenAt": "2026-10-29T21:52:45.052Z",
-  "headline": "Microsoft offers voluntary buyouts to about 60,000 employees in four countries",
-  "dek": "Microsoft is offering voluntary exit packages to roughly 60,000 staff in the US, UK, Canada and India, far beyond an earlier 9,000-person retirement offer, as it protects AI infrastructure spending.",
-  "keyPoints": [
-   "Microsoft is offering voluntary buyouts to about 60,000 employees across the US, UK, Canada and India, roughly a quarter of its workforce, according to The Verge.",
-   "Eligible employees have until December to decide. Even a 5 percent acceptance rate would mean about 3,000 departures.",
-   "Headcount fell to about 223,000 as of June 30, from 228,000 in 2025, the first year-over-year decline in a decade.",
-   "The offer reportedly mirrors regular severance: cash based on tenure, accelerated stock vesting, subsidized health coverage and career services.",
-   "The offer follows a layoff of 4,800 employees months ago, hitting Xbox and commercial sales most, with rumors of more cuts in November and January."
-  ],
-  "context": "Microsoft has run layoffs regularly for a decade, but they now come every few months while the company spends heavily on AI infrastructure. CEO Satya Nadella said almost two years ago that total people costs would fall while GPUs per researcher rose. The buyout is the clearest sign yet of how that plays out in headcount.",
-  "whatsNext": "Employees have until December to decide, and the uptake will likely inform the size of the next round of layoffs, which are rumored for November and January.",
-  "article": {
-   "whatHappened": [
-    "Microsoft is offering voluntary buyouts to around 60,000 employees across the US, UK, Canada and India, The Verge reports. It is the first time the company has made such an offer to so many people. It expands on a retirement offer earlier this year that was limited to about 9,000 employees.",
-    "According to The Verge, the effort is meant to let Microsoft lower operating costs and headcount without reducing investment in AI infrastructure. Sources familiar told the outlet the terms are practically the same as regular severance: cash based on time at the company, accelerated stock vesting, some additional subsidized health coverage and several months of career services.",
-    "Eligible employees have until December to decide. More than 30 percent of the 9,000 staff offered the earlier retirement deal accepted it, but the uptake this time is expected to be far lower, The Verge says. Even 5 percent would be 3,000 people."
-   ],
-   "whyItMatters": [
-    "The buyout comes after a run of cuts. Microsoft laid off 4,800 employees just months ago, with Xbox and commercial sales hit hardest, and cut 4 percent of its workforce in July last year. Its headcount was about 223,000 as of June 30, 5,000 fewer than the 228,000 it employed in 2025, the first annual drop in a decade.",
-    "The Verge ties the move to Nadella's remarks on a podcast almost two years ago: \"Our total people costs will go down, our cost per head will go up, and my GPU per researcher will go up.\" In practice, that means fewer staff, higher pay and more AI tools for those who remain.",
-    "Some see the cuts as overdue. Merill Fernando, a former Microsoft Entra product manager, says the company has \"lots of small orgs\" and \"layers on layers.\" The Verge also frames a cultural question: whether Nadella can reshape Microsoft for AI without undoing the empathy-centered culture that defined his tenure."
-   ],
-   "whatToWatch": [
-    "The December deadline means the number of acceptances will not be known for a while. The Verge expects that figure to inform the size of Microsoft's next round of layoffs, which it says are rumored for November and January."
-   ],
-   "pullQuote": {
-    "text": "Our total people costs will go down, our cost per head will go up, and my GPU per researcher will go up,",
-    "by": "Satya Nadella, Microsoft CEO"
-   }
-  }
- },
  "169eafdcd04a": {
   "storyId": "169eafdcd04a",
   "itemIds": [
@@ -747,37 +710,6 @@
    ],
    "whatToWatch": [
     "The key test is scrutiny from physicists and mathematicians outside OpenAI. Reaction from lattice field theory specialists, and any preprint or peer review of the proof, will indicate how significant the result is and how much GPT-6 Astra contributed."
-   ]
-  }
- },
- "4db20898e948": {
-  "storyId": "4db20898e948",
-  "itemIds": [
-   "4db20898e948"
-  ],
-  "writtenAt": "2026-10-29T21:52:22.147Z",
-  "headline": "OpenAI-backed Thrive Holdings agrees to acquire ADT in $15.3 billion deal",
-  "dek": "Thrive Holdings, the Thrive Capital spinout with OpenAI as partner and investor, will pay $10 per share, about $7.6 billion in equity, for the home security company ADT.",
-  "keyPoints": [
-   "Thrive Holdings is paying $10 per share for ADT, about $7.6 billion in equity; ADT puts the total enterprise value at $15.3 billion.",
-   "Thrive Holdings, a spinout of Thrive Capital, says it holds over 75 companies and aims to hold them long-term while revitalizing them with AI.",
-   "OpenAI is both partner and investor, supplying AI models, technology and forward-deployed engineers to Thrive's companies.",
-   "Neither company named specific AI security products; the press release says ADT will form the foundation of Thrive Holdings' smart home security business."
-  ],
-  "context": "Thrive Holdings is a private equity-style spinout from Josh Kushner's Thrive Capital, built around buying established businesses and applying AI to them. The ADT deal puts that approach into a large consumer-facing market where Apple and Amazon have recently launched AI-linked smart home and security products.",
-  "article": {
-   "whatHappened": [
-    "Thrive Holdings has agreed to acquire the physical security company ADT for $10 per share, which works out to about $7.6 billion in equity, the companies announced on Thursday. ADT said the total enterprise value of the deal, including more than equity, is $15.3 billion.",
-    "Thrive Holdings is the private equity spinout of Thrive Capital, the venture firm led by Josh Kushner. OpenAI is both a partner and an investor in it. Thrive Holdings says its mission is to hold companies long-term and revitalize them with AI, and that it currently holds over 75 companies.",
-    "As a partner, OpenAI supplies AI models and technology to Thrive's companies, along with people known as forward-deployed engineers. Neither ADT nor Thrive said which AI-powered security products they plan to release, though they indicated the plan is to invest and launch new ones. The press release said ADT will form the foundation of Thrive Holdings' smart home security business."
-   ],
-   "whyItMatters": [
-    "The deal is a large test of Thrive Holdings' model of buying established companies and applying AI to improve them. ADT is a well-known name in home security, a business built on installed hardware, monitoring and customer relationships rather than software alone.",
-    "The timing coincides with growing activity in AI-enabled physical security. TechCrunch notes that Apple recently entered the field with smart home and security products made with LG and Schneider Electric, and that Amazon updated its smart home line with new AI-powered cameras. Some startups are even offering AI robot dogs as roving security guards.",
-    "For OpenAI, the transaction is another route for its models and engineers to reach consumer products through a partner and investor rather than only through its own offerings. How much of that is realized at ADT is not yet clear from the announcement."
-   ],
-   "whatToWatch": [
-    "The companies have not said what products will result or on what timeline. The details of the AI offerings, and how OpenAI's engineers are deployed at ADT, will show whether the deal changes the product or mainly the ownership."
    ]
   }
  },
@@ -2466,6 +2398,41 @@
    "pullQuote": {
     "text": "It’s too early to say much about the proof itself—mathematicians are still in the process of digesting it.",
     "by": "Ars Technica"
+   }
+  }
+ },
+ "da0dc6110f11": {
+  "storyId": "da0dc6110f11",
+  "itemIds": [
+   "da0dc6110f11"
+  ],
+  "writtenAt": "2026-11-28T22:51:05.756Z",
+  "headline": "OpenAI countersues Apple, alleging it pressured vendors and stole trade secrets",
+  "dek": "OpenAI's countersuit says Apple unlawfully pressured vendors and restricted engineers as OpenAI entered hardware, answering Apple's summer suit over alleged trade secret theft; Apple calls it a distraction.",
+  "keyPoints": [
+   "OpenAI filed a countersuit alleging Apple unlawfully pressured vendors not to work with it and used expansive employment restraints to limit its access to engineers, per Bloomberg.",
+   "The suit also accuses Apple of stealing OpenAI's trade secrets, according to the coverage.",
+   "Apple told the Financial Times the countersuit is 'a transparent attempt to distract' and says OpenAI was already ordered to stop using Apple's confidential information.",
+   "Apple's earlier suit alleges OpenAI leaders, including hardware chief Tang Tan, asked job candidates to bring Apple components to interviews and coached them on evading security."
+  ],
+  "context": "Apple and OpenAI partnered in 2024 to integrate ChatGPT with Siri, so the dueling suits mark a sharp reversal. The fight centers on OpenAI's push into consumer hardware, where it would compete with Apple's core business and draw on the same pool of engineers and suppliers.",
+  "article": {
+   "whatHappened": [
+    "OpenAI has filed a countersuit against Apple, accusing the iPhone maker of unlawfully pressuring vendors and restricting engineers' movement. The filing comes after Apple sued OpenAI earlier this summer, alleging the AI company had stolen trade secrets.",
+    "According to Bloomberg, the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded by pressuring vendors not to work with OpenAI and by using expansive employment restraints to limit its access to talented engineers. The suit also accuses Apple of stealing OpenAI's trade secrets.",
+    "Apple rejected the filing in a statement to the Financial Times, calling it a transparent attempt to distract from its own lawsuit. Apple said OpenAI has already been ordered to stop using Apple's confidential information."
+   ],
+   "whyItMatters": [
+    "Apple's original allegations were specific: it said OpenAI leaders, including Chief Hardware Officer Tang Tan, asked candidates to bring Apple hardware components to their job interviews and coached them on how to evade security procedures. OpenAI responded that it has no interest in other companies' trade secrets.",
+    "The two companies partnered in 2024 to bring ChatGPT into Apple's Siri, so the litigation marks a notable souring of the relationship. The countersuit reframes the dispute: instead of only defending against a trade secret claim, OpenAI is accusing Apple of using its market position and employment practices to block a new competitor.",
+    "The coverage does not detail the evidence behind either side's claims, and the allegations have not been tested in court. Apple's reference to an order against OpenAI suggests the case has already produced at least some court action."
+   ],
+   "whatToWatch": [
+    "The coverage does not give dates for hearings or rulings. Worth watching is how a court treats the vendor-pressure and employment-restraint claims, which are legally distinct from the trade secret allegations, and whether the existing order against OpenAI is expanded or challenged."
+   ],
+   "pullQuote": {
+    "text": "a transparent attempt to distract from the substance of Apple's lawsuit, in which OpenAI has already been ordered to stop using Apple's confidential information.",
+    "by": "Apple, in a statement to the Financial Times"
    }
   }
  },

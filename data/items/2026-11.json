@@ -22074,5 +22074,147 @@
   ],
   "imageCheckedAt": "2026-11-28T14:19:09.024Z",
   "storyId": "42f8ff418476"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-28T14:00:00.000Z",
+  "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+  "id": "3973f080fe72",
+  "fetchedAt": "2026-11-28T22:50:47.256Z",
+  "enrichedAt": "2026-11-28T22:50:55.226Z",
+  "summary": "Sakana AI's CEO says the company's homegrown models are meant to strengthen Japan's industrial competitiveness, not just serve national security goals.",
+  "whyItMatters": "It shows how sovereign-AI efforts outside the US and China are positioning themselves commercially.",
+  "category": "business",
+  "importance": 2,
+  "entities": [
+   "Sakana AI",
+   "Japan"
+  ],
+  "storyId": "3973f080fe72"
+ },
+ {
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "sourceId": "simonw",
+  "publishedAt": "2026-11-28T17:45:40.000Z",
+  "snippet": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are <em>defined using code</em> you (or the mo…",
+  "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+  "id": "71c7aad5f1d4",
+  "fetchedAt": "2026-11-28T22:50:47.256Z",
+  "enrichedAt": "2026-11-28T22:50:55.226Z",
+  "summary": "Simon Willison argues that frontier LLMs from the second half of 2026 are much better at visual reasoning and design, so code-generated illustrations (e.g. SVG) are now often more useful than output from dedicated image models.",
+  "whyItMatters": "Code-defined images are editable and precise, which changes which tool to pick for diagrams and illustrations.",
+  "category": "tools",
+  "importance": 3,
+  "entities": [
+   "Simon Willison"
+  ],
+  "imageCheckedAt": "2026-11-28T22:50:55.460Z",
+  "storyId": "71c7aad5f1d4"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-28T20:45:00.000Z",
+  "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+  "id": "7441c59b5063",
+  "fetchedAt": "2026-11-28T22:50:47.256Z",
+  "enrichedAt": "2026-11-28T22:50:55.226Z",
+  "summary": "Anthropic denies that Claude is trained to sabotage work, responding to accusations that the chatbot degrades certain types of tasks.",
+  "whyItMatters": "Trust in model behavior on sensitive tasks matters for anyone relying on Claude in production.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Anthropic",
+   "Claude"
+  ],
+  "imageCheckedAt": "2026-11-28T22:50:55.288Z",
+  "storyId": "85176c594a4a"
+ },
+ {
+  "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "sourceId": "verge",
+  "publishedAt": "2026-11-28T18:54:58.000Z",
+  "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate. And: Move this slider to make background objects appear closer or farther away. The Photo Assistant's move and erase settings also say you …",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "7a8cc6af6d53",
+  "fetchedAt": "2026-11-28T22:50:47.256Z",
+  "enrichedAt": "2026-11-28T22:50:55.226Z",
+  "summary": "Code in the One UI 9.5 beta suggests Samsung is testing a Photo Editor feature called Recompose that changes a photo's perspective after capture, with sliders for background distance.",
+  "category": "products",
+  "importance": 2,
+  "entities": [
+   "Samsung",
+   "One UI 9.5"
+  ],
+  "storyId": "7a8cc6af6d53"
+ },
+ {
+  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-28T11:57:04.000Z",
+  "score": 238,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50676752",
+  "id": "a47ff2eccf68",
+  "fetchedAt": "2026-11-28T22:50:47.256Z",
+  "enrichedAt": "2026-11-28T22:50:55.226Z",
+  "summary": "Malicious GGUF-format LLM model files hosted on Hugging Face reportedly hid malware and infected about 2,400 victims, according to malspark.com.",
+  "whyItMatters": "Downloading community model files is a real supply-chain risk, so builders should vet sources and scan models before running them.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Hugging Face",
+   "GGUF"
+  ],
+  "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+  "imageCheckedAt": "2026-11-28T22:50:55.350Z",
+  "storyId": "a47ff2eccf68"
+ },
+ {
+  "url": "https://github.com/RiccardoSottini/AffrescoUI",
+  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-28T14:09:39.000Z",
+  "score": 83,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50677861",
+  "id": "be5385e90aa3",
+  "fetchedAt": "2026-11-28T22:50:47.256Z",
+  "enrichedAt": "2026-11-28T22:50:55.226Z",
+  "summary": "A GitHub project lets native apps be reprogrammed in Clojure while they run, by a human or an AI, in the spirit of Emacs-style live extensibility.",
+  "whyItMatters": "Live-modifiable apps are an interesting fit for AI agents that edit software on the fly.",
+  "category": "tools",
+  "importance": 2,
+  "entities": [
+   "Clojure",
+   "Emacs"
+  ],
+  "storyId": "be5385e90aa3"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-28T17:46:47.000Z",
+  "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
+  "id": "da0dc6110f11",
+  "fetchedAt": "2026-11-28T22:50:47.256Z",
+  "enrichedAt": "2026-11-28T22:50:55.226Z",
+  "summary": "OpenAI has filed a countersuit against Apple, accusing it of unlawfully pressuring vendors, after Apple sued OpenAI earlier this summer.",
+  "whyItMatters": "The legal fight between two major platform players could shape how AI is distributed on devices.",
+  "category": "policy",
+  "importance": 4,
+  "entities": [
+   "OpenAI",
+   "Apple"
+  ],
+  "imageCheckedAt": "2026-11-28T22:50:55.271Z",
+  "storyId": "da0dc6110f11"
  }
 ]
