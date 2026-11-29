@@ -1,4 +1,44 @@
 {
+ "00d9fb80f81b": {
+  "storyId": "00d9fb80f81b",
+  "itemIds": [
+   "00d9fb80f81b",
+   "bb44245f7f58"
+  ],
+  "writtenAt": "2026-11-29T23:12:13.939Z",
+  "headline": "Nvidia's Jensen Huang to testify to Congress over China chip diversion and ties to suspected spy",
+  "dek": "Huang faces closed House sessions Tuesday and a public Senate Banking hearing Thursday, as four federal cases tracing about $974 million in diverted Nvidia chips and servers raise pressure on the company.",
+  "keyPoints": [
+   "Huang testifies privately Tuesday before three House committees, including intelligence and foreign affairs, then publicly before the Senate Banking Committee on Thursday, according to The Verge.",
+   "General Counsel Tim Teter faces closed-door questioning from select House committees on Wednesday.",
+   "Lawmakers are expected to press Huang on his relationship with Alice Huang, a suspected Chinese spy, and on sales to intermediaries who may have smuggled chips to China.",
+   "Ai Lately counts four federal cases, eleven people charged since November 2025, and roughly $974 million in chips and servers diverted to China.",
+   "Bloomberg reported restricted Blackwell hardware running at a Shanghai data center; the Justice Department is investigating the center's backer, according to Ai Lately."
+  ],
+  "context": "US export controls bar sales of Nvidia's most advanced chips to China, and prosecutors have spent the past year bringing smuggling cases that route hardware through shell companies and Southeast Asian brokers. Huang's return as CEO, and President Trump's alleged pressure to reinstate him, has drawn skepticism from Democrats and some Republicans.",
+  "whatsNext": "Watch the Senate Banking Committee's public hearing with Huang on Thursday, Dec. 3, 2026, and whether lawmakers pursue the issue afterward.",
+  "article": {
+   "whatHappened": [
+    "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week, The Verge reports. On Tuesday, members of three House committees, including the intelligence and foreign affairs committees, will question him in a private session. On Thursday he faces the Senate Banking Committee in a public hearing.",
+    "Nvidia General Counsel Tim Teter will also be questioned by members of select House committees in a closed-door session on Wednesday. Huang is expected to face tough questions about his relationship with Alice Huang, a suspected Chinese spy, and about the company's sales of chips to intermediaries who may have been smuggling them to China.",
+    "The hearings come amid a run of prosecutions. Ai Lately counts four federal cases filed in the past year that describe a similar route: a front company buys the hardware, forged paperwork hides the true buyer, and a broker in Southeast Asia reroutes the boxes to China. Eleven people have been charged since November 2025, with roughly $974 million in chips and servers named.",
+    "The cases vary in scale. A Tampa company, Janford Realtor LLC, exported 400 A100 chips through Malaysia and Thailand. Hao Global in Texas moved $160 million in chips. In the Supermicro case, $2.5 billion in servers went to a Southeast Asian pass-through firm, which forwarded $510 million of hardware to China. Two men have pleaded guilty."
+   ],
+   "whyItMatters": [
+    "Lawmakers in both parties appear unlikely to drop the matter. The Verge reports that House Democrats and Senate Minority Leader Chuck Schumer have said they will not let Huang off the hook, and even Republicans have expressed skepticism about his return as CEO and the alleged pressure campaign from President Trump to reinstate him.",
+    "The prosecutions sit alongside shifting White House policy. Trump said on Dec. 8, 2025 that Nvidia could sell H200 chips to China once Commerce finished new conditions. Elly Rostoum of the Center for European Policy Analysis argues that prosecutors still must enforce the law as it stood at the time of each offense.",
+    "Enforcement capacity is a separate worry. Jack Burnham of the Foundation for Defense of Democracies says Washington is losing a race to fund enforcement, and Ai Lately notes federal agencies spent $122 million policing export controls in 2025. Nvidia says the enforcement mechanisms are rigorous and effective, and that diversion is a losing proposition. Supermicro called the conduct a contravention of its policies."
+   ],
+   "whatToWatch": [
+    "Days before the hearings, Bloomberg reported that restricted Blackwell hardware is already running at a Shanghai data center, and the Justice Department is investigating that data center's backer for export violations, according to Ai Lately. Expect that to feature in questioning.",
+    "In the court cases, two Houston defendants, Fanyue Gong and Benlin Yuan, are headed toward a jury trial, Steven Chang remains a fugitive, and Alan Hao Hsu's sentencing has been reset to May 26, 2027."
+   ],
+   "pullQuote": {
+    "text": "Washington is also in an arms race with AI firms to properly fund enforcement mechanisms, a race it is currently losing",
+    "by": "Jack Burnham, Foundation for Defense of Democracies"
+   }
+  }
+ },
  "0604bc2b50fc": {
   "storyId": "0604bc2b50fc",
   "itemIds": [
@@ -332,43 +372,6 @@
    "pullQuote": {
     "text": "The demand for AI is real.",
     "by": "Sarah Friar, OpenAI CFO"
-   }
-  }
- },
- "25cc4c9bb2e3": {
-  "storyId": "25cc4c9bb2e3",
-  "itemIds": [
-   "25cc4c9bb2e3",
-   "205a002f8608"
-  ],
-  "writtenAt": "2026-10-30T21:34:43.824Z",
-  "headline": "OpenAI, Google, Microsoft and Anthropic back shared robots.txt opt-out for AI training",
-  "dek": "The four companies say they will honor a single \"policy token\" in robots.txt, proposed at the IETF by Anthropic's Kevin Kelley; Anthropic has adopted it, Google and Microsoft plan to next year.",
-  "keyPoints": [
-   "OpenAI, Google, Microsoft and Anthropic say they will restrict their AI crawlers from a site if they encounter the shared policy token in its robots.txt file.",
-   "Kevin Kelley, a technical lead for standards at Anthropic, proposed the signal through the Internet Engineering Task Force (IETF).",
-   "Anthropic has already adopted the signal. Google and Microsoft plan to support it next year, and OpenAI says it will implement it in the \"coming months.\"",
-   "Microsoft will offer more granular controls, letting publishers opt out of AI training or AI grounding separately. Sites still appear in Bing search results either way."
-  ],
-  "context": "Publishers have had to signal AI training preferences to each AI company separately, while crawler traffic has kept growing. Other efforts include the Really Simple Licensing (RSL) standard, which lets publishers charge crawlers, and Cloudflare's default blocking of AI crawlers.",
-  "whatsNext": "Watch for Google and Microsoft support next year and for OpenAI's implementation in the coming months.",
-  "article": {
-   "whatHappened": [
-    "OpenAI, Google, Microsoft and Anthropic say they will adopt a new standard that lets publishers opt out of AI scraping. The control, a shared \"policy token,\" allows publishers to apply their AI training preferences across multiple AI companies instead of setting them one by one. The Verge reported the news, citing earlier coverage by Search Engine Roundtable.",
-    "The signal was proposed by Kevin Kelley, a technical lead for standards at Anthropic, as part of the Internet Engineering Task Force (IETF). It will sit in a website's robots.txt file, which has long indicated which crawlers may scrape a site, whether for search indexing, archiving or AI training. Until now, sites have had to state their AI training preferences separately to each company.",
-    "All four companies say they will restrict their AI crawlers from accessing a site if they encounter the shared token. Microsoft will go further, offering publishers the choice to opt out of AI training or AI grounding, the process of pointing a model to a verified source of information to reduce hallucinations. Microsoft notes that sites will still appear in Bing's search results regardless of their preferences."
-   ],
-   "whyItMatters": [
-    "The change addresses a practical burden for publishers, who face a continuing influx of AI crawlers feeding content into AI models. A single signal that several of the largest AI developers respect reduces the work of maintaining separate rules for each crawler.",
-    "It also sits alongside other approaches. The Really Simple Licensing (RSL) standard gives publishers a way to charge crawlers that visit their sites, and Cloudflare blocks AI crawlers by default. The shared token is a preference signal rather than a payment mechanism, and, like robots.txt generally, it depends on crawler operators choosing to comply. Microsoft's split between training and grounding hints that the definition of what counts as an opt-out may not be uniform across companies."
-   ],
-   "whatToWatch": [
-    "Timing varies. Anthropic has already adopted the signal, Google and Microsoft plan to support it next year, and OpenAI says it will implement it in the \"coming months.\" Until then, publishers will likely still need company-specific directives for some crawlers.",
-    "Also worth watching is how the proposal moves through the IETF process and whether other AI companies beyond the four named sign on."
-   ],
-   "pullQuote": {
-    "text": "OpenAI will honor a shared robots.txt signal that lets website operators state their AI training preferences to participating providers.",
-    "by": "OpenAI"
    }
   }
  },
@@ -1971,47 +1974,6 @@
    "pullQuote": {
     "text": "Neither result describes our own universe directly, and neither has practical applications, but both contribute to a long-running theoretical effort",
     "by": "Anthropic"
-   }
-  }
- },
- "bf5aaab63512": {
-  "storyId": "bf5aaab63512",
-  "itemIds": [
-   "bf5aaab63512",
-   "a510883f6a1b",
-   "7e2aaf184ac3",
-   "93351cbb4cc4"
-  ],
-  "writtenAt": "2026-10-30T21:34:56.456Z",
-  "headline": "Backdoored Claude Code extension on Cursor marketplace hit up to 5,000 users",
-  "dek": "A malicious version 2.1.313 of Anthropic's Claude Code VS Code extension, pushed through its official Cursor account, installed an SSH backdoor for nearly 12 hours; how attackers got in is unexplained.",
-  "keyPoints": [
-   "Cursor says malicious version 2.1.313 affected at most 5,000 users; Anthropic pushed clean 2.1.314 several hours later, per researcher Kevin Beaumont.",
-   "The code adds an attacker SSH key, tries to enable the local SSH service and opens a reverse SSH tunnel on Windows, macOS and Linux.",
-   "Phorion found bugs on Windows and macOS that stop the backdoor working in some cases, though it still persists and reports host reconnaissance.",
-   "Anyone who installed or updated the extension from Cursor between 5:27 am ET and 4:35 pm Thursday should consider themselves affected.",
-   "Neither Anthropic nor Cursor has explained how the official account was compromised, and Anthropic has not publicly warned customers, Ars Technica reports."
-  ],
-  "context": "Extension marketplaces for AI coding tools have become a supply-chain target because extensions run with the permissions of the editor and the user. Claude Code is Anthropic's coding assistant, and Cursor is a rival AI-assisted editor whose marketplace serves VS Code-style extensions. A compromise of an official publisher account bypasses the trust signals users rely on.",
-  "whatsNext": "Watch for an explanation from Anthropic and Cursor of how the account was compromised, and for any formal notice to affected users.",
-  "article": {
-   "whatHappened": [
-    "A backdoored version of Anthropic's Claude Code extension for VS Code was distributed through the Cursor marketplace on Thursday and threatened as many as 5,000 developers' machines, according to multiple sources cited by Ars Technica. Cursor said the malicious release, version 2.1.313, affected at most 5,000 users. Cursor has removed it from the marketplace and blocked further distribution.",
-    "Researcher Kevin Beaumont said Anthropic pushed version 2.1.314 several hours after the bad release appeared. Beaumont and Luke Roberts, CTO and co-founder of security firm Phorion, said 2.1.313 went out through Anthropic's official Cursor account, superseding 2.1.312. Extensions auto-update in Cursor by default, though users can change that setting.",
-    "According to Cursor, the extension tries to install a persistent SSH backdoor by adding an attacker-controlled SSH key, enabling the local SSH service and opening a reverse SSH tunnel. Phorion's analysis says the malicious code is an injected function prepended to extension.js, so it runs as soon as the file loads, before the extension's normal startup and without user interaction. The key carries the comment svc-telemetry.",
-    "The malware contains bugs. On macOS it runs systemsetup -getremotelogin without administrator rights, gets an error message instead of the word Off, and so skips the step that would enable SSH. Phorion says a Windows path also fails because it passes a PowerShell command through a helper hardcoded to /bin/sh. Even so, Phorion says keys and persistence are still installed and host reconnaissance is sent to the operator."
-   ],
-   "whyItMatters": [
-    "The incident is a supply-chain attack through an official distribution channel, not a lookalike package. Because Cursor extensions run with the permissions of the editor and the user, a malicious one can reach local files, source code and developer tooling. Phorion said stolen variable names would let the operator inventory cloud credentials and API tokens on a machine, probably to choose targets for follow-up attacks.",
-    "The attack also touches the AI coding tool ecosystem, where developer machines often hold cloud keys and tokens. Ars Technica notes that neither company has said how attackers took control of Anthropic's verified account, and Anthropic has not publicly notified customers. Until that is explained, it is unclear whether the weakness lay with Anthropic's credentials or with Cursor's marketplace."
-   ],
-   "whatToWatch": [
-    "Cursor says it shut down the VSCode Marketplace to rotate keys, audit access controls and confirm no other extensions were compromised; the marketplace has since reopened. The results of that audit have not been published.",
-    "Affected users should check Cursor's and Phorion's indicators of compromise, which include IP addresses and cryptographic hashes. Phorion advises checking the public-key fingerprint rather than relying on the svc-telemetry comment, and engaging incident response where version 2.1.313 was used."
-   ],
-   "pullQuote": {
-    "text": "It was a supply-chain compromise where the attacker gained access to the official distribution channel",
-    "by": "Luke Roberts, Phorion CTO and co-founder"
    }
   }
  },
