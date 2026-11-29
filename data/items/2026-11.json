@@ -22216,5 +22216,25 @@
   ],
   "imageCheckedAt": "2026-11-28T22:50:55.271Z",
   "storyId": "da0dc6110f11"
+ },
+ {
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-29T10:46:31.000Z",
+  "score": 245,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50686688",
+  "id": "319c1a171324",
+  "fetchedAt": "2026-11-29T14:22:38.029Z",
+  "enrichedAt": "2026-11-29T14:22:41.183Z",
+  "summary": "A GitHub issue reports that using Google Antigravity's ACP with a \"custom-agent\" setup consumes roughly four times as much quota per token as expected. Details beyond the title are not provided.",
+  "whyItMatters": "Developers routing custom agents through Antigravity may burn through usage limits much faster than anticipated, so it's worth checking quota accounting.",
+  "category": "tools",
+  "importance": 2,
+  "entities": [
+   "Google",
+   "Antigravity"
+  ],
+  "storyId": "319c1a171324"
  }
 ]
