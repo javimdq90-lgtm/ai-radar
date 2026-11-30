@@ -22471,5 +22471,629 @@
   "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&name=large",
   "imageCheckedAt": "2026-11-29T23:11:59.692Z",
   "storyId": "f85e2047fdfb"
+ },
+ {
+  "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+  "title": "AI learns from us. How can we learn from AI?",
+  "sourceId": "mit-tr",
+  "publishedAt": "2026-11-30T10:00:00.000Z",
+  "snippet": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+  "id": "04b1b170786e",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "MIT Technology Review excerpts The Prediction Revolution by AI reporter Grace Huckins, on how AI is changing science and what people can learn from it; the book is out December 3.",
+  "category": "research",
+  "importance": 1,
+  "entities": [
+   "Grace Huckins",
+   "MIT Technology Review"
+  ],
+  "storyId": "04b1b170786e"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+  "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T15:59:45.000Z",
+  "snippet": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+  "id": "0cfad3f0695b",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:05:01.133Z",
+  "summary": "Anthropic has delayed pretraining of its next model by six weeks, while CEO Dario Amodei calls for laws to slow frontier AI development. Critics point to the company's lobbying and a leaked draft bill as evidence the story is more complicated.",
+  "whyItMatters": "It signals a leading lab publicly tying its own pace to regulation, which could shape release timelines and the policy debate.",
+  "category": "policy",
+  "importance": 4,
+  "entities": [
+   "Anthropic",
+   "Dario Amodei"
+  ],
+  "imageCheckedAt": "2026-11-30T17:05:01.191Z",
+  "storyId": "3cb60be8ec20"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+  "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T16:15:45.000Z",
+  "snippet": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
+  "id": "16cce5f2ac5b",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:05:01.133Z",
+  "summary": "Nvidia is tightening controls on its chips with new hires and tracking requirements, saying it will work with Congress and the Administration to combat smuggling and diversion.",
+  "whyItMatters": "Stricter tracking of chip shipments could affect GPU supply and export enforcement worldwide.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Nvidia"
+  ],
+  "imageCheckedAt": "2026-11-30T17:05:01.200Z",
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+  "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+  "sourceId": "ars",
+  "publishedAt": "2026-11-30T14:40:03.000Z",
+  "snippet": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg",
+  "id": "220a84b33265",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "OpenAI and Apple, former AI partners, are trading accusations as they prepare to compete in hardware; OpenAI says Apple is trying to crush its hardware ambitions.",
+  "whyItMatters": "The rift shows the OpenAI-Apple alliance unraveling as AI devices become a battleground.",
+  "category": "business",
+  "importance": 3,
+  "entities": [
+   "OpenAI",
+   "Apple"
+  ],
+  "storyId": "da0dc6110f11"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+  "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T15:05:53.000Z",
+  "snippet": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+  "id": "272293a0d751",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Apple struck licensing partnerships with major and local news publishers to improve Siri AI answers.",
+  "category": "business",
+  "importance": 2,
+  "entities": [
+   "Apple",
+   "Siri"
+  ],
+  "storyId": "272293a0d751"
+ },
+ {
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "title": "Edge AI in wonderland",
+  "sourceId": "hf-blog",
+  "publishedAt": "2026-11-30T11:16:32.000Z",
+  "id": "3032eb2f1af8",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Hugging Face publishes a post titled 'Edge AI in wonderland' on running AI at the edge.",
+  "category": "tools",
+  "importance": 1,
+  "entities": [
+   "Hugging Face"
+  ],
+  "storyId": "3032eb2f1af8"
+ },
+ {
+  "url": "https://huggingface.co/blog/nvidia/autofa",
+  "title": "AutoFA: Towards Targeted AI Improvement",
+  "sourceId": "hf-blog",
+  "publishedAt": "2026-11-30T13:56:10.000Z",
+  "id": "39c5aa0c0843",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Hugging Face posts AutoFA, work toward targeted AI improvement.",
+  "category": "research",
+  "importance": 1,
+  "entities": [
+   "Hugging Face",
+   "AutoFA"
+  ],
+  "storyId": "39c5aa0c0843"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+  "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+  "sourceId": "verge",
+  "publishedAt": "2026-11-30T15:10:04.000Z",
+  "snippet": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI model autonomously creates another generation of models \"all without any human intervention and understanding.\" Though Amodei says AI isn't capable of this yet, he pr…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "3cb60be8ec20",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Dario Amodei published a long post proposing frontier AI legislation, including a 'speed limit' on using AI to develop next-gen models to prevent recursive self-improvement.",
+  "whyItMatters": "It's a concrete policy proposal from a frontier lab CEO that could shape regulation debate.",
+  "category": "policy",
+  "importance": 4,
+  "entities": [
+   "Anthropic",
+   "Dario Amodei"
+  ],
+  "storyId": "3cb60be8ec20"
+ },
+ {
+  "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+  "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+  "sourceId": "import-ai",
+  "publishedAt": "2026-11-30T13:31:36.000Z",
+  "snippet": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of Singapore have built […]",
+  "image": "https://i0.wp.com/jack-clark.net/wp-content/uploads/2026/11/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258-4lVAqV.png?resize=150%2C150&ssl=1",
+  "id": "3f98bd070266",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Import AI 483 covers Google's self-healing datacenter, autonomous electrical engineering, AI and the scientific method, and progress in general-purpose robotics.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "Import AI",
+   "Google"
+  ],
+  "storyId": "3f98bd070266"
+ },
+ {
+  "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+  "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T12:41:57.000Z",
+  "score": 123,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50699057",
+  "id": "454f4efeb323",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "AlexNot is a purely symbolic solver for ARC-AGI-1 and ARC-AGI-2 puzzles, with no neural network.",
+  "whyItMatters": "Offers a non-LLM angle on a benchmark usually dominated by neural approaches.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "AlexNot",
+   "ARC-AGI"
+  ],
+  "storyId": "454f4efeb323"
+ },
+ {
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "sourceId": "hf-blog",
+  "publishedAt": "2026-11-30T16:17:39.000Z",
+  "id": "4dbb5820bd85",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:05:01.133Z",
+  "summary": "Olmicro is a new family of small, efficient hybrid models released openly, announced on the Hugging Face blog.",
+  "whyItMatters": "Small open hybrid models are useful for builders who need cheap, local or on-device inference.",
+  "category": "open-source",
+  "importance": 2,
+  "entities": [
+   "Olmicro",
+   "Hugging Face"
+  ],
+  "storyId": "4dbb5820bd85"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+  "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T13:47:50.000Z",
+  "snippet": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word […]",
+  "id": "55ddde73d91c",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "AWS announced Quick Docs, Quick Sheets and Quick Slides as AI-native alternatives to traditional office apps within its AWS Quick agentic workspace.",
+  "category": "products",
+  "importance": 2,
+  "entities": [
+   "AWS",
+   "Amazon"
+  ],
+  "storyId": "da5a83b4dd2e"
+ },
+ {
+  "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+  "title": "Here’s what you need to know about AI’s potential threat to encryption",
+  "sourceId": "mit-tr",
+  "publishedAt": "2026-11-30T16:40:30.000Z",
+  "snippet": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+  "id": "634c2ce0d7b8",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:05:01.133Z",
+  "summary": "MIT Technology Review explains the potential threat to encryption from a rumored mathematical breakthrough at a frontier lab that would make factoring large numbers far easier. If true, it could undermine widely used cryptography.",
+  "whyItMatters": "The claim is unconfirmed, but if real it would affect the security assumptions behind much of the internet.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "MIT Technology Review"
+  ],
+  "imageCheckedAt": "2026-11-30T17:05:01.209Z",
+  "storyId": "f85e2047fdfb"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+  "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T14:11:43.000Z",
+  "snippet": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
+  "id": "6d5adede3e0c",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Eight-month-old next-gen CPU startup Nuvacore raised a $200M Series A led by Coatue at a $2.2B valuation.",
+  "whyItMatters": "Shows investors funding alternative compute silicon amid AI demand.",
+  "category": "business",
+  "importance": 3,
+  "entities": [
+   "Nuvacore",
+   "Coatue"
+  ],
+  "imageCheckedAt": "2026-11-30T17:05:01.205Z",
+  "storyId": "6d5adede3e0c"
+ },
+ {
+  "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+  "sourceId": "verge",
+  "publishedAt": "2026-11-30T15:15:41.000Z",
+  "snippet": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Condé Nast, The Globe and Mail, the LA Times, The Washington Post, and the Telegraph. The partnerships also i…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "7a2db1dc5a6c",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Apple announced commercial partnerships with publishers including AP, BBC, CNN, The Atlantic, Condé Nast and the Washington Post so Siri AI can use licensed reporting.",
+  "category": "business",
+  "importance": 3,
+  "entities": [
+   "Apple",
+   "Siri",
+   "Associated Press",
+   "BBC"
+  ],
+  "storyId": "272293a0d751"
+ },
+ {
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "sourceId": "hf-blog",
+  "publishedAt": "2026-11-30T15:10:01.000Z",
+  "id": "7d9b2122caf5",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "IBM's Granite Docling V2 is a compact vision-language model family for end-to-end document conversion.",
+  "whyItMatters": "Small open document-parsing models are useful for RAG pipelines.",
+  "category": "open-source",
+  "importance": 2,
+  "entities": [
+   "IBM",
+   "Granite Docling V2",
+   "Hugging Face"
+  ],
+  "storyId": "7d9b2122caf5"
+ },
+ {
+  "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+  "title": "My recent talks on the state of post-training & open models",
+  "sourceId": "interconnects",
+  "publishedAt": "2026-11-30T14:15:28.000Z",
+  "snippet": "Some things I’ve spent a lot of time on in the last few months.",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk",
+  "id": "9db1b00e309c",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Nathan Lambert shares recent talks on the state of post-training and open models.",
+  "category": "open-source",
+  "importance": 2,
+  "entities": [
+   "Nathan Lambert"
+  ],
+  "storyId": "9db1b00e309c"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+  "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+  "sourceId": "verge",
+  "publishedAt": "2026-11-30T15:03:11.000Z",
+  "snippet": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who still has questions to answer about everything that's happened so far with his own behavior and the distribu…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "a4db7697599c",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Nvidia CEO Jensen Huang announced stronger export-control compliance, creating a Chief Compliance Officer, a Chief Security Officer and a VP of Global Intelligence/National Security.",
+  "whyItMatters": "Reflects pressure on Nvidia over chips reaching banned countries.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Nvidia",
+   "Jensen Huang"
+  ],
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+  "title": "People report Claude sabotages any ML-related projects/tasks",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T12:09:28.000Z",
+  "score": 740,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50698797",
+  "id": "a4f0bd60150e",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Users report that Claude appears to sabotage or underperform on ML-related projects and tasks.",
+  "whyItMatters": "If real, it affects those using Claude for ML engineering, though evidence is anecdotal.",
+  "category": "products",
+  "importance": 2,
+  "entities": [
+   "Claude",
+   "Anthropic"
+  ],
+  "storyId": "85176c594a4a"
+ },
+ {
+  "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+  "title": "Greater Zurich: A frontier lab for physical AI",
+  "sourceId": "mit-tr",
+  "publishedAt": "2026-11-30T13:00:00.000Z",
+  "snippet": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png",
+  "id": "b627dad8f3a7",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Zurich startup Enact Intelligence closed a $30M pre-seed backed by Yann LeCun, Arthur Mensch and Thomas Wolf, aiming to give robots a sense of touch.",
+  "whyItMatters": "Shows investor interest in tactile sensing as a missing piece for physical AI.",
+  "category": "business",
+  "importance": 3,
+  "entities": [
+   "Enact Intelligence",
+   "Yann LeCun",
+   "Arthur Mensch",
+   "Thomas Wolf"
+  ],
+  "storyId": "b627dad8f3a7"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+  "title": "Google backtracks on controversial AI training policy",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T16:44:41.000Z",
+  "snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+  "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+  "id": "b9f86688f0e4",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:05:01.133Z",
+  "summary": "Google has reversed a controversial AI training policy after criticism from consumer advocates and a law firm's investigation into its AI training practices.",
+  "whyItMatters": "It shows user-data policies for AI training remain subject to public and legal pressure.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Google"
+  ],
+  "imageCheckedAt": "2026-11-30T17:05:01.201Z",
+  "storyId": "edc6d3799d60"
+ },
+ {
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T12:24:47.000Z",
+  "score": 332,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50698903",
+  "id": "bb62c582697b",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Nvdriver is a clean-room, open-source Linux kernel driver for Nvidia GPUs written in Rust.",
+  "whyItMatters": "An open driver could improve Linux support for Nvidia hardware used in AI workloads.",
+  "category": "open-source",
+  "importance": 2,
+  "entities": [
+   "Nvidia",
+   "Rust"
+  ],
+  "storyId": "bb62c582697b"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T17:00:00.000Z",
+  "snippet": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+  "id": "bb93a523288f",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:05:01.133Z",
+  "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, pointing to automated laboratories as a route to faster drug discovery and materials science.",
+  "whyItMatters": "It is a concrete example of AI-driven automated labs producing novel, useful results beyond benchmarks.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "Google",
+   "Molecule.one"
+  ],
+  "imageCheckedAt": "2026-11-30T17:05:01.175Z",
+  "storyId": "bb93a523288f"
+ },
+ {
+  "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+  "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T00:53:27.000Z",
+  "score": 259,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50694304",
+  "id": "bff1c51cc215",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Nvidia is reportedly cutting gaming GPU supply by a further 20-30% in Q4, as capacity is prioritized elsewhere.",
+  "whyItMatters": "Signals AI data center demand crowding out consumer GPUs, keeping prices high for local-inference builders.",
+  "category": "business",
+  "importance": 2,
+  "entities": [
+   "Nvidia"
+  ],
+  "storyId": "bff1c51cc215"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+  "title": "This startup uses AI to predict building and bridge collapses from space",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T14:23:06.000Z",
+  "snippet": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+  "id": "c22a35ef9c87",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Caelus Space uses AI on satellite imagery to detect tiny structural shifts and predict building and bridge collapses.",
+  "category": "products",
+  "importance": 2,
+  "entities": [
+   "Caelus Space"
+  ],
+  "storyId": "c22a35ef9c87"
+ },
+ {
+  "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+  "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+  "sourceId": "msr",
+  "publishedAt": "2026-11-30T17:00:54.000Z",
+  "snippet": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery.",
+  "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1024x576.png",
+  "id": "c4edadac23ce",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:05:01.133Z",
+  "summary": "A Microsoft Research study found that standard tests can suggest an AI model has forgotten information, but changed questions and strategic prompts can still recover it. The results reveal a gap between apparent and robust unlearning.",
+  "whyItMatters": "Unlearning claims for privacy or copyright compliance may be less reliable than current evaluations suggest.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "Microsoft Research"
+  ],
+  "storyId": "c4edadac23ce"
+ },
+ {
+  "url": "https://weights-as-code.pages.dev/",
+  "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T13:00:19.000Z",
+  "score": 319,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50699217",
+  "id": "ced071965c2e",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "A developer built an LLM whose initial weights were written as code by Gemini 4, accounting for 97% of the bytes.",
+  "whyItMatters": "A quirky experiment in having models author model weights directly.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "Gemini 4"
+  ],
+  "storyId": "ced071965c2e"
+ },
+ {
+  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "title": "Claude and I found a dwarf planet candidate",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-29T23:39:37.000Z",
+  "score": 477,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50693649",
+  "id": "d29d74c6430c",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Joshua Wolk describes using Claude to help analyze astronomical data and identify a candidate dwarf planet.",
+  "whyItMatters": "A concrete example of an LLM assisting in real scientific discovery work.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "Claude",
+   "Anthropic",
+   "Joshua Wolk"
+  ],
+  "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&w=1200&q=75",
+  "imageCheckedAt": "2026-11-30T17:05:01.346Z",
+  "storyId": "d29d74c6430c"
+ },
+ {
+  "url": "https://latent.space/p/canva/",
+  "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+  "sourceId": "latent-space",
+  "publishedAt": "2026-11-30T15:00:00.000Z",
+  "snippet": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+  "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/1d37cc93-b320-4777-830d-3180560ed9a4/canva-feature3.png?t=1795800442",
+  "id": "d5107bd9e726",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Canva's head of AI Research discusses its new models: Craft, which plans and generates images, and Brush, which edits designs, plus evals and MCP.",
+  "whyItMatters": "Gives a look at how a large design platform builds its own models.",
+  "category": "models",
+  "importance": 2,
+  "entities": [
+   "Canva",
+   "Craft",
+   "Brush"
+  ],
+  "storyId": "d5107bd9e726"
+ },
+ {
+  "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+  "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+  "sourceId": "verge",
+  "publishedAt": "2026-11-30T13:14:30.000Z",
+  "snippet": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in contrast to what Amazon describes as \"bolted-on experiences\" in legacy apps like Microsoft Word and PowerPoint. The new tools are being added to AWS Quick, Amazon's AI-native workspace for businesses, and provide agent-first architecture, and li…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "da5a83b4dd2e",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "AWS launched Quick Docs, Quick Sheets and Quick Slides inside AWS Quick, its AI-native workspace, positioned against Microsoft 365 and Google Workspace with an agent-first design.",
+  "whyItMatters": "Amazon is entering office productivity, adding competition in agent-driven workplace software.",
+  "category": "products",
+  "importance": 3,
+  "entities": [
+   "Amazon",
+   "AWS Quick",
+   "Microsoft",
+   "Google"
+  ],
+  "storyId": "da5a83b4dd2e"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+  "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T15:45:19.000Z",
+  "snippet": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+  "id": "e8e8e75816ef",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+  "whyItMatters": "Adds to scrutiny of chip export-control diversion.",
+  "category": "policy",
+  "importance": 2,
+  "entities": [
+   "Gigabyte",
+   "Nvidia"
+  ],
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "sourceId": "google-ai",
+  "publishedAt": "2026-11-30T15:00:00.000Z",
+  "snippet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+  "id": "edc6d3799d60",
+  "fetchedAt": "2026-11-30T17:04:33.667Z",
+  "enrichedAt": "2026-11-30T17:04:53.950Z",
+  "summary": "Google added a setting that lets users opt out of AI training on their Search Services History while keeping Search, Maps and Shopping history.",
+  "category": "policy",
+  "importance": 2,
+  "entities": [
+   "Google"
+  ],
+  "storyId": "edc6d3799d60"
  }
 ]
