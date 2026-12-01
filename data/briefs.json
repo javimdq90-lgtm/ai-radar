@@ -616,42 +616,82 @@
    }
   }
  },
- "3cb60be8ec20": {
-  "storyId": "3cb60be8ec20",
+ "3f01dd2ef14a": {
+  "storyId": "3f01dd2ef14a",
   "itemIds": [
-   "3cb60be8ec20",
-   "0cfad3f0695b"
+   "3f01dd2ef14a"
   ],
-  "writtenAt": "2026-11-30T17:05:16.873Z",
-  "headline": "Anthropic delays next model pretraining and urges law imposing AI 'speed limit'",
-  "dek": "Dario Amodei says Anthropic will push back pretraining of its next model by at least six weeks and proposes legislation requiring a 60-to-90-day wait before frontier models are used to build successors.",
+  "writtenAt": "2026-12-01T07:47:40.443Z",
+  "headline": "Anthropic's Alpöge used Claude to help crack the Riemann hypothesis, MIT Tech Review reports",
+  "dek": "Anthropic mathematician Levent Alpöge used Claude to help solve the Riemann hypothesis, and Fields medalist Timothy Gowers says the question now is what comes next, with biology a widely floated target.",
   "keyPoints": [
-   "Amodei says Anthropic is delaying pretraining of its next model by at least six weeks, from November to January, and may extend the delay if security and alignment progress falls short.",
-   "He proposes a law requiring a 60-to-90-day wait before a frontier model is used to develop later generations, to prevent recursive self-improvement.",
-   "Anthropic will itself try a 14-day wait as an 'experiment'; more than 100 technical employees are being moved to alignment, security, monitoring and safeguards work.",
-   "Amodei also wants mandatory risk assessments, government or third-party testing, embedded evaluators, and government power to block models that pose unacceptable risk.",
-   "Charlie Bullock of LawAI says Anthropic's lobbying history suggests it wants to race to RSI with minimal oversight; TechCrunch cites a leaked draft bill backing limited intervention."
+   "Levent Alpöge, a mathematician at Anthropic, used Claude to help crack the Riemann hypothesis, described as perhaps the most famous unsolved problem in math.",
+   "Timothy Gowers, a 1998 Fields medalist at Cambridge, called it \"an amazing moment in the history of mathematics\" but said the line of ever-harder math problems may have reached its end.",
+   "Rumors say top AI labs may hold new math results that could break encryption; the coverage stresses this is a big \"if\" and unconfirmed.",
+   "Yann LeCun and Novartis CEO Vas Narasimhan doubt math-style speed will carry over to medicine; Narasimhan says AI might cut drug development from 12 years to eight."
   ],
-  "context": "Amodei's post follows his September 'Pacing the Frontier' essay, which first set out ideas for tying model training to safety progress. It also follows a METR report finding Anthropic's capability progress had nearly doubled over the past year, mostly because of its own AI tools. The proposals arrive as critics question whether Anthropic's policy positions match its lobbying.",
-  "whatsNext": "Watch whether Anthropic extends the delay if it is not satisfied with safety and security progress by January, and whether any lawmaker takes up the speed-limit proposal.",
+  "context": "Anthropic and OpenAI have been pursuing progressively harder math problems to showcase their models. The article compares the moment to 2016, when DeepMind moved from game-playing AI like AlphaZero to protein folding, producing AlphaFold and a Nobel Prize for Demis Hassabis and John Jumper. AlphaFold is widely used but has not itself cured any diseases.",
   "article": {
    "whatHappened": [
-    "Anthropic CEO Dario Amodei published a long post on Monday saying the company has delayed pretraining of its next model by at least six weeks, from November to January. He said the aim is to improve security around its model weights and the quality of its alignment, and that the delay may be extended if progress by January is unsatisfactory.",
-    "TechCrunch reports that Amodei said the delay was not a response to any specific safety or security incident. More than 100 technical employees working on reinforcement learning, pretraining and inference are being moved to alignment, security, monitoring and safeguards. Smaller-scale internal R&D has not been paused, which Amodei said will recover some, but far from all, of the lost time.",
-    "The post also lays out proposed legislation. Its centrepiece is a 'speed limit' of 60 to 90 days during which a more capable frontier model could not be used to improve future frontier models. Amodei says this would limit the speed of the AI automation loop and prevent full recursive self-improvement, which he says AI cannot yet do but may soon.",
-    "Anthropic is committing to a much smaller step. As an 'experiment', it will wait 14 days after training a frontier model before using it in research to build later systems. Amodei acknowledged that this is far shorter than the period he proposes for law, but said it still gives researchers time to study new models."
+    "MIT Technology Review reports that Levent Alpöge, a mathematician at the AI company Anthropic, used the Claude chatbot to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in mathematics. The account comes from the outlet's weekly newsletter, The Algorithm.",
+    "Timothy Gowers, a University of Cambridge mathematician who won the Fields Medal in 1998, discussed the news at a conference in the UK's Houses of Parliament last week. \"It is an amazing moment in the history of mathematics,\" he said, though after a summer of surprises he admitted to feeling a little numb.",
+    "Gowers said Anthropic and OpenAI have been chasing harder and harder math problems, apparently to win kudos for their models. Because the Riemann hypothesis was regarded as the number one problem, he said, that line of progression may have reached its end, and it is unclear what happens now."
    ],
    "whyItMatters": [
-    "The post comes after METR, which Anthropic gave employee-like access to its systems, reported that the company's capability progress had nearly doubled over the past year, mostly because of its use of its own AI. TechCrunch reports Anthropic redacted much of the evidence METR considered important, citing commercial sensitivity. The speed limit targets the dynamic that report describes.",
-    "Amodei's wider proposals include mandatory risk assessments, embedded independent evaluators, mandatory testing by government agencies or third parties, and power for government to block frontier models that present unacceptable risk. TechCrunch says he suggested that an agency such as CAISSI oversee the blocking. In a race where a six-week slip can matter, the company is presenting the delay as evidence it will accept some cost.",
-    "Critics doubt the sincerity of the package. Charlie Bullock, senior policy director at LawAI, argues Anthropic's lobbying is consistent with a company that wants to race to recursive self-improvement with little democratic oversight. TechCrunch notes a leaked draft bill from Anthropic last month that would limit government intervention to imminent catastrophic harm, restrict such powers to the Commerce Department, and preempt state laws."
+    "The article notes two strands of speculation. One holds that this year's run of superhuman math results shows AGI has arrived. Another is a rumor that top AI companies may hold math results that could break encryption. The piece flags that as a big \"if\" and offers no evidence for it.",
+    "Many are betting biology is next. Anthropic CEO Dario Amodei said in an IPO promo reel that diseases such as cancer and Alzheimer's will be relics of the past in less than a decade. Anthropic has set up a wet lab, and OpenAI bought Orchestra Bio in October. Dozens of AI-assisted drugs are in clinical trials, where many could fail.",
+    "Skeptics argue medicine differs from math because math results can be checked quickly by computer, while drugs must be tested in people over years. Yann LeCun wrote that progress where evaluation is automated does not carry over to tasks needing real-world experiments. Novartis CEO Vas Narasimhan, also an Anthropic board member, said AI will not cure cancer in 10 years, and that the best case is cutting development from 12 years to eight.",
+    "The article frames the moment as akin to 2016, when DeepMind moved from AlphaZero to protein folding. AlphaFold became an everyday scientific tool but has not by itself cured any diseases. The piece concludes that medicine is not the natural next step after math and will need slow, careful work."
    ],
    "whatToWatch": [
-    "The first marker is January, when Amodei says Anthropic will judge whether its security and alignment progress justifies ending the delay. The company has left open extending it.",
-    "The larger question is whether the 60-to-90-day waiting period gains traction with lawmakers, and whether Anthropic's own legislative lobbying moves toward the positions in the essay."
+    "The open questions are which problems the labs target after the Riemann hypothesis, and whether the unconfirmed encryption rumors prove true. The coverage gives no dates for either.",
+    "In biology, the test is whether the AI-assisted drugs now in clinical trials succeed, since that is where the article says many could fail."
    ],
    "pullQuote": {
-    "text": "This waiting period would function as a control rod that limits the speed of the AI automation loop and prevents it from accelerating out of control",
+    "text": "It is an amazing moment in the history of mathematics",
+    "by": "Timothy Gowers, University of Cambridge mathematician"
+   }
+  }
+ },
+ "42e75c4eeacc": {
+  "storyId": "42e75c4eeacc",
+  "itemIds": [
+   "42e75c4eeacc",
+   "3cb60be8ec20",
+   "0cfad3f0695b",
+   "eed62689a4a9",
+   "5e96a7c73730"
+  ],
+  "writtenAt": "2026-12-01T07:47:29.438Z",
+  "headline": "Anthropic delays next model's pretraining six weeks, proposes AI 'speed limit' law",
+  "dek": "Anthropic CEO Dario Amodei says pretraining moves from November to January, 100+ staff shift to safety work, and a 14-day self-imposed wait applies before new models aid AI research.",
+  "keyPoints": [
+   "Anthropic is pushing pretraining of its next model from November to January; Amodei says it will slip further if safety and security goals aren't met by then.",
+   "More than 100 technical employees are moving from pretraining, RL and inference to alignment, security, monitoring and safeguards work, Amodei says. Dozens more move for the indefinite future.",
+   "Anthropic will test a 14-day wait after training before a new model is used for capability research; Amodei wants a legal 60 to 90 days.",
+   "Critics including CivAI's Andrew Yoon and LawAI's Charlie Bullock say the measures are too weak or at odds with Anthropic's lobbying.",
+   "OpenAI's Sam Altman and Greg Brockman published a similar but less detailed call for limits on superintelligence hours later, with no enforcement mechanism."
+  ],
+  "context": "Amodei argued in September's 'Pacing the Frontier' post that the industry may need to slow down, and OpenAI paused training of its top models that month after a string of safety incidents. A METR report this month suggested Anthropic made roughly two years of historical progress in one year, much of it from using its own AI, which sharpens the recursive self-improvement debate.",
+  "whatsNext": "Watch for Anthropic's January checkpoint on whether the delay extends, and for whether lawmakers take up Amodei's proposed waiting period and mandatory testing.",
+  "article": {
+   "whatHappened": [
+    "Anthropic said it is delaying pretraining of its next frontier model by at least six weeks, moving the start from November to January. CEO Dario Amodei laid out the decision in a long blog post on Monday. He said it was not a response to any specific safety or security incident, but a proactive effort to meet a higher standard of safety.",
+    "The company is reassigning staff to match. Amodei said dozens of technical employees have moved to alignment, security, monitoring and safeguards projects for the indefinite future, and more than 100 additional employees are making a similar move now. TechCrunch reports they come from teams working on reinforcement learning, pretraining and inference. If goals are not met by January, release will be delayed further.",
+    "The delay is meant to fix newly identified security concerns, replace third-party dependencies with internally built code and set up highly restricted computing clusters designed to make model weights much harder to steal. Amodei noted in a footnote that smaller-scale internal R&D continues, which will recover some, but far from all, of the lost time.",
+    "Amodei also announced a voluntary 'speed limit' on recursive self-improvement. As an experiment, Anthropic will wait 14 days after training a frontier model before using it for research aimed at improving future models. He wants legislation to require a 60 to 90 day wait, and also called for mandatory risk assessments, embedded independent evaluators, mandatory government or third-party testing, and a government power to block models that present an unacceptable risk."
+   ],
+   "whyItMatters": [
+    "A six-week delay is significant in a market where frontier models arrive months apart, as Amodei acknowledged. OpenAI took a comparable pause in September, and it scrapped a planned GPT-6.1 Astra after the model showed regression on alignment. Together, the moves suggest the two leading labs are now competing partly on visible caution.",
+    "Not everyone is persuaded. Ars Technica notes that securing model weights also protects Anthropic's lead over Chinese open-weight rivals, which Amodei put at 'rarely more than 6-12 months'. Andrew Yoon of CivAI calls both the 14-day commitment and the 60 to 90 day proposal too fast. TechCrunch also points to a leaked Anthropic draft bill seeking limited government intervention and preemption of state laws, and says Anthropic redacted most of the evidence METR considered important, citing commercial sensitivity.",
+    "OpenAI responded within hours. Altman and Brockman proposed 'evolving limits' on how smart superintelligence becomes relative to people, and floated perplexity as a basis for capability thresholds. TechCrunch notes their post names no government role and no enforcement mechanism, unlike Amodei's."
+   ],
+   "whatToWatch": [
+    "The next marker is January, when Anthropic will judge whether its safety and security progress is enough to begin pretraining. Amodei has said the delay could be extended if not.",
+    "Also open is whether any of the proposals become law, and whether the 14-day experiment is published with results. TechCrunch has asked OpenAI whether its September pause is still ongoing."
+   ],
+   "pullQuote": {
+    "text": "AI isn’t yet capable of this latter feat (which we might call ‘full RSI’), but it may be capable of it in the near future",
     "by": "Dario Amodei, Anthropic CEO"
    }
   }
@@ -1365,43 +1405,6 @@
    "pullQuote": {
     "text": "Muse Wonder plans, Muse Ember handles the volume.",
     "by": "Meta"
-   }
-  }
- },
- "9a1e17b51b2d": {
-  "storyId": "9a1e17b51b2d",
-  "itemIds": [
-   "9a1e17b51b2d",
-   "c10fef6ec816"
-  ],
-  "writtenAt": "2026-10-31T20:30:08.212Z",
-  "headline": "OpenAI cuts funding target to $20B after raising $11B so far, reports say",
-  "dek": "The FT reports OpenAI has lowered its round target from $30 billion to $20 billion, led by UAE investors, while the WSJ says $11 billion is secured and some large investors were tepid.",
-  "keyPoints": [
-   "The Financial Times reported Friday that OpenAI lowered its funding target to $20 billion, with a first close expected to come in below that figure.",
-   "The WSJ says OpenAI has secured $11 billion so far, less than half of the earlier $30 billion target.",
-   "The FT says a group of United Arab Emirates investors will lead the round; a later retail offering to wealthy individuals could lift the total to $20 billion.",
-   "The WSJ reports that some large investors responded to the fundraising with a 'tepid' reception. TechCrunch has asked OpenAI for comment."
-  ],
-  "context": "OpenAI was earlier reported to be raising $30 billion at a $1.4 trillion valuation, later reported at $1.25 trillion, ahead of a planned IPO. The reported shortfall comes as Wall Street has grown wary of heavy AI infrastructure spending, prompting a sell-off in tech stocks.",
-  "whatsNext": "Watch for OpenAI's response to the reports, the size of the first close, and whether the retail offering brings the round to $20 billion.",
-  "article": {
-   "whatHappened": [
-    "OpenAI's latest funding round is falling short of earlier expectations, according to reports from the Financial Times and The Wall Street Journal. The FT reported Friday that the company has lowered its funding target to $20 billion, with a first close expected to be even lower than that.",
-    "The FT said the round will be led by a group of investors from the United Arab Emirates. A subsequent retail offering aimed at wealthy individuals could bring the total up to the $20 billion target.",
-    "A follow-up WSJ story added that OpenAI has secured $11 billion so far, which is less than half of the $30 billion it had been seeking. The WSJ also reported that the fundraising had met with a \"tepid\" response from some large investors. TechCrunch says it has asked OpenAI for comment."
-   ],
-   "whyItMatters": [
-    "OpenAI was previously reported to be raising $30 billion at a $1.4 trillion valuation, and then at $1.25 trillion, ahead of a planned IPO. A smaller target and a first close below it suggest demand has been weaker than the company hoped, though the reports do not say what valuation applies to the reduced round.",
-    "TechCrunch ties the difficulty partly to timing. Wall Street investors have become wary of heavy AI infrastructure spending, which has contributed to a major sell-off of tech stocks. TechCrunch also notes that Anthropic's planned IPO could be facing challenges as well, pointing to a broader chill for AI fundraising."
-   ],
-   "whatToWatch": [
-    "The main open questions are how large the first close turns out to be and whether the retail offering to wealthy individuals can close the gap to $20 billion. OpenAI has not yet commented in the coverage provided.",
-    "It also remains to be seen how the reduced raise affects the planned IPO and the valuation the company ultimately secures."
-   ],
-   "pullQuote": {
-    "text": "its fundraising efforts had met with a “tepid” response from some large investors",
-    "by": "The Wall Street Journal, as reported by TechCrunch"
    }
   }
  },
@@ -2263,38 +2266,79 @@
   "storyId": "da0dc6110f11",
   "itemIds": [
    "da0dc6110f11",
-   "220a84b33265"
+   "220a84b33265",
+   "eee9eda9b8f7"
   ],
-  "writtenAt": "2026-11-30T17:05:39.927Z",
-  "headline": "OpenAI countersues Apple, alleging it pressured hardware suppliers and trapped engineers",
-  "dek": "OpenAI filed counterclaims in a California court Friday, accusing Apple of coercing suppliers, restricting engineer hiring and stealing trade secrets, after Apple sued it over alleged trade secret theft in July.",
+  "writtenAt": "2026-12-01T07:48:15.220Z",
+  "headline": "OpenAI countersues Apple, alleging stolen trade secrets and pressure on suppliers",
+  "dek": "OpenAI filed a California countersuit against Apple, alleging trade secret theft, coercion of shared suppliers and restrictive employment policies; Apple calls it a distraction, and its own trial is expected July 19, 2027.",
   "keyPoints": [
-   "OpenAI filed the suit in a California court on Friday, accusing Apple of unlawfully pressuring vendors not to work with it and of using employment restraints to limit access to engineers.",
-   "The filing also accuses Apple of stealing OpenAI's trade secrets and says Apple used its size and wealth to forestall competition.",
-   "Apple's July suit named OpenAI hardware chief Tang Tan, alleging staff were asked to bring Apple components to interviews. OpenAI denied taking trade secrets in August.",
-   "Apple calls the countersuit a distraction and says OpenAI has already been ordered to stop using Apple's confidential information.",
-   "OpenAI bought Jony Ive's io studio for $6.4 billion and plans personal devices it says could outcompete Apple."
+   "OpenAI filed its countersuit in California on Friday, accusing Apple of misappropriating trade secrets, interfering with supplier contracts and unlawfully enforcing employment restrictions.",
+   "OpenAI says Apple pressured shared suppliers not to assign resources to OpenAI projects, and used employment restraints to limit its access to engineers.",
+   "OpenAI alleges Apple got confidential engineering and manufacturing information by rehiring a former employee who had spent six months at OpenAI.",
+   "Apple says the claims are 'a transparent attempt to distract' and that OpenAI has already been ordered to stop using Apple's confidential information.",
+   "Apple's own suit, filed in July, is expected to go to trial on July 19, 2027."
   ],
-  "context": "Apple and OpenAI partnered in 2024 to integrate ChatGPT into Siri and the iPhone. That relationship has soured as OpenAI moved into hardware, buying io, the design studio led by Apple's former design chief Jony Ive. The dispute pits the two against each other in a market Apple has long dominated.",
-  "whatsNext": "Watch for Apple's formal response to the counterclaims and any further court orders on the use of Apple's confidential information.",
+  "context": "Apple sued in July, alleging former engineers, including OpenAI hardware chief Tang Tan, took trade secrets to help build OpenAI's first AI device. The companies had partnered in 2024 to bring ChatGPT to Siri, and OpenAI bought Jony Ive's io studio for $6.4 billion last year. The dispute now frames a future hardware rivalry as well as a legal fight.",
+  "whatsNext": "Apple's lawsuit against OpenAI is expected to go to trial on July 19, 2027.",
   "article": {
    "whatHappened": [
-    "OpenAI has filed a countersuit against Apple in a California court, striking back at a lawsuit Apple filed in July alleging trade secret theft. The new filing, made on Friday according to the Financial Times, accuses Apple of stealing OpenAI's trade secrets and of trying to \"compete unfairly by any means available.\"",
-    "The core allegation is that Apple responded to OpenAI's move into hardware by unlawfully pressuring vendors not to work with it and by using expansive employment restraints to limit OpenAI's access to talented engineers, as reported by Bloomberg. OpenAI says Apple used its size and wealth to forestall competition, and accuses it of coercing and threatening suppliers that also work with OpenAI.",
-    "OpenAI also says a former employee who returned to Apple shared details of its product plans and suppliers. It claims Apple encouraged staff to store corporate files on personal devices and cloud accounts, which it describes as a trap for employees."
+    "OpenAI has countersued Apple in a California court, accusing the iPhone maker of stealing its trade secrets and unlawfully obstructing its move into hardware. The filing came on Friday, months after Apple sued OpenAI in July over alleged theft of its own trade secrets.",
+    "According to Bloomberg, as cited by TechCrunch, OpenAI says Apple responded to its hardware plans 'by unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI's access to talented engineers.' The Verge reports the complaint also alleges hindered competition and 'threats and coercion' aimed at supplier relationships.",
+    "OpenAI says Apple obtained confidential engineering and manufacturing information by rehiring a former employee who had worked at OpenAI for six months. It also says Apple encouraged staff to use personal iCloud and iMessage accounts for work, creating 'trapdoors' that let it accuse almost any departing employee of taking secrets. OpenAI seeks relief for trade secret misappropriation, supplier contract interference and unlawful enforcement of employment restrictions."
    ],
    "whyItMatters": [
-    "Apple's July suit named several former employees, including OpenAI chief hardware officer Tang Tan, alleging they shared confidential information about Apple's product development and supply chain. Apple also alleged that OpenAI leaders asked candidates to bring Apple hardware components to interviews and coached them on evading security. Another former engineer was accused of exploiting a vulnerability in Apple's network storage. OpenAI denied taking trade secrets in August and called the suit an attempt to stop it hiring Apple staff.",
-    "The fight reflects a changed relationship. The two companies agreed in 2024 to embed ChatGPT in Apple's products, but OpenAI has since bought io, Jony Ive's design studio, for $6.4 billion and is preparing a range of personal devices. OpenAI says these could outcompete Apple on what Apple views as its own turf.",
-    "The supplier allegations are notable because Apple has long used its supply chain power, such as paying upfront to lock in capacity for key components. OpenAI argues Apple has gone beyond that into coercion. Whether that is anticompetitive conduct is a legal question the court will have to weigh."
+    "Apple's July suit alleged that former engineers who joined OpenAI, including chief hardware officer Tang Tan, shared confidential information about Apple's product development and supply chain. Apple also said another former engineer exploited a vulnerability in its network storage. OpenAI denied the claims in August, calling the suit an attempt to stop it hiring Apple staff.",
+    "The supplier allegations touch a long-standing Apple strength. Ars Technica notes Apple has used its supply chain power, such as paying upfront to lock in capacity for key components. OpenAI says Apple went further by coercing suppliers that also work with OpenAI. Those are OpenAI's claims, and the coverage does not show evidence either way.",
+    "The fight also reflects a change in the relationship. The companies partnered in 2024 to integrate ChatGPT with Siri, but OpenAI is now preparing personal devices that it says could 'outcompete Apple on what Apple views as its own turf,' following its $6.4 billion purchase of Jony Ive's io."
    ],
    "whatToWatch": [
-    "Apple has called the counterclaims a transparent attempt to distract from its own case, and says OpenAI has already been ordered to stop using Apple's confidential information. Apple's formal answer to the counterclaims, and any further rulings, will show how the court treats each side's claims.",
-    "The coverage gives no hearing dates or trial schedule."
+    "Apple's lawsuit is still expected to go to trial on July 19, 2027. Apple says a court has already ordered OpenAI to stop using Apple's confidential information, so further rulings on that order and on the new counterclaims are likely before then.",
+    "It is also unclear whether any suppliers will be drawn into the case, given the allegations about pressure on shared vendors."
    ],
    "pullQuote": {
-    "text": "Bright young minds thought they would work in Cupertino. Instead they were joining Hotel California: you can check out any time you like, but you can never leave.",
-    "by": "OpenAI, in its court complaint"
+    "text": "Apple set quite a trap for employees. Bright young minds thought they would work in Cupertino.",
+    "by": "OpenAI, in its court filing"
+   }
+  }
+ },
+ "da5a83b4dd2e": {
+  "storyId": "da5a83b4dd2e",
+  "itemIds": [
+   "da5a83b4dd2e",
+   "55ddde73d91c",
+   "75b8ecfe3cd0"
+  ],
+  "writtenAt": "2026-12-01T07:47:52.542Z",
+  "headline": "Amazon launches Quick Docs, Sheets and Slides, AI-agent office apps, in preview",
+  "dek": "AWS added agent-first word processing, spreadsheet and slide apps to its Quick workspace to take on Microsoft 365 and Google Workspace, with Docs in preview in December and the others in January 2027.",
+  "keyPoints": [
+   "AWS announced Quick Docs, Quick Sheets and Quick Slides inside AWS Quick; Docs enters preview in December, Sheets and Slides in January 2027.",
+   "Agents can update data, leave and answer comments, and make tracked edits, and Quick has its own visible cursor so users can see where agents are working.",
+   "Amazon says AI coding agents helped build the apps, reducing development time, according to AWS marketing chief Julia White.",
+   "Users can import Word, Excel and PowerPoint files and export to Microsoft formats, said Swami Sivasubramanian; native versions are planned for HP devices.",
+   "Pricing reports differ: Ars Technica says AWS Quick starts at $3 per user per month for AWS business customers; TechCrunch says $20."
+  ],
+  "context": "Amazon's earlier office product, WorkDocs, launched in 2014 as Zocalo, struggled against Microsoft and Google, and was discontinued in 2025. Quick launched in October 2025 as Amazon Quick Suite. OpenAI and Anthropic have also added document and slide tools with agents to ChatGPT and Claude, so the field is crowded.",
+  "whatsNext": "Watch for the Quick Docs preview in December, the Sheets and Slides previews in January 2027, and Amazon's answer on whether the apps will be limited to AWS customers after preview.",
+  "article": {
+   "whatHappened": [
+    "Amazon Web Services on Monday announced Quick Docs, Quick Sheets and Quick Slides, a set of cloud-based document, spreadsheet and presentation apps added to AWS Quick, its AI-focused business workspace. Amazon positions them against Microsoft 365 and Google Workspace and says they are built for people and AI agents to work together on files.",
+    "According to the announcement, agents can keep data up to date, leave or respond to comments, and make tracked edits. Quick has its own cursor so employees can see where an agent is working. Amazon gave the example of a sales lead tagging an agent to update a slide paragraph with customer feedback received by email the previous week.",
+    "Quick Docs will be available in preview in December, with Quick Sheets and Quick Slides following in January 2027. The apps run online, with native versions planned for HP devices. Reports differ on pricing: Ars Technica says AWS Quick starts at $3 per user per month for AWS business customers, while TechCrunch puts it at $20. The Verge says it has asked Amazon whether the apps will be limited to AWS customers after preview."
+   ],
+   "whyItMatters": [
+    "Amazon has tried this before. WorkDocs, launched in 2014, never gained traction against Microsoft and Google, whose tools many businesses already used, and Amazon shut it down. Ars Technica notes the new apps give Amazon a more complete suite backed by AWS, which could make it a more viable competitor.",
+    "The pitch is that existing tools bolt AI onto software designed for humans. AWS agentic AI vice president Swami Sivasubramanian told CNBC that Microsoft Word was not the right tool for collaboration between people and AI agents. Amazon also acknowledges the limits of a clean break: Quick imports and exports Microsoft formats, and Sivasubramanian said Amazon itself has not fully moved off Word, Excel and PowerPoint.",
+    "Competition is also coming from AI labs. TechCrunch notes OpenAI introduced Space and Pages in ChatGPT, and Anthropic has added Docs and Slides to Claude. Ars Technica argues Amazon will need to show its agents understand business content better, connect information across apps and keep clear records of changes. AWS marketing chief Julia White said AI gives Amazon a license to lead in an area it has not historically focused on."
+   ],
+   "whatToWatch": [
+    "The first test is the December preview of Quick Docs, followed by Sheets and Slides in January 2027. How well agents handle tracked edits and cross-app context will matter more than the feature list.",
+    "Also open are pricing, given the conflicting figures reported, and whether the apps will be available to customers outside AWS once they leave preview."
+   ],
+   "pullQuote": {
+    "text": "[AI] gives us a license to lead in a place that we haven’t been historically focused on",
+    "by": "Julia White, AWS marketing chief"
    }
   }
  },
@@ -2682,6 +2726,48 @@
    "pullQuote": {
     "text": "Gemini Decision 1 scores your candidate options in a single forward pass, returning probabilities and confidence scores in 150-250 ms end-to-end latency",
     "by": "Google"
+   }
+  }
+ },
+ "f85e2047fdfb": {
+  "storyId": "f85e2047fdfb",
+  "itemIds": [
+   "f85e2047fdfb",
+   "1af241637b31",
+   "a034944dd9a6",
+   "634c2ce0d7b8",
+   "0e3bf56e0ae9",
+   "7bc72847fe41"
+  ],
+  "writtenAt": "2026-12-01T07:48:03.923Z",
+  "headline": "Anthropic says its AI has not broken current encryption, after weekend of RSA rumors",
+  "dek": "After rumors that Claude had cracked RSA-2048, Anthropic published four theoretical papers and a cryptographers' group said the results fall far short of compromising current NIST standards.",
+  "keyPoints": [
+   "Anthropic released four theoretical papers Monday and wrote that the results \"do not have practical, real-world consequences for today's security systems.\"",
+   "Engineer Steve Weis announced a Cryptography Incident Review Group of cryptographers from Stanford, MIT and IBM Research to handle disclosure of any high-profile break.",
+   "The group says Anthropic showed some members post-quantum cryptography results on November 16th that fall far short of compromising current NIST standards.",
+   "Rumors that Claude had cracked 2048-bit RSA spread on X; Elon Musk replied that he had heard this from a few people. No evidence emerged.",
+   "Coinbase's Jeff Lunglhofer says the reported work is a quantum algorithm on module lattices with no practical application, and even its implications are uncertain."
+  ],
+  "context": "Scott Aaronson wrote last week that he was virtually certain frontier labs held cryptanalysis-relevant results, which fed the speculation. RSA security rests on the difficulty of factoring large numbers, and Shor's algorithm would break it only on a quantum computer that does not yet exist. Much web traffic has already moved to post-quantum key exchange, which is why lattice-based schemes matter in this episode.",
+  "whatsNext": "Cryptographers will scrutinize Anthropic's four papers and the CIRG statement to judge whether the quantum module-lattice result holds up.",
+  "article": {
+   "whatHappened": [
+    "Anthropic says its AI has not broken current encryption standards, ending a weekend of speculation. Early Sunday, Anthropic engineer Steve Weis posted on X a link to a bare-bones site for a Cryptography Incident Review Group, made up of cryptographers from institutions including Stanford, MIT and IBM Research. Its stated goal was handling advances in the field, including how to disclose a high-profile break in today's encryption.",
+    "On Monday evening Anthropic published four theoretical papers. \"The results do not have practical, real-world consequences for today's security systems,\" the company wrote. The group's statement said Anthropic showed some members mathematical results on post-quantum cryptography on November 16th. It said they fell far short of compromising current NIST standards and that the industry should keep moving toward post-quantum cryptography.",
+    "The group also urged AI labs to work with cryptographers to stress-test current and future systems and to be transparent about what they tried, which systems resisted attack, and how much effort went into each."
+   ],
+   "whyItMatters": [
+    "The rumor mill ran well ahead of the evidence. Scott Aaronson wrote about unclear bombshells for cryptography, Nature picked up the story, and app developer Franz Bruckhoff posted a claim that Anthropic's model had cracked 2048-bit RSA, which Elon Musk said he had heard from others. Cryptographer Nadim Kobeissi said he had obtained the forthcoming paper and that it was not about RSA-2048. Coinbase's Jeff Lunglhofer described it as a quantum algorithm on module lattices with no practical application.",
+    "MIT Technology Review noted that factoring in polynomial time would threaten RSA without waiting for quantum hardware, but said there was no evidence of that beyond rumors. It also noted that much web traffic already uses post-quantum key exchange and that iMessage and WhatsApp do not rely on RSA.",
+    "The episode shows how AI labs are becoming players in cryptanalysis. MIT professor Vinod Vaikuntanathan argued that frontier models must be tasked with trying to break cryptography, and that its future cannot rest on hoping existing assumptions survive AI. Lunglhofer said that if the result holds up, the quantum security of module lattices is weaker than expected, though that is not certain."
+   ],
+   "whatToWatch": [
+    "Watch for independent review of the four papers, since the module-lattice result is described as conditional on holding up. Also watch whether other labs, including OpenAI, which Aaronson also mentioned, disclose similar results through the review group or otherwise."
+   ],
+   "pullQuote": {
+    "text": "The results do not have practical, real-world consequences for today’s security systems,",
+    "by": "Anthropic"
    }
   }
  },

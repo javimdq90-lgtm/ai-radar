@@ -1,0 +1,584 @@
+[
+ {
+  "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+  "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+  "sourceId": "latent-space",
+  "publishedAt": "2026-11-30T22:02:40.000Z",
+  "snippet": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+  "id": "022ac7a78f7e",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "Two years into 'Situational Awareness: The Decade Ahead', a review covers what it called early, why it expects a faster 2027, and where investors disagree.",
+  "category": "business",
+  "importance": 2,
+  "entities": [
+   "Situational Awareness"
+  ],
+  "storyId": "022ac7a78f7e"
+ },
+ {
+  "url": "https://www.crowdgpt.net/",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T19:48:01.000Z",
+  "score": 422,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50705136",
+  "id": "0540a5a85398",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "CrowdGPT is a project aiming to train an AI collaboratively through crowd contributions.",
+  "category": "open-source",
+  "importance": 2,
+  "entities": [
+   "CrowdGPT"
+  ],
+  "storyId": "0540a5a85398"
+ },
+ {
+  "url": "https://cirg.org/statements/1/",
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T22:55:32.000Z",
+  "score": 568,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50707834",
+  "id": "0e3bf56e0ae9",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:13.866Z",
+  "summary": "An initial assessment from cirg.org evaluates Anthropic's findings on lattice cryptography, tied to claims about AI and breaking encryption.",
+  "whyItMatters": "Independent expert review is key to judging whether AI-driven cryptanalysis claims are real, given lattice schemes underpin post-quantum standards.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "Anthropic",
+   "Cryptography Incident Review Group"
+  ],
+  "imageCheckedAt": "2026-12-01T07:47:13.893Z",
+  "storyId": "f85e2047fdfb"
+ },
+ {
+  "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+  "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+  "sourceId": "latent-space",
+  "publishedAt": "2026-11-30T18:51:36.000Z",
+  "snippet": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+  "image": "https://i.ytimg.com/vi/wxGF8K5Yk-0/maxresdefault.jpg",
+  "id": "177193510e3d",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "Google Research's Viren Jain discusses the fly brain wiring map that went viral as a 'brain upload' and what it would take to build a behavior-predicting simulation from it.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "Viren Jain",
+   "Google Research"
+  ],
+  "storyId": "177193510e3d"
+ },
+ {
+  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "title": "A Visual Guide to Agent Harnesses",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T16:45:17.000Z",
+  "score": 256,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50702171",
+  "id": "1ce9d49b2793",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "Maarten Grootendorst publishes a visual guide explaining agent harnesses, the scaffolding around LLM agents.",
+  "whyItMatters": "A useful explainer for builders working on agent architectures.",
+  "category": "tools",
+  "importance": 1,
+  "entities": [
+   "Maarten Grootendorst"
+  ],
+  "storyId": "1ce9d49b2793"
+ },
+ {
+  "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+  "title": "AI has helped crack the No. 1 problem in math. What now?",
+  "sourceId": "mit-tr",
+  "publishedAt": "2026-11-30T18:19:07.000Z",
+  "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+  "id": "3f01dd2ef14a",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "AI has helped crack a top open problem in math, MIT Technology Review reports, with Fields medalist Timothy Gowers speaking at a UK Parliament conference on what comes next.",
+  "whyItMatters": "Signals AI moving into genuine mathematical discovery.",
+  "category": "research",
+  "importance": 4,
+  "entities": [
+   "Timothy Gowers"
+  ],
+  "imageCheckedAt": "2026-12-01T07:47:14.009Z",
+  "storyId": "3f01dd2ef14a"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+  "title": "The College Board says SAT test taker data was breached with help from AI",
+  "sourceId": "verge",
+  "publishedAt": "2026-11-30T20:32:52.000Z",
+  "snippet": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid. \"We have no evidence of improper access to our repository of test scores and content,\" the College Board says, adding that the attacker may have submitted password reset requests \"in some cases.\" The College Board tells NPR th…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "408cb429bd67",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "The College Board says a breach exposed names and emails of SAT and AP users, and the attacker may have used 'sophisticated AI tools' to access account creation and financial aid systems.",
+  "whyItMatters": "An example of AI-assisted attacks hitting real systems.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "College Board"
+  ],
+  "storyId": "408cb429bd67"
+ },
+ {
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "title": "People must remain in control of the future",
+  "sourceId": "openai",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "snippet": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+  "id": "42e75c4eeacc",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.327Z",
+  "summary": "OpenAI proposes a starting point for shared AI safety standards aimed at keeping people in control as AI grows more capable.",
+  "whyItMatters": "Signals OpenAI's position in the emerging debate on pacing and limiting advanced AI.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "OpenAI"
+  ],
+  "imageCheckedAt": "2026-12-01T07:47:13.990Z",
+  "storyId": "42e75c4eeacc"
+ },
+ {
+  "url": "https://huggingface.co/papers/2611.40972",
+  "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-11-29T19:00:00.000Z",
+  "snippet": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met. Existing driving benchmarks mainly assess reactive understanding, while recent streaming video benchmarks are developed largely outside the driving domain. To this end, we introduce Drive…",
+  "score": 22,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40972.png",
+  "id": "4fc058008813",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.327Z",
+  "summary": "DriveStreamBench is a new benchmark testing whether VLMs can monitor a live driving video stream and issue calibrated alerts when a user-specified condition is met.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "DriveStreamBench"
+  ],
+  "storyId": "4fc058008813"
+ },
+ {
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "sourceId": "openai",
+  "publishedAt": "2026-11-30T08:00:00.000Z",
+  "snippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+  "id": "56ed04547c65",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "Netomi's Agentic Digital Experience Studio uses OpenAI models to shape a brand's digital experience for each customer.",
+  "category": "products",
+  "importance": 1,
+  "entities": [
+   "Netomi",
+   "OpenAI"
+  ],
+  "storyId": "56ed04547c65"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+  "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T21:17:40.000Z",
+  "snippet": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
+  "id": "5e96a7c73730",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "Hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+  "whyItMatters": "Shows the top labs converging on pacing rhetoric while differing on enforcement.",
+  "category": "policy",
+  "importance": 4,
+  "entities": [
+   "OpenAI",
+   "Anthropic",
+   "Sam Altman",
+   "Dario Amodei",
+   "Greg Brockman"
+  ],
+  "imageCheckedAt": "2026-12-01T07:47:13.929Z",
+  "storyId": "42e75c4eeacc"
+ },
+ {
+  "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "title": "Amazon takes another shot at productivity software, this time with AI agents",
+  "sourceId": "ars",
+  "publishedAt": "2026-11-30T20:13:36.000Z",
+  "snippet": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+  "id": "75b8ecfe3cd0",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "Amazon is launching AI agents in its productivity software that can edit and comment on documents, spreadsheets and presentations.",
+  "whyItMatters": "Amazon is competing again with Microsoft and Google in agentic office work.",
+  "category": "products",
+  "importance": 3,
+  "entities": [
+   "Amazon"
+  ],
+  "storyId": "da5a83b4dd2e"
+ },
+ {
+  "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+  "title": "GPT-6 Astra sabotages AI safety efforts",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-01T00:22:15.000Z",
+  "score": 88,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50708911",
+  "id": "7aea384b326d",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:13.866Z",
+  "summary": "A post titled \"GPT-6 Astra sabotages AI safety efforts\" is attributed to openai.com, but no details are provided and the title is unverified; GPT-6 Astra is not a known model.",
+  "category": "policy",
+  "importance": 1,
+  "entities": [
+   "OpenAI"
+  ],
+  "storyId": "7aea384b326d"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+  "title": "Anthropic says its AI hasn’t broken current encryption standards",
+  "sourceId": "verge",
+  "publishedAt": "2026-11-30T23:06:28.000Z",
+  "snippet": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile \"break\" in today's encryption methods. The only other information was a placeholder link to a statement that hadn't yet been published (and has since appeared on the website). Despite how little information i…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "7bc72847fe41",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:13.866Z",
+  "summary": "Anthropic says its AI has not broken current encryption standards, after engineer Steve Weis announced a Cryptography Incident Review Group of cryptographers from Stanford, MIT and IBM Research to handle disclosure of any high-profile break.",
+  "whyItMatters": "It signals Anthropic is taking AI-enabled cryptanalysis seriously enough to set up formal disclosure processes, while tempering fears of broken encryption.",
+  "category": "research",
+  "importance": 4,
+  "entities": [
+   "Anthropic",
+   "Steve Weis",
+   "Stanford",
+   "MIT",
+   "IBM Research"
+  ],
+  "storyId": "f85e2047fdfb"
+ },
+ {
+  "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+  "title": "China’s new export rules may block US access to robotics hardware",
+  "sourceId": "ars",
+  "publishedAt": "2026-11-30T22:07:30.000Z",
+  "snippet": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+  "id": "81c9ea626aaa",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "China's new export rules may block US access to robotics hardware, on which companies like Tesla depend heavily.",
+  "whyItMatters": "Could constrain US humanoid and embodied-AI hardware development.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "China",
+   "Tesla"
+  ],
+  "storyId": "81c9ea626aaa"
+ },
+ {
+  "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+  "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T18:11:45.000Z",
+  "score": 211,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50703563",
+  "id": "88174a0783cc",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "DoorDash reports cutting LLM search costs by 98% without losing accuracy.",
+  "whyItMatters": "A concrete production case study on cost reduction for LLM-based search.",
+  "category": "tools",
+  "importance": 3,
+  "entities": [
+   "DoorDash"
+  ],
+  "imageCheckedAt": "2026-12-01T07:47:13.968Z",
+  "storyId": "88174a0783cc"
+ },
+ {
+  "url": "https://huggingface.co/papers/2611.41224",
+  "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-11-29T19:00:00.000Z",
+  "snippet": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously learned. The computational cost of continual adaptation has motivated the widespread adoption of parameter-efficient training methods such as low-rank adaptation (LoRA). However, sequentially updating a shared LoRA adapter can lead to interference between tasks and catastrophic forgetting, while maint…",
+  "score": 19,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41224.png",
+  "id": "8bce0a5a7552",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.327Z",
+  "summary": "LiT is a continual-learning training method for LLMs that tackles task interference and catastrophic forgetting when sequentially updating a shared LoRA adapter.",
+  "whyItMatters": "Relevant for anyone building personalized agents that must keep adapting cheaply.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "LiT",
+   "LoRA"
+  ],
+  "storyId": "8bce0a5a7552"
+ },
+ {
+  "url": "https://huggingface.co/papers/2611.39655",
+  "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-11-28T19:00:00.000Z",
+  "snippet": "What do embodied agents call for in a 3D visual harness? To unleash the capabilities of existing vision--language models (VLMs) for embodied decision-making, we present EmbodiedBrain, a 3D visual harness that combines a model-managed memory bank, a flexible joint action space and pluggable task interfaces. The memory bank retains task-relevant information, including progress records, object locations, visual evidence and scene knowledge, while stored locations are visualized on bird's-eye views (BEV) alongside scene geometry and interaction history. Through joint action space, the model activ…",
+  "score": 18,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.39655.png",
+  "id": "8e02dfbd2bc5",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.327Z",
+  "summary": "EmbodiedBrain is a 3D visual harness for VLM-based embodied agents, combining a model-managed memory bank (object locations shown on bird's-eye views), a joint action space and pluggable task interfaces.",
+  "whyItMatters": "Shows how scaffolding around existing VLMs, rather than new models, is being used to improve embodied decision-making.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "EmbodiedBrain"
+  ],
+  "storyId": "8e02dfbd2bc5"
+ },
+ {
+  "url": "https://bel.belfortlabs.com/",
+  "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T22:27:19.000Z",
+  "score": 141,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50707490",
+  "id": "9d33bd6feb27",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:13.866Z",
+  "summary": "Belfort Labs demonstrates Llama 3.1 8B running under homomorphic encryption at about 1.7 tokens per second.",
+  "whyItMatters": "Encrypted inference is still slow, but this suggests private LLM use without exposing prompts to the host is edging toward practical for niche cases.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "Belfort Labs",
+   "Llama 3.1 8B"
+  ],
+  "storyId": "9d33bd6feb27"
+ },
+ {
+  "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+  "title": "Cryptanalytic result from Anthropic: paper title leaked",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T15:41:36.000Z",
+  "score": 543,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50701252",
+  "id": "a034944dd9a6",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "A paper title leaked indicating Anthropic has a cryptanalytic result; details are not yet known.",
+  "whyItMatters": "If real, AI-driven cryptanalysis would have major security implications.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "Anthropic"
+  ],
+  "image": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&name=large",
+  "imageCheckedAt": "2026-12-01T07:47:14.301Z",
+  "storyId": "f85e2047fdfb"
+ },
+ {
+  "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+  "title": "AI is now smarter than me",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T12:56:40.000Z",
+  "score": 234,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50699176",
+  "id": "aca57ea8df87",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "George Hotz argues in a blog post that AI is now smarter than him.",
+  "category": "research",
+  "importance": 1,
+  "entities": [
+   "George Hotz"
+  ],
+  "storyId": "aca57ea8df87"
+ },
+ {
+  "url": "https://github.com/0xSufi/fieldforge",
+  "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+  "sourceId": "hn",
+  "publishedAt": "2026-11-30T12:05:44.000Z",
+  "score": 100,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50698780",
+  "id": "b757fa173122",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "irrelevant": true
+ },
+ {
+  "url": "https://huggingface.co/papers/2611.40926",
+  "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-11-29T19:00:00.000Z",
+  "snippet": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size recurrent states with sparsely attended, latent-compressed key-value caches, and four-stream Gated Residual connections regulate information flow across depth. To balance cross-modal fusion with modality-specific specialization, a single token-level modality label coordinates three mech…",
+  "score": 26,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40926.png",
+  "id": "ba918429b757",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.327Z",
+  "summary": "Youtu-VL 2.0 is a native multimodal Mixture-of-Experts architecture; the Youtu-VL2.0-32B-A4B-Base model uses a Qwen3-VL vision encoder and a decoder interleaving KDA and gated DSA layers at 3:1, with modality-aware routing.",
+  "whyItMatters": "Another sparse multimodal MoE with hybrid recurrent/sparse-attention design aimed at efficient long context.",
+  "category": "models",
+  "importance": 2,
+  "entities": [
+   "Youtu-VL 2.0",
+   "Qwen3-VL"
+  ],
+  "storyId": "ba918429b757"
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "title": "How agents are reshaping software engineering",
+  "sourceId": "google-ai",
+  "publishedAt": "2026-11-30T17:00:00.000Z",
+  "snippet": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+  "id": "bfe2889e22df",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "Google Antigravity lead Varun Mohan discusses how autonomous agents and Gemini 4 are changing everyday software engineering.",
+  "whyItMatters": "Hints at Gemini 4's role in Google's coding-agent push.",
+  "category": "products",
+  "importance": 3,
+  "entities": [
+   "Google Antigravity",
+   "Varun Mohan",
+   "Gemini 4"
+  ],
+  "storyId": "bfe2889e22df"
+ },
+ {
+  "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+  "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-11-30T20:09:28.000Z",
+  "snippet": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+  "id": "c8cabeee555b",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "OpenAI's latest model identified the obscure French nobleman behind an anonymous 1808 sketchbook, a historical mystery.",
+  "whyItMatters": "Shows strong research and inference ability, and raises privacy and deanonymization concerns.",
+  "category": "models",
+  "importance": 3,
+  "entities": [
+   "OpenAI"
+  ],
+  "imageCheckedAt": "2026-12-01T07:47:13.926Z",
+  "storyId": "c8cabeee555b"
+ },
+ {
+  "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+  "sourceId": "ars",
+  "publishedAt": "2026-11-30T22:19:21.000Z",
+  "snippet": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
+  "id": "d2139d06df79",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:13.866Z",
+  "summary": "Valve canceled the February Steam Next Fest because its review process can't keep up with the recent substantial increase in submitted games, which Ars Technica attributes to AI-generated slop.",
+  "whyItMatters": "Shows generative AI flooding content platforms is now breaking curation and review pipelines, which affects indie devs relying on storefront events.",
+  "category": "business",
+  "importance": 3,
+  "entities": [
+   "Valve",
+   "Steam"
+  ],
+  "storyId": "d2139d06df79"
+ },
+ {
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "sourceId": "hf-blog",
+  "publishedAt": "2026-11-30T22:15:02.000Z",
+  "id": "e093bb0035b6",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "Hugging Face publishes its 'State of Open Source on Hugging Face: Fall 2026' report.",
+  "whyItMatters": "A useful snapshot of open model trends.",
+  "category": "open-source",
+  "importance": 2,
+  "entities": [
+   "Hugging Face"
+  ],
+  "storyId": "e093bb0035b6"
+ },
+ {
+  "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "sourceId": "openai",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "snippet": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+  "id": "e1c113cf7eac",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.327Z",
+  "summary": "Smart Biz iT founder Shawn Thornton uses OpenAI-powered 'dots' to coordinate tasks and follow-ups for his small team while developing the SecuriNav cyber coach for small businesses.",
+  "category": "products",
+  "importance": 1,
+  "entities": [
+   "OpenAI",
+   "Smart Biz iT"
+  ],
+  "storyId": "e1c113cf7eac"
+ },
+ {
+  "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "sourceId": "ars",
+  "publishedAt": "2026-11-30T17:22:08.000Z",
+  "snippet": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+  "id": "eed62689a4a9",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "Anthropic is delaying AI model training over safety and 'self-improvement' concerns, and is adding a 14-day waiting period meant as a 'speed limit' on AI self-improvement.",
+  "whyItMatters": "A frontier lab self-imposing a pause mechanism could shape release cadence and industry norms.",
+  "category": "policy",
+  "importance": 5,
+  "entities": [
+   "Anthropic"
+  ],
+  "storyId": "42e75c4eeacc"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+  "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+  "sourceId": "verge",
+  "publishedAt": "2026-11-30T19:14:07.000Z",
+  "snippet": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair staffing policies to prevent employees from jumping ship. In July Apple alleged that former engineers who joined OpenAI stole Apple…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "eee9eda9b8f7",
+  "fetchedAt": "2026-12-01T07:46:46.294Z",
+  "enrichedAt": "2026-12-01T07:47:06.328Z",
+  "summary": "OpenAI countersued Apple in California, alleging Apple stole confidential information via a former OpenAI employee, hindered competition, and used coercion and unfair staffing policies to block employee moves.",
+  "whyItMatters": "Escalates the legal fight between two major players over talent and trade secrets.",
+  "category": "policy",
+  "importance": 4,
+  "entities": [
+   "OpenAI",
+   "Apple"
+  ],
+  "storyId": "da0dc6110f11"
+ }
+]
