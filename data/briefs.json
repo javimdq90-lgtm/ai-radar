@@ -6,38 +6,41 @@
    "bb44245f7f58",
    "a4db7697599c",
    "e8e8e75816ef",
-   "16cce5f2ac5b"
+   "16cce5f2ac5b",
+   "88f88b2961c6",
+   "24249f769a7c",
+   "44a487b00a16"
   ],
-  "writtenAt": "2026-11-30T17:05:29.648Z",
-  "headline": "Nvidia adds compliance chiefs and chip tracking days before Huang testifies to Congress",
-  "dek": "Nvidia created three export-control roles and will require non-US neocloud customers to use Fleet Intelligence, as Jensen Huang prepares for closed House sessions Tuesday and a public Senate Banking hearing Thursday.",
+  "writtenAt": "2026-12-02T14:30:55.950Z",
+  "headline": "Huang tells Congress he did not know Alice Huang was a suspected spy, defends China chip sales",
+  "dek": "Nvidia's reinstated CEO gave closed-door House testimony Dec. 1, denied export-control violations and said he never got a defensive briefing on Alice Huang; a public Senate Banking hearing follows Dec. 3.",
   "keyPoints": [
-   "Nvidia is creating a Chief Compliance Officer, a Chief Security Officer and a VP of Global Intelligence/National Security; the compliance chief reports to both the CEO and the board.",
-   "Non-US neocloud customers must use Fleet Intelligence, open-source software that can supply location-verification data to regulators. It does not send data to Nvidia and cannot identify smuggled inventory on its own.",
-   "Huang testifies privately to House committees Tuesday and publicly to the Senate Banking Committee Thursday; General Counsel Tim Teter faces closed-door questions Wednesday.",
-   "Gigabyte says a GB300 server reportedly found in Shanghai was shipped to an unnamed Malaysian customer in late 2025, and that it does not know how it reached China.",
-   "Ai Lately counts four federal cases and eleven people charged since November 2025, naming roughly $974 million in diverted Nvidia chips and servers."
+   "In a five-page statement, Jensen Huang said he did not believe Alice Huang was a Chinese spy and never received a defensive intelligence briefing about her from the U.S. government.",
+   "Huang said Nvidia complied with all applicable export control laws and did not sell to any customer it believed was diverting chips to China.",
+   "Huang said he made serious mistakes, was unfaithful to his wife and takes full responsibility. Nvidia's board reinstated him Nov. 23 after he stepped down as CEO.",
+   "Nvidia is adding chief compliance and chief security officer roles and will require non-U.S. neocloud customers to use its Fleet Intelligence monitoring software.",
+   "Bloomberg reported a GB300 NVL72 rack at a Shanghai data center linked to Alice Huang; the Justice Department has taken over the Megaspeed investigation, per the Times."
   ],
-  "context": "Huang was temporarily removed as CEO last month after reports of affairs, including one with former Megaspeed CEO Alice Huang, whom US intelligence reportedly suspected of being a Chinese spy. Megaspeed is under criminal investigation over alleged diversion of export-banned Nvidia GPUs to China. Smuggling cases have multiplied while Washington debates which chips China may buy.",
-  "whatsNext": "Huang appears before House committees on Tuesday and the Senate Banking Committee on Thursday, with Teter questioned on Wednesday.",
+  "context": "Nvidia has lobbied for years for looser limits on chip sales to China while the U.S. restricts its most powerful products. Megaspeed, a Singapore-based customer reported to have bought $4.8 billion in Nvidia chips, has been investigated over suspected diversion. Separately, federal prosecutors have brought several smuggling cases involving Nvidia hardware.",
+  "whatsNext": "Huang is scheduled to testify publicly before the Senate Banking Committee on Dec. 3, and Nvidia general counsel Tim Teter faces closed-door questioning from House committees.",
   "article": {
    "whatHappened": [
-    "Nvidia announced on Monday that it will strengthen its export-control compliance, creating three senior positions: a Chief Compliance Officer, a Chief Security Officer and a Vice President of Global Intelligence/National Security. The compliance officer will report to both the CEO and the board, while the other two report to the CEO. The announcement follows Jensen Huang's reinstatement as CEO.",
-    "Nvidia will also require all non-US neocloud customers to use Fleet Intelligence, an open-source monitoring program launched in May. TechCrunch reports it can provide integrity and attestation data that could verify where GPUs are located. It does not send data directly to Nvidia and cannot unilaterally identify smuggled inventory. The aim is to make data easier for agencies such as the Bureau of Industry and Security to verify. Nvidia says it is also implementing the Commerce Department's recent remote-access rules.",
-    "The timing is close to Huang's testimony. He will be questioned behind closed doors Tuesday by three House committees, including intelligence and foreign affairs, about his relationship with Alice Huang and chip sales to intermediaries who may have passed hardware to China. On Thursday he faces a public Senate Banking Committee hearing. Tim Teter, Nvidia's general counsel, is questioned on Wednesday.",
-    "Separately, Gigabyte said on Monday that shipping records show servers reportedly found in Shanghai were first delivered to a Malaysian buyer in late 2025. Bloomberg reported that two Shanghai companies listed GB300 and GB200 systems in financing documents. Gigabyte says it had export permits, regards itself as a victim, and will halt supplies if a contract breach is confirmed."
+    "Nvidia CEO Jensen Huang testified behind closed doors on Capitol Hill on Dec. 1 before House committees including Foreign Affairs and the China Select Committee. Minutes before the session, a five-page statement was released in which he said he did not believe Alice Huang, a former Megaspeed executive, was a Chinese intelligence asset or spy.",
+    "Huang said he never received a defensive intelligence briefing about her from the U.S. government. Such briefings are meant to warn potential targets of foreign intelligence operations. TechCrunch notes that Secretary of State Marco Rubio reportedly warned senior officials about the relationship earlier this year. Huang also said he did not believe he gave her sensitive or confidential information.",
+    "On chip diversion, Huang said Nvidia has complied with all applicable export control and national security laws. He said the company did not sell restricted chips to any customer it believed was diverting or would divert them to China, and that to his knowledge Megaspeed had not diverted chips there.",
+    "In the statement he also apologized personally: he said he made serious mistakes, was unfaithful to his wife, and takes full responsibility. He stepped down as CEO last month after reports of the affairs, and the board reinstated him on Nov. 23 after input from senior levels of the U.S. government."
    ],
    "whyItMatters": [
-    "The new roles and tracking requirement are a response to a pattern that prosecutors have already documented. Ai Lately counts four federal cases since November 2025 in which front companies bought restricted Nvidia hardware, paperwork named false buyers, and brokers in Southeast Asia rerouted it to China. Eleven people have been charged, with roughly $974 million in chips and servers named. Nvidia has said diversion is a losing proposition and that enforcement is rigorous and effective.",
-    "Fleet Intelligence has limits. Because it does not report to Nvidia and cannot flag smuggling alone, its value depends on regulators using the data and on customers running it. Whether it would catch a front company that is determined to hide a shipment is an open question the coverage does not answer.",
-    "The politics are also unsettled. The Verge reports that House Democrats and Senate Minority Leader Chuck Schumer are unlikely to drop the matter, and that some Republicans have voiced skepticism about Huang's return and alleged pressure from President Trump to reinstate him. Analysts quoted by Ai Lately note that prosecution continues even as the White House weighs allowing some H200 sales to China."
+    "The testimony joins two disputes: Huang's personal conduct and Nvidia's China strategy. Huang restated his long-held view that selling chips to China, within limits, serves American interests, arguing that restrictions can hand Huawei a protected home market. He also conceded that not every sale should be permitted and that national security must set the boundaries.",
+    "The diversion question has support in outside reporting. Bloomberg reported a GB300 NVL72 rack at a Shanghai data center linked to Alice Huang, though Huang once said such racks were too big to smuggle. Gigabyte said shipping records showed the servers were first delivered to Malaysia in 2025. Separately, prosecutors have charged eleven people in four cases naming about $974 million in diverted Nvidia chips and servers, according to ailately.com.",
+    "Nvidia is responding with structural changes: new chief compliance and chief security officer roles, and mandatory Fleet Intelligence monitoring for non-U.S. neocloud customers. The Verge reports that Republicans as well as Democrats have voiced skepticism about Huang's return and about President Trump's reported pressure on the board."
    ],
    "whatToWatch": [
-    "Watch what Huang and Teter say about Alice Huang, Megaspeed and Nvidia's sales to intermediaries, and whether the Senate Banking hearing produces commitments or follow-up demands from lawmakers on either side.",
-    "Also watch the Shanghai data center. Bloomberg reported Blackwell hardware running there, and Ai Lately says the Justice Department is already investigating the backer of a Megaspeed-linked data center. Gigabyte has not named its Malaysian customer or said whether it has any link to Megaspeed."
+    "Huang faces the Senate Banking Committee in a public hearing on Dec. 3, the first time his answers will be given in open session. The Verge reports that Teter, the general counsel, will be questioned in a closed-door House session.",
+    "Beyond this week, lawmakers including House Democrats and Senate Minority Leader Chuck Schumer are not expected to drop the issue, and the Justice Department's investigation of Megaspeed continues."
    ],
    "pullQuote": {
-    "text": "We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead.",
+    "text": "Restricting U.S. suppliers can give companies such as Huawei a protected home market to build scale, develop technologies and standards that compete with ours",
     "by": "Jensen Huang, Nvidia CEO"
    }
   }
@@ -337,6 +340,47 @@
    "pullQuote": {
     "text": "Neon is the talk of the town!",
     "by": "Latent Space"
+   }
+  }
+ },
+ "1ce9d49b2793": {
+  "storyId": "1ce9d49b2793",
+  "itemIds": [
+   "1ce9d49b2793",
+   "669d1d46ca79",
+   "9481c9bad7bc",
+   "488644cd2609"
+  ],
+  "writtenAt": "2026-12-02T14:30:20.982Z",
+  "headline": "Freehand paper argues agent harnesses should leave decisions to frontier models",
+  "dek": "A new paper, Freehand, applies the Bitter Lesson to agent harnesses, saying preset prompts, tools, timeouts and compaction rules help weak models but constrain frontier ones, and proposes a minimal general-purpose harness.",
+  "keyPoints": [
+   "Freehand argues preset prompts, tools, timeouts and compaction rules help weak models but constrain frontier models; its harness leaves those decisions to the model.",
+   "An essay at zmievsa.org says workflows get outdated by each new model, citing Dan Luu's Zstd tests and a DeepSWE result for near-bare mini-swe-agent.",
+   "Maarten Grootendorst's guide compares four harnesses, Pi, OpenCode, Hermes and OpenClaw, and says the same LLM becomes four different agents in each.",
+   "Grootendorst says harness influence on output is arguably equal to or greater than the model's, a contrast with the minimalist argument.",
+   "A Hugging Face post covers configuring harnesses, using lessons from the VAKRA benchmark applied to the CUGA agent."
+  ],
+  "context": "The Bitter Lesson, Rich Sutton's argument that general methods scaling with compute beat hand-encoded knowledge, has been applied to many areas of AI. Agent harnesses, the scaffolding of prompts, tools and memory around a model, have become a major engineering focus as coding agents spread. The debate is how much of that scaffolding still helps as models improve.",
+  "article": {
+   "whatHappened": [
+    "A paper titled Freehand, listed on Hugging Face Daily Papers, argues that the Bitter Lesson now applies to agent harnesses. Its authors say preset prompts, tools, timeouts and compaction rules help weak models but constrain frontier ones.",
+    "The paper introduces a general-purpose harness that leaves those decisions to the model rather than fixing them in advance. The coverage provided includes only a short summary of the paper, so details of its method and results are not available here.",
+    "Related commentary appeared the same day. An essay on zmievsa.org argues that every AI workflow, from prompt engineering to harness engineering to software factories, is made obsolete by the next model. It cites Dan Luu's tests of 26 testing instructions on agents implementing Zstd, where plain no-instruction runs did well above average.",
+    "The essay also cites Kun Chen's measurement that asking agents to do test-driven development makes them worse, and a DeepSWE result in which near-bare mini-swe-agent matched or beat Claude Code and Codex CLI."
+   ],
+   "whyItMatters": [
+    "Harness design is now a large part of how coding and assistant agents are built. Maarten Grootendorst's visual guide compares four harnesses, Pi, OpenCode, Hermes and OpenClaw, and notes that placing the same LLM in each yields four different agents. Pi is minimal, OpenCode uses a shared server, Hermes loops skills back into memory, and OpenClaw has more than 30 chat channels.",
+    "Grootendorst says the harness arguably has an equal and perhaps greater influence on output than the model choice. That sits in some tension with the Freehand and zmievsa.org view, though the two are not strictly opposed: the minimalist argument is that heavy constraints hurt frontier models, not that the harness is irrelevant.",
+    "The zmievsa.org author limits the claim to frontier models. He says many workflows remain valid for smaller models, such as 27b-sized Qwen models. That matches Freehand's summary, which says presets help weak models. The practical question for builders is where the line between weak and frontier falls, which the coverage does not settle."
+   ],
+   "whatToWatch": [
+    "The main open question is whether Freehand's results hold up across benchmarks and models, and how it compares with established harnesses. The coverage does not describe its evaluation.",
+    "Grootendorst chose to snapshot the harnesses because they update quickly, so the comparisons may shift as these projects change."
+   ],
+   "pullQuote": {
+    "text": "The model itself is stateless (which means it doesn’t change or remember what happened in the past).",
+    "by": "Maarten Grootendorst"
    }
   }
  },
@@ -1408,51 +1452,6 @@
    }
   }
  },
- "9b7dd4a7a685": {
-  "storyId": "9b7dd4a7a685",
-  "itemIds": [
-   "9b7dd4a7a685",
-   "b394caaea480",
-   "60b3e2f69130",
-   "d906f2ca87fc",
-   "41a783f21e16",
-   "07912041c313",
-   "4505f5f4bd09"
-  ],
-  "writtenAt": "2026-11-01T21:15:40.632Z",
-  "headline": "Alphabet loses $500B in value after admitting AI Mode earns less than classic Search",
-  "dek": "Alphabet's Q3 revenue rose 25% to $127.6 billion, but Search growth slowed to 12% and Google said AI Mode monetizes less, sending shares down about 12% as it expands AI ads globally.",
-  "keyPoints": [
-   "Alphabet's Q3 revenue rose 25% to $127.6 billion; Search grew 12%, down from 17% in Q2 and 19% in Q1, and EPS was $2.12 against a $3.02 consensus (Ars Technica).",
-   "Philipp Schindler said strong AI Mode query growth hurt results because of lower monetization; Google is expanding AI Mode ads to international markets and adding multi-turn ads in the US.",
-   "Shares fell over 12% to a six-month low, cutting market value from $3.97 trillion to $3.46 trillion, per the BBC.",
-   "Google Cloud revenue rose 103% to $30.7 billion; Google expects 2026 capex of $195 billion to $205 billion and more than $300 billion in 2027.",
-   "Free cash flow was negative $9.06 billion, per Ars Technica, and the Nasdaq had its worst monthly slide since March 2025."
-  ],
-  "context": "Google has spent two years moving Search toward Gemini-powered AI Overviews and AI Mode, while chatbots such as ChatGPT and Claude compete for the same queries. Investors have worried that AI answers would cannibalize ad-supported search. This is the first time Google has tied weaker Search results to AI Mode monetization, and it landed amid broader concern over AI spending.",
-  "whatsNext": "Watch the international rollout of AI Mode ads and whether Google shows AI Mode monetization closing the gap with traditional search in coming quarters.",
-  "article": {
-   "whatHappened": [
-    "Alphabet reported third-quarter results on Wednesday showing revenue of $127.6 billion, up 25% from a year earlier. Search revenue growth slowed to 12%, from 17% in the second quarter and 19% in the first. Earnings per share were $2.12 against a consensus of $3.02, according to Ars Technica, and the stock fell sharply in following sessions.",
-    "On the earnings call, chief business officer Philipp Schindler said growth in AI Mode queries weighed on results because of lower monetization. Ars Technica reports that each AI Mode query earns less than a comparable web search, with fewer ads that cost less. Schindler also said he felt \"very good about our trajectory\" with the AI-focused search product, per the BBC.",
-    "Google announced it is expanding ads in AI Mode into international markets, its first global push for ads in AI Overviews and AI Mode. In the US it is adding multi-turn ads that change as users go back and forth with the chatbot. Schindler said click-through rates for sponsored product listings in AI Mode are comparable to organic listings.",
-    "Alphabet lost just over $500 billion in market value on Thursday, falling from $3.97 trillion to $3.46 trillion, the BBC reported. Shares dropped more than 12% to a six-month low, and fell a further 1.4% on Friday."
-   ],
-   "whyItMatters": [
-    "The disclosure puts numbers on a long-standing worry: that AI-generated answers reduce the ad inventory that funds Search. Google's own AI summaries are now cited as a factor in slower Search growth. Reddit, which fell 29% on Friday, separately warned that Google's AI-driven search was hurting referral traffic.",
-    "The spending side adds pressure. Ars Technica reports quarterly capital expenditure of $51.4 billion, a 2026 range of $195 billion to $205 billion and a 2027 target above $300 billion. Free cash flow was negative $9.06 billion. Cloud revenue rose 103% to $30.7 billion, which Google points to as justification, though Ars notes that cloud demand partly depends on venture-funded AI companies.",
-    "Alphabet was not alone. The BBC reports that Amazon posted negative cash flow of $42 billion, and Intel fell 28% on Friday. Analyst Tracy Woo of Forrester said the Search results highlight the challenge of funding AI investment while maintaining established businesses. Former Google ads chief Kim Scott framed the hit as Google choosing to cannibalize itself rather than let a rival do it."
-   ],
-   "whatToWatch": [
-    "The main open question is whether AI Mode ads, now spreading internationally and gaining multi-turn formats, can narrow the monetization gap. Ars Technica notes Schindler cautioned that advertisers may need time to see the value of AI search ads.",
-    "Market sentiment is the other test. XTB's Kathleen Brookes said continued weakness in AI stocks in the coming days could suggest the AI trade is past its peak, though she noted November is typically a strong month."
-   ],
-   "pullQuote": {
-    "text": "It’s worth noting that the strong growth in AI Mode queries had an impact because of the lower monetization we were seeing in AI Mode.",
-    "by": "Philipp Schindler, Google chief business officer"
-   }
-  }
- },
  "9d5c4f64f5c7": {
   "storyId": "9d5c4f64f5c7",
   "itemIds": [
@@ -1839,6 +1838,46 @@
    }
   }
  },
+ "bb5e70027525": {
+  "storyId": "bb5e70027525",
+  "itemIds": [
+   "bb5e70027525",
+   "43877257e4a7"
+  ],
+  "writtenAt": "2026-12-02T14:30:10.819Z",
+  "headline": "Amazon releases Ergo, its first open-weight model, a 1.1 trillion-parameter system",
+  "dek": "Amazon's Ergo has 55B active parameters, a 1M-token context window and runs at over 400 tokens per second on Trainium3 via Bedrock, priced at $1 per million input and $3 per million output tokens.",
+  "keyPoints": [
+   "Ergo is Amazon's first internally developed open-weight model: 1.1T parameters, 55B active per token, up to 1M tokens of context, aimed at coding and long-horizon agent tasks.",
+   "AWS advertises over 400 output tokens per second on Trainium3 through Bedrock, at $1 per million input tokens and $3 per million output tokens.",
+   "A limited Turbo preview claims 2,200 output tokens per second on Trainium3SR, a new SRAM-based chip system.",
+   "Artificial Analysis scored Ergo 38 on its Intelligence Index, the highest among US open-weight models in its comparison, behind only Kimi K3.1 Pro.",
+   "The license requires a separate agreement for model-as-a-service operators and affiliates above $20M in gross revenue over 12 months."
+  ],
+  "context": "Open-weight leadership has largely sat with Chinese labs, and US cloud providers have mostly resold proprietary models such as Claude and GPT. Amazon is now building its own model alongside its own chips, as Microsoft is also doing. The pitch rests on enterprise worries about what model makers do with customer prompts and data.",
+  "whatsNext": "Watch for Trainium4, which Amazon says is slated for the second half of 2027, and for how widely the Turbo preview is opened up.",
+  "article": {
+   "whatHappened": [
+    "Amazon on Tuesday released Ergo, its first internally developed open-weight AI model, during its re:Invent conference. Ergo has 1.1 trillion parameters, uses 55 billion per token, and accepts up to 1 million tokens of context. Amazon positions it for software engineering and long-horizon agent tasks.",
+    "Enterprises can download the weights and run them on their own infrastructure, or serve them with SGLang and vLLM. Weights ship in BF16, MXFP8 and MXFP4 formats. TechCrunch notes the model is optimized for Amazon's own chips, so running it elsewhere may be less straightforward at first.",
+    "AWS advertises more than 400 output tokens per second on its Trainium3 chip through Amazon Bedrock, priced at $1 per million input tokens and $3 per million output tokens. A limited Turbo preview claims 2,200 tokens per second on Trainium3SR, a new disaggregated inference setup using an SRAM-based chip.",
+    "Artificial Analysis scored Ergo 38 on its Intelligence Index, seven points above Inkling 2 Small and the best among US open-weight models in its comparison, just behind Kimi K3.1 Pro. Ergo reportedly matches GPT-6.1 Terra at medium reasoning, though it uses about 139K output tokens per task against roughly 11K for Terra."
+   ],
+   "whyItMatters": [
+    "Amazon says Ergo answers a demand for a US-made model that lets companies keep their prompts and data, which TechCrunch calls \"context exhaust,\" away from proprietary model makers. Microsoft CEO Satya Nadella warned enterprises about this last summer, and Microsoft is also building its own models on its own hardware. TechCrunch notes the argument doubles as marketing for cloud providers selling their own AI services.",
+    "The design also reflects a hardware strategy. AWS chips vice president Ron Diamant said that after Peter DeSantis was put in charge of a group combining AGI, chips and quantum computing, chip and model teams worked closely together and found that existing model shapes were not ideal for the hardware. Amazon hopes to cut its own costs and pass savings to customers.",
+    "Ergo is positioned as a faster or cheaper option beside Claude and GPT on Bedrock, not a replacement. Diamant said Amazon's engineers still use Claude in some cases, and Ergo where time or cost per task matters most."
+   ],
+   "whatToWatch": [
+    "The license permits commercial use, fine-tuning and redistribution, but hosting Ergo as an API above the $20M revenue threshold needs a separate deal, and safety circumvention is restricted. How providers outside AWS respond to those terms is an open question.",
+    "Amazon's roadmap lists Trainium4 for the second half of 2027, with a claimed 10 times the compute and 5 times the memory bandwidth of Trainium3. Independent tests of Ergo's speed claims off Amazon's hardware will show how portable the performance is."
+   ],
+   "pullQuote": {
+    "text": "There are cases where we like using Claude, and again, there are cases where the time per task and cost per task are the main objective",
+    "by": "Ron Diamant, AWS chips vice president"
+   }
+  }
+ },
  "bccee91cf811": {
   "storyId": "bccee91cf811",
   "itemIds": [
@@ -2059,45 +2098,6 @@
    "pullQuote": {
     "text": "Nvidia is under pressure to do things differently, and a new WSJ report shows how far that’s going.",
     "by": "TechCrunch"
-   }
-  }
- },
- "ca130899e453": {
-  "storyId": "ca130899e453",
-  "itemIds": [
-   "ca130899e453"
-  ],
-  "writtenAt": "2026-11-02T13:38:46.428Z",
-  "headline": "China proposes export controls on frontier AI models, agents and chip design",
-  "dek": "China's commerce and science ministries proposed adding 23 AI technologies to export restrictions, including model weights above 10^26 FLOPs, and imposed an interim registration requirement that applies now.",
-  "keyPoints": [
-   "Announcement No. 48, issued October 16, 2026, proposes 40 catalogue additions: 23 in AI, 5 in biomedicine and 12 in photovoltaics, split into 14 prohibited and 26 restricted items.",
-   "Model weights and related know-how are restricted if a model meets any one test: 10^26 FLOPs, 2 trillion parameters, or a global top-10 position on rankings or call volume.",
-   "The catalogue additions are a draft open for comment until November 15, 2026; the pre-export registration requirement is in effect now, including for exports already begun.",
-   "MOFCOM says API, app, web, SaaS and lightweight on-device use do not count as exporting a model; local deployment outside China does.",
-   "MOFCOM's spokesperson called the revision routine and said it \"does not target any specific country, region, or entity.\""
-  ],
-  "context": "China's export catalogue has been revised several times since 2001; the 2020 revision added recommendation-algorithm technology and complicated the proposed TikTok sale. ChinaTalk notes the 10^26 FLOP threshold mirrors the figure in the 2023 U.S. executive order and the since-rescinded 2025 AI Diffusion rule. Frontier AI supply chains now face formal outbound controls from both of the largest AI-producing jurisdictions.",
-  "whatsNext": "The draft catalogue is open for comment until November 15, 2026, and the interim registration requirement stays in force until the revised catalogue takes effect.",
-  "article": {
-   "whatHappened": [
-    "China's Ministry of Commerce (MOFCOM) and Ministry of Science and Technology issued Announcement No. 48 of 2026 on October 16, 2026. It proposes adding 40 technologies to the Catalogue of Technologies Prohibited or Restricted from Export, 23 of them in artificial intelligence, and it sets an interim pre-export registration requirement that is already in effect.",
-    "The catalogue changes are a draft open for comment until November 15, 2026. Under the draft, model weights, key checkpoints, source code, architecture and training and inference know-how are restricted if a model meets any one of three tests: at least 10^26 FLOPs of training compute, at least 2 trillion parameters, or a global top-10 position on public rankings, call volume or comparable measures at the time of export.",
-    "Agents are controlled separately from models. Planning, multi-agent coordination, tool use and game-theoretic decision technologies are restricted above set benchmarks, and high-performance agents built for critical infrastructure, defense or core government use are prohibited outright. Across AI, biomedicine and photovoltaics the draft lists 14 prohibited and 26 restricted items. The annex excludes technology already in the public domain through open-source release or academic publication.",
-    "Until the revised catalogue takes effect, exporters must register through MOFCOM's unified business platform before exporting any listed technology. Triggers are transfer of ownership abroad, licensing for overseas use, a change of ownership or control to a foreign entity, and other cases MOFCOM designates. Exporters must judge for themselves whether a technology is in scope."
-   ],
-   "whyItMatters": [
-    "The line between service access and custody determines most enterprise exposure. MOFCOM says API, app, web, SaaS and lightweight on-device use are not exports of a large model, while deploying a restricted model locally outside China is, though automatic licensing may apply on a Chinese company's own overseas cloud. Analysts also warn that licensing deals, ownership changes and possibly intra-group code sharing could require registration.",
-    "Earlier revisions touched AI only narrowly; the 2020 additions covered personalized recommendation and AI interaction interfaces. This draft reaches model weights, agent architectures and offensive cyber capability with explicit thresholds. ChinaTalk estimates no released Chinese model currently exceeds the 10^26 FLOP threshold, so the compute and parameter tests may bite less than the ranking test.",
-    "That ranking test is dynamic: a model below the compute and parameter thresholds can become restricted if it reaches the global top 10 when exported. ChinaTalk calls it \"by far the most up-for-interpretation\" criterion. MOFCOM describes the revision as routine, grounded in Article 20 of the Foreign Trade Law, and aimed at preventing uncontrolled diffusion while protecting legitimate cooperation."
-   ],
-   "whatToWatch": [
-    "The comment period closes November 15, 2026, after which the final catalogue could differ from the draft, particularly on how the ranking and call-volume criteria are defined.",
-    "Also open is how exporters and provincial licensing authorities interpret the registration form, since companies must self-assess scope and licensing is administered provincially, though central authorities have intervened in prominent cases."
-   ],
-   "pullQuote": {
-    "text": "does not target any specific country, region, or entity",
-    "by": "MOFCOM spokesperson"
    }
   }
  },
@@ -2645,6 +2645,47 @@
    }
   }
  },
+ "edc6d3799d60": {
+  "storyId": "edc6d3799d60",
+  "itemIds": [
+   "edc6d3799d60",
+   "b9f86688f0e4",
+   "34a3a49e940f"
+  ],
+  "writtenAt": "2026-12-02T14:30:30.660Z",
+  "headline": "Google lets users opt out of AI training without turning off search history",
+  "dek": "Google is adding a stand-alone setting to block generative AI training on Search, Maps and Shopping activity while keeping Search Services History on, reversing an all-or-nothing policy; rollout is global over coming months.",
+  "keyPoints": [
+   "Google says users can keep Search Services History on and opt out of having future activity in Search services, including Search, Maps and Shopping, used to train generative AI models.",
+   "The setting will roll out globally over the coming months and be managed from the Search Services History page.",
+   "The change reverses an earlier policy that required turning off Search Services History entirely to block AI training across services including Flights, News, Hotels and Translate.",
+   "Google did not give a reason for the reversal. The EFF and Consumer Federation of America had criticized the burden on consumers.",
+   "On August 26, law firm Migliaccio & Rathod LLP announced an investigation into Google's Search Services History AI training practices."
+  ],
+  "context": "Earlier this year Google changed its policy so that blocking AI training on activity across its services meant switching off Search Services History altogether. Advocacy groups objected, and a law firm opened an investigation. The reversal comes amid wider scrutiny of how tech companies use personal data to train generative AI models.",
+  "whatsNext": "Watch for the setting's actual arrival in user accounts over the coming months, and whether the law firm's investigation leads to any legal claims.",
+  "article": {
+   "whatHappened": [
+    "Google is rolling out a new setting that lets users opt out of having their activity used to train generative AI models without turning off their search history. The company announced the change on its corporate blog on Monday, and says it will reach users globally over the coming months.",
+    "According to Google, users can keep Search Services History on and opt out of having their future activity in Search services, including Google Search, Maps and Shopping, used for AI training. The control will be managed from the Search Services History page.",
+    "The change reverses a policy announced earlier this year. Under it, the only way to block AI training on activity across services such as Search, Maps, Shopping, Flights, Hotels, News and Translate was to switch off Search Services History entirely. TechCrunch described the earlier opt-out as an all-or-nothing choice rather than a stand-alone control.",
+    "The Verge notes that the history setting also determines whether Google can use activity to personalize its apps. With the update, users can keep autocomplete and review past searches without that activity feeding AI training."
+   ],
+   "whyItMatters": [
+    "Google did not say why it changed course, but the earlier policy had drawn criticism. TechCrunch reports that the Electronic Frontier Foundation and the Consumer Federation of America raised concerns about the burden the change placed on consumers to protect their data.",
+    "The reversal also follows a possible legal fight. On August 26, consumer protection firm Migliaccio & Rathod LLP announced an investigation into Google's Search Services History AI training practices, looking at privacy-related claims and claims over unfair or deceptive trade practices. Whether that investigation influenced Google's decision is not stated in the coverage.",
+    "For users, the practical effect is that a convenience feature, a saved and searchable history, no longer has to be traded against control over AI training. The new setting covers future activity, and the coverage does not say what happens to data already collected."
+   ],
+   "whatToWatch": [
+    "The rollout is staged over the coming months, so availability will vary by account at first. Google has not given a specific date.",
+    "It is also unclear how the setting will treat services outside Search, Maps and Shopping that the earlier policy covered, such as Flights, Hotels, News and Translate. Google's announcement names only the first three."
+   ],
+   "pullQuote": {
+    "text": "you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
+    "by": "Google"
+   }
+  }
+ },
  "f1b7c64ada91": {
   "storyId": "f1b7c64ada91",
   "itemIds": [
@@ -2735,39 +2776,44 @@
    "f85e2047fdfb",
    "1af241637b31",
    "a034944dd9a6",
+   "6c34bdce1e87",
    "634c2ce0d7b8",
    "0e3bf56e0ae9",
-   "7bc72847fe41"
+   "7bc72847fe41",
+   "e238c675d14d",
+   "cdef79e1a209",
+   "0002da8f9802"
   ],
-  "writtenAt": "2026-12-01T07:48:03.923Z",
-  "headline": "Anthropic says its AI has not broken current encryption, after weekend of RSA rumors",
-  "dek": "After rumors that Claude had cracked RSA-2048, Anthropic published four theoretical papers and a cryptographers' group said the results fall far short of compromising current NIST standards.",
+  "writtenAt": "2026-12-02T14:30:43.748Z",
+  "headline": "Anthropic publishes lattice cryptography results; RSA-2048 not broken, review group says",
+  "dek": "Anthropic released four papers showing a quantum algorithm against structured lattices behind ML-KEM and ML-DSA, but it and a 21-member review group say it has no practical impact today.",
   "keyPoints": [
-   "Anthropic released four theoretical papers Monday and wrote that the results \"do not have practical, real-world consequences for today's security systems.\"",
-   "Engineer Steve Weis announced a Cryptography Incident Review Group of cryptographers from Stanford, MIT and IBM Research to handle disclosure of any high-profile break.",
-   "The group says Anthropic showed some members post-quantum cryptography results on November 16th that fall far short of compromising current NIST standards.",
-   "Rumors that Claude had cracked 2048-bit RSA spread on X; Elon Musk replied that he had heard this from a few people. No evidence emerged.",
-   "Coinbase's Jeff Lunglhofer says the reported work is a quantum algorithm on module lattices with no practical application, and even its implications are uncertain."
+   "Anthropic released four cryptography papers Monday, saying the results \"do not have practical, real-world consequences for today's security systems.\" Rumors had claimed its AI cracked 2048-bit RSA.",
+   "The work is a quantum algorithm against structured lattices, which underpin the post-quantum standards ML-KEM and ML-DSA, and it only beats prior methods at very large key sizes.",
+   "The Cryptography Incident Review Group, a panel of 21 experts, calls the attack's scale \"galactic\" and says it needs large-scale quantum computation; it urges continuing the move to post-quantum cryptography.",
+   "The group expects the attack to be improved soon; the open question is whether that would reduce the cost of breaking NIST standards.",
+   "The Verge reports Anthropic shares were up 40 percent on Tuesday from last Wednesday, before the papers were released."
   ],
-  "context": "Scott Aaronson wrote last week that he was virtually certain frontier labs held cryptanalysis-relevant results, which fed the speculation. RSA security rests on the difficulty of factoring large numbers, and Shor's algorithm would break it only on a quantum computer that does not yet exist. Much web traffic has already moved to post-quantum key exchange, which is why lattice-based schemes matter in this episode.",
-  "whatsNext": "Cryptographers will scrutinize Anthropic's four papers and the CIRG statement to judge whether the quantum module-lattice result holds up.",
+  "context": "Post-quantum cryptography has been built up for years, with NIST running a competition for standards meant to resist future quantum computers, because RSA and elliptic-curve systems are expected to fall to such machines. Structured lattices underpin the replacement algorithms, so a weakness there matters even if theoretical. The episode also shows AI labs' models being used for cryptanalysis, with disclosure norms still being worked out.",
+  "whatsNext": "Watch whether researchers improve the attack in the coming months, which the review group calls reasonable to expect, and whether any improvement lowers the cost of breaking NIST standards.",
   "article": {
    "whatHappened": [
-    "Anthropic says its AI has not broken current encryption standards, ending a weekend of speculation. Early Sunday, Anthropic engineer Steve Weis posted on X a link to a bare-bones site for a Cryptography Incident Review Group, made up of cryptographers from institutions including Stanford, MIT and IBM Research. Its stated goal was handling advances in the field, including how to disclose a high-profile break in today's encryption.",
-    "On Monday evening Anthropic published four theoretical papers. \"The results do not have practical, real-world consequences for today's security systems,\" the company wrote. The group's statement said Anthropic showed some members mathematical results on post-quantum cryptography on November 16th. It said they fell far short of compromising current NIST standards and that the industry should keep moving toward post-quantum cryptography.",
-    "The group also urged AI labs to work with cryptographers to stress-test current and future systems and to be transparent about what they tried, which systems resisted attack, and how much effort went into each."
+    "Anthropic on Monday published four papers on cryptography, ending days of speculation that one of its AI models had broken 2048-bit RSA, the encryption standard widely used for internet infrastructure and financial data. The company said the results \"do not have practical, real-world consequences for today's security systems.\"",
+    "The papers describe an algorithm, found with Anthropic's models, that could solve some of the math problems underlying two post-quantum standards, ML-KEM and ML-DSA, faster than previously known methods, but only for very large key sizes. It targets structured lattices, a branch of mathematics used in post-quantum cryptography.",
+    "The rumors began building last week. Scott Aaronson wrote about talk of AI labs holding \"bombshells for cryptography,\" Nature picked up the story, and Elon Musk replied that he had \"heard this from a few people.\" Early Sunday, Anthropic engineer Steve Weis posted a link to the Cryptography Incident Review Group, whose members come from institutions including Stanford, MIT and IBM Research.",
+    "The group's statement says Anthropic showed some members results on November 16th. It says the attack requires vastly more computation than earlier attacks, which are already beyond practical reach, and also needs large-scale quantum computation, which is far costlier than classical computing at comparable scale."
    ],
    "whyItMatters": [
-    "The rumor mill ran well ahead of the evidence. Scott Aaronson wrote about unclear bombshells for cryptography, Nature picked up the story, and app developer Franz Bruckhoff posted a claim that Anthropic's model had cracked 2048-bit RSA, which Elon Musk said he had heard from others. Cryptographer Nadim Kobeissi said he had obtained the forthcoming paper and that it was not about RSA-2048. Coinbase's Jeff Lunglhofer described it as a quantum algorithm on module lattices with no practical application.",
-    "MIT Technology Review noted that factoring in polynomial time would threaten RSA without waiting for quantum hardware, but said there was no evidence of that beyond rumors. It also noted that much web traffic already uses post-quantum key exchange and that iMessage and WhatsApp do not rely on RSA.",
-    "The episode shows how AI labs are becoming players in cryptanalysis. MIT professor Vinod Vaikuntanathan argued that frontier models must be tasked with trying to break cryptography, and that its future cannot rest on hoping existing assumptions survive AI. Lunglhofer said that if the result holds up, the quantum security of module lattices is weaker than expected, though that is not certain."
+    "The result is the reverse of what the rumors described. Instead of breaking RSA, which quantum computers are expected to threaten, it applies to the algorithms meant to replace it. Anthropic says it still considers ML-KEM and ML-DSA among the strongest public key algorithms available, but that the results lower its long-term confidence in structured lattices.",
+    "Christopher Peikert, a University of Michigan professor and group member, told The Verge the security gained from such systems is less than previously expected, though the required computer is \"difficult to conceive.\" Ali El Kaafarani, CEO of PQShield, said nothing in the findings suggests organisations should pause migration, and that the immediate quantum risk remains with RSA and elliptic-curve cryptography.",
+    "The episode also bears on how AI labs handle security findings. The review group urged labs to work with cryptographers to stress-test systems and to be transparent about what they tried and which systems resisted. MIT's Vinod Vaikuntanathan argued the future of cryptography cannot depend solely on hoping existing assumptions survive AI."
    ],
    "whatToWatch": [
-    "Watch for independent review of the four papers, since the module-lattice result is described as conditional on holding up. Also watch whether other labs, including OpenAI, which Aaronson also mentioned, disclose similar results through the review group or otherwise."
+    "The main open question is improvement. The group says it is reasonable to expect the attack to be refined soon, and that the key issue is whether such refinements reduce the cost of breaking NIST standards or other practical structured-lattice systems. Cryptographer Nadim Kobeissi noted that impractical attacks have sometimes been sharpened quickly, though he said he does not think that is likely here."
    ],
    "pullQuote": {
-    "text": "The results do not have practical, real-world consequences for today’s security systems,",
-    "by": "Anthropic"
+    "text": "Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic",
+    "by": "Cryptography Incident Review Group"
    }
   }
  },
