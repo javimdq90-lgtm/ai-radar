@@ -1,0 +1,251 @@
+{
+ "number": 21,
+ "date": "2026-12-03T07:00:15.581Z",
+ "subject": "Amazon's Ergo is a 1.1T-parameter open-weight model",
+ "preview": "Nvidia and SpaceX plan AI servers in orbit, and Valve cancels Steam Next Fest.",
+ "intro": "The theme this week is who owns the whole stack: Amazon with its own model and chips, Nvidia and SpaceX looking past the ground entirely. The side effects of cheap AI output keep surfacing elsewhere too, in storefronts and bankruptcy court.",
+ "sections": [
+  {
+   "heading": "The big one",
+   "stories": [
+    {
+     "storyId": "bb5e70027525",
+     "headline": "Amazon releases Ergo, its first open-weight model",
+     "body": "Ergo has 1.1 trillion parameters, 55B active per token and up to 1M tokens of context, aimed at coding and long-horizon agent tasks. AWS advertises over 400 output tokens per second on Trainium3 via Bedrock, at $1 per million input and $3 per million output tokens. Artificial Analysis scored it 38, the top US open-weight model in its comparison, behind only Kimi K3.1 Pro.",
+     "why": "Open-weight leadership has mostly sat with Chinese labs, and Amazon now offers a US alternative on its own chips. Check the license: model-as-a-service operators and affiliates above $20M in revenue need a separate agreement."
+    }
+   ]
+  },
+  {
+   "heading": "Compute",
+   "stories": [
+    {
+     "storyId": "3492d6e522cb",
+     "headline": "Nvidia and SpaceX unveil AI servers built for satellites",
+     "body": "Nvidia co-designed the Kyber Galaxy AI server with SpaceX. It links 72 Rubin GPUs and 36 Vera CPUs in a radiation-tolerant satellite package. It is part of SpaceX's Starmind plan for up to 1 million AI data center satellites, launching next year. Separate reporting says SpaceX plans to launch $19 billion of chips annually, and that air pollution rules could complicate its planned fuel cell power.",
+     "why": "Orbital compute is being treated as a real answer to ground-side power and land limits, though permitting and power still look like open problems."
+    }
+   ]
+  },
+  {
+   "heading": "Platforms and policy",
+   "stories": [
+    {
+     "storyId": "d2139d06df79",
+     "headline": "Valve cancels February's Steam Next Fest",
+     "body": "Valve called off the February 2027 Steam Next Fest because its review process can't keep up with a substantial surge in game submissions. Ars Technica ties the surge to AI-generated slop, and indie developers have been complaining about it. Valve says it will focus on improving build review ahead of the June 2027 edition.",
+     "why": "Generative AI flooding a platform is now breaking review pipelines, and indie developers who rely on storefront events pay for it."
+    },
+    {
+     "storyId": "94a93f551a86",
+     "headline": "Bankrupt Character.AI moves to sell user data for $10M",
+     "body": "Character.AI, once valued at over $1B, is poised to sell its user data for $10M to an anonymous bidder. A group of 42 state attorneys general is trying to block the sale. They argue the buyer would not have to honor the company's privacy policy, which is the core of the dispute.",
+     "why": "The outcome could set the precedent for what happens to user conversations when an AI startup fails."
+    }
+   ]
+  },
+  {
+   "heading": "Products",
+   "stories": [
+    {
+     "storyId": "aba36b777309",
+     "headline": "Google reportedly plans to turn Search into a personal agent",
+     "body": "Per Business Insider, an internal roadmap for 2027 and beyond from Search head Liz Reid aims to turn Search into a 'personal knowledge agent' that knows your interests and takes actions. Separately, Google is expanding its Favorites feature and publisher profiles, and adding more detailed analytics for traffic coming from AI Search.",
+     "why": "If the roadmap holds, publishers and developers face a very different Search. The new analytics are a first look at how much traffic AI Search sends."
+    },
+    {
+     "storyId": "38c6f5b03138",
+     "headline": "Meta's Muse Charm goes on sale at $299",
+     "body": "Meta's Muse Charm is a tiny screen gadget for chatting with your Muse AI agent. It can be ordered now, with the Meta store launch on Thursday. It works with both iPhone and Android and includes 12 months of Verizon 5G, so it doesn't lean on your phone's data plan.",
+     "why": "Meta is testing a dedicated AI device that isn't glasses. Whether anyone wants a separate screen for an agent is the open question."
+    }
+   ]
+  }
+ ],
+ "quickHits": [
+  {
+   "storyId": "3850b202bdb8",
+   "text": "Reliance's Jio and Accenture form a $480M venture to build enterprise AI products and sell them to US customers."
+  },
+  {
+   "storyId": "01182928d9f9",
+   "text": "Ora raised $75M at a $435M valuation, six months after founding, to make the web ready for AI agents."
+  },
+  {
+   "storyId": "13dd22e63416",
+   "text": "Motional, majority-owned by Hyundai, launched a fully driverless robotaxi service in Las Vegas through Uber."
+  },
+  {
+   "storyId": "574d73863e27",
+   "text": "OpenAI and AWS expanded their partnership at re:Invent, aimed at enterprise cyber defense and moving AI into production."
+  },
+  {
+   "storyId": "408cb429bd67",
+   "text": "The College Board says a breach exposed SAT and AP users' names and emails; the attacker may have used AI tools."
+  },
+  {
+   "storyId": "81c9ea626aaa",
+   "text": "China's new export rules may block US access to robotics hardware that companies like Tesla depend on heavily."
+  },
+  {
+   "storyId": "a732dcd96343",
+   "text": "Anthropic released a dedicated Claude app for Apple Watch that takes voice commands."
+  },
+  {
+   "storyId": "00d0ad161b5f",
+   "text": "Hetzner launched an Inference API for hosting AI model inference."
+  },
+  {
+   "storyId": "b374de6fe303",
+   "text": "AI rollup Aries Global raised $500M in nondilutive funding from General Catalyst to buy and overhaul software companies."
+  },
+  {
+   "storyId": "8ce253a3f85c",
+   "text": "DR Tulu 2, an open deep research agent trained in diverse simulated environments, is out on Hugging Face."
+  }
+ ],
+ "links": {
+  "bb5e70027525": [
+   {
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "source": "TechCrunch"
+   },
+   {
+    "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+    "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "source": "Latent Space"
+   }
+  ],
+  "3492d6e522cb": [
+   {
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "source": "The Verge"
+   },
+   {
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "source": "TechCrunch"
+   },
+   {
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "source": "TechCrunch"
+   }
+  ],
+  "d2139d06df79": [
+   {
+    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+    "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "source": "Ars Technica"
+   },
+   {
+    "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+    "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+    "source": "The Verge"
+   }
+  ],
+  "94a93f551a86": [
+   {
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "source": "TechCrunch"
+   }
+  ],
+  "aba36b777309": [
+   {
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "source": "The Verge"
+   }
+  ],
+  "38c6f5b03138": [
+   {
+    "title": "Muse Charm launches this week, and it’s going on sale today",
+    "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+    "source": "The Verge"
+   },
+   {
+    "title": "Meta’s Muse Charm is officially on sale",
+    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "source": "TechCrunch"
+   }
+  ],
+  "3850b202bdb8": [
+   {
+    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "source": "TechCrunch"
+   }
+  ],
+  "01182928d9f9": [
+   {
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "source": "TechCrunch"
+   }
+  ],
+  "13dd22e63416": [
+   {
+    "title": "Motional goes driverless in Las Vegas",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "source": "TechCrunch"
+   }
+  ],
+  "574d73863e27": [
+   {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "source": "OpenAI"
+   }
+  ],
+  "408cb429bd67": [
+   {
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "source": "The Verge"
+   }
+  ],
+  "81c9ea626aaa": [
+   {
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "source": "Ars Technica"
+   }
+  ],
+  "a732dcd96343": [
+   {
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "source": "TechCrunch"
+   }
+  ],
+  "00d0ad161b5f": [
+   {
+    "title": "Hetzner Inference API",
+    "url": "https://www.hetzner.com/ai/inference-api/",
+    "source": "hetzner.com"
+   },
+   {
+    "title": "Hetzner Inference API",
+    "url": "https://news.ycombinator.com/item?id=50712416",
+    "source": "HN discussion"
+   }
+  ],
+  "b374de6fe303": [
+   {
+    "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "source": "TechCrunch"
+   }
+  ],
+  "8ce253a3f85c": [
+   {
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "source": "Hugging Face"
+   }
+  ]
+ }
+}
