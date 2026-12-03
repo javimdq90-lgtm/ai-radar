@@ -546,6 +546,47 @@
    }
   }
  },
+ "3492d6e522cb": {
+  "storyId": "3492d6e522cb",
+  "itemIds": [
+   "3492d6e522cb",
+   "72b12d5a9fa4",
+   "9243b7c2dcaa",
+   "2047e283edd6"
+  ],
+  "writtenAt": "2026-12-03T18:56:09.957Z",
+  "headline": "Nvidia and SpaceX unveil Kyber Galaxy, an AI server built for orbital satellites",
+  "dek": "Nvidia's Kyber Galaxy packs 72 Rubin GPUs into a third of the space of a ground rack, for SpaceX's Starmind satellites, with first launches planned next year.",
+  "keyPoints": [
+   "Nvidia says Kyber Galaxy, co-designed with SpaceX, is about a third the size of a Vera Rubin NVL72 rack at the same compute density, with 72 Rubin GPUs.",
+   "CPU counts differ: The Verge and TechCrunch report 36 Vera CPUs, while The Next Platform reports 32.",
+   "TechCrunch estimates the chips cost about $4 million per system; at roughly 4,500 satellites a year, that implies about $19 billion annually in chips.",
+   "Nvidia expects customer availability in 2027; Elon Musk expects the first SpaceX data centers to launch in the third quarter of next year.",
+   "The FCC approved up to 1 million satellites but declined SpaceX's request to waive deorbit requirements, so satellites must be deorbited."
+  ],
+  "context": "Orbital data centers have become a new race among large tech companies: Google has Project Suncatcher and has launched a prototype satellite, and Microsoft, Amazon and Blue Origin are also looking at orbital infrastructure. SpaceX, which acquired xAI in February, is Nvidia's partner here. The plan is drawing scrutiny over orbital congestion, astronomy and the environmental effects of reentering satellites.",
+  "whatsNext": "Watch for SpaceX's first Starmind launches, which Musk puts in the third quarter of next year, and for Texas regulators' decision on the permits for the ground-based Starmind data center.",
+  "article": {
+   "whatHappened": [
+    "Nvidia announced Kyber Galaxy at its GTC DC conference, a space-configured AI server system co-designed with SpaceX. Nvidia says it connects 72 Rubin GPUs with Vera CPUs, linked by NVLink and NVSwitch, and offers the same compute density as a ground-based Vera Rubin NVL72 rack in about one-third of the space. The Verge and TechCrunch report 36 CPUs, while The Next Platform says 32.",
+    "The system is built for cableless, radiation-tolerant satellites, with liquid-cooling loops and deployable radiators that release heat into space. Nvidia's Ian Buck said the thermal, mechanical and electrical design was redone for a compact, space-qualified platform, and that the smaller size helps with launch economics. Nvidia also introduced a Space Computing Platform with the GeoNeMo toolkit and CUDA-X libraries for processing satellite data.",
+    "Kyber Galaxy will go into SpaceX's Starmind constellation, which has FCC approval for up to 1 million AI data center satellites. Nvidia and SpaceX said the first system will launch next year. Musk expects the first Starmind data centers to start launching in the third quarter, and Nvidia expects customer availability in 2027. TechCrunch says the system replaces the Vera Rubin Space-1 chips Jensen Huang revealed last spring, which never shipped."
+   ],
+   "whyItMatters": [
+    "TechCrunch's own estimate, based on market research, puts the chips in one system at about $4 million, against about $7.8 million for a terrestrial NVL72 with memory and other components. If Musk reaches 1 GW of annual compute deployment by the end of 2027, roughly 4,500 satellites a year, chip spending would be around $19 billion annually. Half the constellation by 2038 would imply about $2 trillion in chips. TechCrunch calls the full figure unlikely anytime soon.",
+    "The regulatory picture is mixed. The FCC refused SpaceX's request to waive the requirement that satellites be deorbited, saying SpaceX did not say what it would do instead. The Secure World Foundation has asked for more analysis of safety and atmospheric effects, and the American Astronomical Society has warned that reflectivity could harm astronomy. TechCrunch notes that lenders financing SpaceX's GPU purchases worried about collateral they could not repossess.",
+    "Nvidia sees the design as a reference architecture other companies can use for space-qualified systems. Buck argues orbit offers solar power and room to scale as opposition to ground data centers grows. Whether that holds at scale is unproven; Google's Suncatcher has so far launched only a prototype."
+   ],
+   "whatToWatch": [
+    "On the ground, SpaceX is building a Starmind data center in Texas to train a model for the constellation, powered by more than 13,000 Bloom fuel cells. Texas environmental regulators will decide whether its air permits are assessed separately from adjacent gas turbines. It is unclear whether the ground site will use Kyber Galaxy servers.",
+    "SpaceX's planned chip fabrication plant with Tesla and Intel has no stated timeline. SpaceX did not respond to TechCrunch's questions about Starmind."
+   ],
+   "pullQuote": {
+    "text": "This industrial revolution is transforming every industry on Earth, and now we are taking accelerated computing to the next frontier, space,",
+    "by": "Ian Buck, Nvidia vice president and general manager of hyperscale and HPC"
+   }
+  }
+ },
  "3b58ffb304e7": {
   "storyId": "3b58ffb304e7",
   "itemIds": [
@@ -770,6 +811,47 @@
    "whatToWatch": [
     "The coverage does not point to specific next steps. The open question is whether inference providers can improve margins as their revenue scales, given the compute costs that currently limit them."
    ]
+  }
+ },
+ "472e764eb88a": {
+  "storyId": "472e764eb88a",
+  "itemIds": [
+   "472e764eb88a",
+   "0308e8764067",
+   "bf55831474d7"
+  ],
+  "writtenAt": "2026-12-03T18:55:44.376Z",
+  "headline": "OpenAI brings Dots agents to the $20 ChatGPT Plus tier worldwide",
+  "dek": "OpenAI's always-on Dots assistants, launched in September for Pro and business users, now reach Plus subscribers globally, including the EEA, UK and Switzerland, alongside a mobile app redesign with a Dots tab.",
+  "keyPoints": [
+   "Dots are available on ChatGPT Plus ($20 a month), Pro, Business Standard and Business Premium worldwide, and are on by default for Enterprise, OpenAI says.",
+   "Availability expands to the European Economic Area, the UK and Switzerland; no timeline was given for free users, per The Verge.",
+   "New features: an activity view to monitor and stop tasks, password-manager sign-in, and Wallet purchases for US Plus users, per TechCrunch. Email addresses for Dots are coming soon.",
+   "TechCrunch reports Dots can use more than 10,000 plug-ins, including Slack, Gmail, Google Drive, Figma and Instacart, and run on their own virtual computer.",
+   "OpenAI says ChatGPT has 1.2 billion weekly active users and over 100 million paying subscribers, per TechCrunch."
+  ],
+  "context": "OpenAI introduced Dots in September as a proactive agent aimed at consumers and workers, competing with assistants such as Meta's Muse, which The Verge notes is free for everyone. Moving Dots from the $100-and-up Pro tier to the $20 Plus tier widens its audience considerably and tests whether agent features can drive mass-market subscriptions.",
+  "whatsNext": "Watch for the activity tracker and Dots email addresses, both promised soon, and for any timeline on Dots reaching free ChatGPT users, which OpenAI has not given.",
+  "article": {
+   "whatHappened": [
+    "OpenAI is making Dots, its proactive personal assistant agents, available to ChatGPT Plus subscribers worldwide. Dots first launched in September for Pro subscribers, whose plans start at $100 a month, and for business users. They are now on Plus, Pro, Business Standard and Business Premium plans globally, and are enabled by default on ChatGPT Enterprise, according to OpenAI.",
+    "The rollout also extends Dots to the European Economic Area, the UK and Switzerland. OpenAI is updating the ChatGPT mobile app for Plus, Pro and Business users, with a tab bar that includes a Home tab, a Dots tab and an Explore tab where users can pin features such as Images or Health.",
+    "TechCrunch reports that each Dot has its own virtual computer for fetching and executing tasks, and draws on past ChatGPT and Codex conversations to remember preferences. It can use more than 10,000 plug-ins, including Slack, Google Drive, Gmail, OpenTable, Figma, Atlassian and Instacart. Examples include booking a table, ordering groceries, drafting emails and watching for price drops.",
+    "New features include an activity view for monitoring ongoing tasks and stopping them. A Dot can sign in to websites through password managers such as 1Password, and US Plus subscribers can let Dots make purchases through ChatGPT's Wallet. Dots will soon get their own email addresses, so users can forward messages or have a Dot join meetings and answer questions. Texting a Dot remains limited to some Pro users in the US, Canada and Mexico."
+   ],
+   "whyItMatters": [
+    "The move cuts the entry price of Dots from $100 a month to $20, which The Verge frames as an $80 drop. That puts the agent in front of far more of the more than 100 million paying subscribers OpenAI says ChatGPT has, a figure TechCrunch reports.",
+    "Competition is a factor. The Verge compares Dots to Meta's Muse, which is more consumer-focused and free for everyone, and notes Meta has already shipped email addresses for Muse. OpenAI has given no timeline for a free tier of Dots, so for now it is positioning the agent as a paid feature.",
+    "The features that let Dots log in with saved passwords and spend money through Wallet raise the stakes on reliability and oversight. The activity view and OpenAI's approach of asking before starting actions such as refund requests suggest the company expects users to want visibility and control, though how well that works in practice is not yet clear from the coverage."
+   ],
+   "whatToWatch": [
+    "The activity tracker and email addresses for Dots are both described as coming soon, without dates. The live meeting assistance that email addresses enable would go beyond ChatGPT's existing meeting recording and summaries, according to TechCrunch.",
+    "OpenAI has not said when Dots or the redesigned mobile app will reach free users. A spokesperson told The Verge there is no concrete timeline for the app redesign."
+   ],
+   "pullQuote": {
+    "text": "Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities.",
+    "by": "OpenAI"
+   }
   }
  },
  "4a36f6adfa9f": {
@@ -1144,40 +1226,6 @@
    }
   }
  },
- "755eea7f3c8e": {
-  "storyId": "755eea7f3c8e",
-  "itemIds": [
-   "755eea7f3c8e"
-  ],
-  "writtenAt": "2026-11-02T23:56:39.371Z",
-  "headline": "Oracle files to sell $10 billion in stock and $10 billion in notes for AI buildout",
-  "dek": "Oracle filed with the SEC to raise $20 billion through common stock and senior notes, as shares fell 8.8% Monday despite the plan having been previewed at an investor day last week.",
-  "keyPoints": [
-   "Oracle filed Monday to sell $10 billion in common stock and $10 billion in senior notes, per SEC filings; proceeds are for general corporate purposes including capital expenditures.",
-   "Shares fell 8.8% Monday, though the raise was outlined at last week's investor day, where Oracle also forecast at least $225 billion in fiscal 2030 revenue.",
-   "Oracle says the $20 billion is the limit of its additional capital market funding for the fiscal 2027 to 2030 investment cycle.",
-   "Oracle expects positive free cash flow in the second half of 2028, using vendor financing, customer-provided hardware and customer prepayments.",
-   "Oracle has $125.34 billion in debt as of Aug. 31; S&P rates it BBB-, one level above high yield, and its five-year CDS spread is 292."
-  ],
-  "context": "Oracle has been spending heavily on AI infrastructure, and investors have grown wary of the debt used to fund such buildouts across the sector. Its shares are down 33% in 2026 and 50% over 12 months, and its bond yields and credit default swap spreads have risen, reflecting concern about its balance sheet.",
-  "whatsNext": "Investors will watch whether Oracle executes its plan and stays within the $20 billion limit, or returns to capital markets in the back half of 2027.",
-  "article": {
-   "whatHappened": [
-    "Oracle filed plans on Monday to issue new stock and more debt to finance its artificial intelligence buildout. According to filings with the Securities and Exchange Commission, the company will sell $10 billion in common stock and $10 billion in senior notes.",
-    "Oracle said it plans to use the proceeds for general corporate purposes, which may include capital expenditures, repayments of debt and future investments. The fundraising had already been outlined at an investor day last week, but shares still fell 8.8% on Monday.",
-    "At that investor day, held last Wednesday, Oracle issued a revenue forecast of at least $225 billion for fiscal 2030. It also said it was limiting additional capital market funding for the fiscal 2027 to 2030 investment cycle to the $20 billion. The stock initially bounced after the event."
-   ],
-   "whyItMatters": [
-    "Oracle's stock and bonds have been under pressure amid investor concerns about the amount of debt being taken on to fund AI infrastructure. Shares are down 33% in 2026 and 50% over the past 12 months. The yield on its investment-grade 4.95% bond due in 2031 is 7.276%.",
-    "Credit markets show similar strain. Oracle's five-year credit default swap spread sits at 292, up 265% in one year, which S&P Global Market Intelligence's Gavan Nolan said is more in line with a high-end junk bond rating. S&P downgraded Oracle to BBB- in July, one level above high yield. Debt stood at $125.34 billion as of Aug. 31, mostly senior notes.",
-    "Analysts were split on the reaction. UBS analyst Karl Keirstead called the funding cap a major relief in a Thursday note. Baird's Rob Oliver said the filing was what the company had previewed and questioned the market's reaction. The sell-off may reflect dilution and continued leverage concerns, though the coverage does not say so directly."
-   ],
-   "whatToWatch": [
-    "Oracle plans to rely on vendor financing, customer-provided hardware and customer prepayments to reach positive free cash flow, which it expects in the second half of 2028. Whether those sources materialize is a key test of the plan.",
-    "Pat Nerney of Dynasty Financial Partners said execution is what ultimately matters, and warned that if Oracle has to return to market in the back half of 2027 after calling this the last capital needed, investors should look out."
-   ]
-  }
- },
  "75679f5aa60b": {
   "storyId": "75679f5aa60b",
   "itemIds": [
@@ -1300,42 +1348,36 @@
    }
   }
  },
- "855688c450b2": {
-  "storyId": "855688c450b2",
+ "82621b6b317e": {
+  "storyId": "82621b6b317e",
   "itemIds": [
-   "855688c450b2"
+   "82621b6b317e"
   ],
-  "writtenAt": "2026-11-02T23:56:30.028Z",
-  "headline": "Anthropic's S-1A says it may imminently meet its own threshold for AI-accelerated progress",
-  "dek": "In a revised IPO filing on Monday, Anthropic said internal estimates suggest it may soon meet its Responsible Scaling Policy's definition of 'dramatically accelerated progress attributable to AI,' though no current model qualifies.",
+  "writtenAt": "2026-12-03T18:55:31.778Z",
+  "headline": "Perplexity details AI-driven attack aimed at hijacking its Amazon Bedrock account",
+  "dek": "Perplexity says it repelled a week-long autonomous attack in early November built on an open source harness called Cairn, after finding an exposed command-and-control server that revealed the campaign.",
   "keyPoints": [
-   "Anthropic's revised S-1A, filed Monday, says it may 'imminently' meet its Responsible Scaling Policy definition of 'dramatically accelerated progress attributable to AI.'",
-   "The company says no current model is designated as exceeding that threshold and it continues to assess the underlying data.",
-   "Anthropic says it has in the past failed to identify a significant acceleration in its development until after it occurred.",
-   "It says it is considering Responsible Scaling Policy updates to keep humans in control of frontier model development.",
-   "TechCrunch notes an S-1 is both disclosure and marketing, so claims of near-RSI could serve a promotional purpose."
+   "Perplexity published a postmortem on Wednesday describing an AI-powered attack it fended off during the first week of November, according to TechCrunch.",
+   "The attacker gathered credentials quietly for a few days, then spammed servers with privilege escalation attempts to hijack Perplexity's Amazon Bedrock account.",
+   "The attack used Cairn, an open source harness similar to the Artex harness that TechCrunch says has caused many problems in recent weeks.",
+   "Perplexity found a publicly exposed command-and-control server, giving it a comprehensive view of the campaign.",
+   "At least two other companies, called only Company A and Company B, were targeted similarly to compromise accounts with access to frontier models."
   ],
-  "context": "Recursive self-improvement, in which AI gets good enough at building AI to sharply speed its own progress, has long been a central concern and aspiration in AI debates, and the term became widely used earlier this year. Anthropic's Responsible Scaling Policy is its framework for monitoring and mitigating catastrophic risks as models become more capable. The filing puts a company's own assessment of this risk into an IPO document.",
-  "whatsNext": "Watch for Anthropic's proposed updates to its Responsible Scaling Policy to keep humans in control of frontier model development, which the filing says are under consideration.",
+  "context": "Attackers have increasingly turned to autonomous AI agents to run intrusion campaigns, and TechCrunch says the Artex harness has already caused trouble for security teams in recent weeks. Cloud accounts that can reach frontier models are a valuable target because they provide expensive compute and model access.",
   "article": {
    "whatHappened": [
-    "Anthropic's revised S-1A, filed Monday, includes new language in its Risk Factors section saying the company may soon meet its own internal definition of accelerated, AI-driven progress. Most attention to the filing has gone to the updated financials, which show soaring revenue alongside rising expenses, but TechCrunch flagged the risk disclosure as a significant addition.",
-    "The filing says Anthropic's internal estimates and its expectations for future models, rather than its current ones, indicate it 'may imminently meet' the Responsible Scaling Policy definition of 'dramatically accelerated progress attributable to AI.' It adds that it has not designated any current model as exceeding this threshold and continues to assess the underlying data.",
-    "Anthropic also states that its growing use of AI in its own research and development may make model capabilities advance faster than its ability to develop, validate and implement safety, alignment and security measures. As a result, it says, it has in the past not identified a significant acceleration in its rate of development until after it happened, and may fail to do so again."
+    "Perplexity says it fended off a persistent AI-powered cyberattack during the first week of November, according to a postmortem the company published on Wednesday, as reported by TechCrunch.",
+    "The attacker first spent a few days quietly collecting credentials, then began flooding Perplexity servers with privilege escalation attempts. The aim was to gain enough access to take over the company's Amazon Bedrock account. Perplexity blocked the attempt.",
+    "The attack ran on Cairn, an open source harness for autonomous agents. TechCrunch describes it as similar to Artex, another harness that has been causing problems for security teams in recent weeks."
    ],
    "whyItMatters": [
-    "Recursive self-improvement is viewed very differently depending on who is asked. To AI doomers, TechCrunch writes, it is the point beyond which AI could escape human control. To enthusiasts, some version of AI reliably improving itself represents the technology's promise in productivity and scientific discovery. Anthropic's filing treats it as both a promise and a peril.",
-    "The disclosure also gives a concrete, if hedged, marker for a concept that many people dismissed as a buzzword or as too hard to define or prove. The filing says Anthropic does not expect to safely use Claude to fully autonomously design and build successive generations of frontier models without meaningful human supervision, and that it is considering policy updates to keep humans in control.",
-    "TechCrunch's own caveat is worth noting: an S-1 serves as both disclosure and marketing, and claims of being close to a model that can build itself could fall into the latter category. The outlet nonetheless points to Claude's gains this year in coding, math and cybersecurity as a reason to take the warning seriously."
+    "The report is unusually detailed because Perplexity located one of the command-and-control servers directing the attack. The server had been left exposed to the public internet, which gave the company what TechCrunch calls a remarkably comprehensive view of the campaign.",
+    "Perplexity was not the only target. The report says at least two other companies were hit in a similar way, referring to them only as Company A and Company B. In each case the goal was to compromise accounts with access to frontier models.",
+    "TechCrunch frames the postmortem as a reminder of how bewildering an AI-powered attack can be, and of the chaos security officers have faced over the past couple of months. The attack pattern itself, credential theft followed by privilege escalation, is familiar; what is new is the autonomous tooling driving it."
    ],
    "whatToWatch": [
-    "The main open item is whether Anthropic follows through on the Responsible Scaling Policy updates it says it is considering. The filing does not give a timeline or detail what the changes would require.",
-    "Also unresolved is the assessment itself: Anthropic says it continues to assess the underlying data on whether its models have crossed the threshold, so any later designation of a model as exceeding it would be a notable development."
-   ],
-   "pullQuote": {
-    "text": "Using AI to help build more capable AI could also pose a considerable safety risk, particularly if it sharply accelerates the pace of progress.",
-    "by": "Anthropic, in its S-1A filing"
-   }
+    "The coverage does not name the other targeted companies or say whether they stopped their attacks. Whether they publish their own accounts, and whether more harnesses like Cairn and Artex emerge, are open questions."
+   ]
   }
  },
  "8c824024c914": {
@@ -1842,38 +1884,39 @@
   "storyId": "bb5e70027525",
   "itemIds": [
    "bb5e70027525",
-   "43877257e4a7"
+   "43877257e4a7",
+   "4e728518634b"
   ],
-  "writtenAt": "2026-12-02T14:30:10.819Z",
-  "headline": "Amazon releases Ergo, its first open-weight model, a 1.1 trillion-parameter system",
-  "dek": "Amazon's Ergo has 55B active parameters, a 1M-token context window and runs at over 400 tokens per second on Trainium3 via Bedrock, priced at $1 per million input and $3 per million output tokens.",
+  "writtenAt": "2026-12-03T18:55:57.020Z",
+  "headline": "Amazon releases Ergo, a 1.1-trillion-parameter open-weight model for AI agents",
+  "dek": "Amazon's first in-house open-weight model, Ergo, has 55B active parameters and a 1M-token context, runs at over 400 tokens per second on Trainium3, and scores 38 on Artificial Analysis's index.",
   "keyPoints": [
-   "Ergo is Amazon's first internally developed open-weight model: 1.1T parameters, 55B active per token, up to 1M tokens of context, aimed at coding and long-horizon agent tasks.",
-   "AWS advertises over 400 output tokens per second on Trainium3 through Bedrock, at $1 per million input tokens and $3 per million output tokens.",
-   "A limited Turbo preview claims 2,200 output tokens per second on Trainium3SR, a new SRAM-based chip system.",
-   "Artificial Analysis scored Ergo 38 on its Intelligence Index, the highest among US open-weight models in its comparison, behind only Kimi K3.1 Pro.",
-   "The license requires a separate agreement for model-as-a-service operators and affiliates above $20M in gross revenue over 12 months."
+   "Ergo is a 1.1T-parameter mixture-of-experts model with 55B active parameters and 1M context, aimed at coding and long-horizon agent tasks, Amazon says.",
+   "Bedrock pricing is $1 per million input tokens and $3 per million output, at more than 400 output tokens per second on Trainium3.",
+   "A limited Turbo preview claims 2,200 tokens per second on Trainium3SR, a new SRAM-based inference setup.",
+   "Artificial Analysis scores Ergo 38, the top US open-weights result in its comparison, behind Kimi K3.1 Pro and ahead of Thinking Machines' Inkling 2 Small.",
+   "The license allows commercial use and fine-tuning, but operators above $20M in revenue need a separate deal to offer it as a hosted service."
   ],
-  "context": "Open-weight leadership has largely sat with Chinese labs, and US cloud providers have mostly resold proprietary models such as Claude and GPT. Amazon is now building its own model alongside its own chips, as Microsoft is also doing. The pitch rests on enterprise worries about what model makers do with customer prompts and data.",
-  "whatsNext": "Watch for Trainium4, which Amazon says is slated for the second half of 2027, and for how widely the Turbo preview is opened up.",
+  "context": "Open-weight leadership has been dominated by Chinese models, and US efforts such as Thinking Machines' Inkling 2 Small have trailed. Amazon had reportedly cut its AGI team, so a frontier-scale release surprised observers. Ergo also reflects cloud providers' push to pitch their own models as a way to keep enterprise prompts and data private.",
+  "whatsNext": "Watch whether outside developers can run Ergo well off Amazon hardware, and whether Nvidia's Nemotron 4 Super, pre-announced for Q1 2027, challenges it.",
   "article": {
    "whatHappened": [
-    "Amazon on Tuesday released Ergo, its first internally developed open-weight AI model, during its re:Invent conference. Ergo has 1.1 trillion parameters, uses 55 billion per token, and accepts up to 1 million tokens of context. Amazon positions it for software engineering and long-horizon agent tasks.",
-    "Enterprises can download the weights and run them on their own infrastructure, or serve them with SGLang and vLLM. Weights ship in BF16, MXFP8 and MXFP4 formats. TechCrunch notes the model is optimized for Amazon's own chips, so running it elsewhere may be less straightforward at first.",
-    "AWS advertises more than 400 output tokens per second on its Trainium3 chip through Amazon Bedrock, priced at $1 per million input tokens and $3 per million output tokens. A limited Turbo preview claims 2,200 tokens per second on Trainium3SR, a new disaggregated inference setup using an SRAM-based chip.",
-    "Artificial Analysis scored Ergo 38 on its Intelligence Index, seven points above Inkling 2 Small and the best among US open-weight models in its comparison, just behind Kimi K3.1 Pro. Ergo reportedly matches GPT-6.1 Terra at medium reasoning, though it uses about 139K output tokens per task against roughly 11K for Terra."
+    "Amazon announced Ergo on Tuesday, its first internally developed open-weight AI model, during the re:Invent conference. Ergo has 1.1 trillion parameters, with about 55 billion active per token, and takes up to 1 million tokens of context. Amazon designed it for long-horizon tasks, which makes it suited to AI agents, and it is already geared toward coding.",
+    "Enterprises can download the weights and run them on their own infrastructure, or serve them with SGLang and vLLM. Latent Space reports the weights ship in BF16, MXFP8 and MXFP4 formats. TechCrunch notes the model is optimized for Amazon's own chips, so running it elsewhere may be harder at first.",
+    "On speed, Amazon says Ergo generates more than 400 output tokens per second on Trainium3 through Bedrock, priced at $1 per million input tokens and $3 per million output tokens. A limited Turbo mode advertises 2,200 tokens per second on Trainium3SR, a new SRAM-based design. AWS chips vice president Ron Diamant called that speed \"insane\".",
+    "Artificial Analysis scored Ergo 38 on its Intelligence Index, per Latent Space: seven points above Inkling 2 Small and the highest among US open-weights models, just behind Kimi K3.1 Pro. Latent Space says it matches GPT-6.1 Terra at medium reasoning but uses about 139K output tokens per task, against roughly 11K for Terra."
    ],
    "whyItMatters": [
-    "Amazon says Ergo answers a demand for a US-made model that lets companies keep their prompts and data, which TechCrunch calls \"context exhaust,\" away from proprietary model makers. Microsoft CEO Satya Nadella warned enterprises about this last summer, and Microsoft is also building its own models on its own hardware. TechCrunch notes the argument doubles as marketing for cloud providers selling their own AI services.",
-    "The design also reflects a hardware strategy. AWS chips vice president Ron Diamant said that after Peter DeSantis was put in charge of a group combining AGI, chips and quantum computing, chip and model teams worked closely together and found that existing model shapes were not ideal for the hardware. Amazon hopes to cut its own costs and pass savings to customers.",
-    "Ergo is positioned as a faster or cheaper option beside Claude and GPT on Bedrock, not a replacement. Diamant said Amazon's engineers still use Claude in some cases, and Ergo where time or cost per task matters most."
+    "Amazon's stated pitch is privacy. TechCrunch describes the aim as a US-made model that lets enterprises protect their prompts and data, which it calls \"context exhaust\", from proprietary model makers. Microsoft CEO Satya Nadella raised similar warnings last summer, and Microsoft is also building models on its own hardware. TechCrunch notes this is also good marketing for cloud providers selling their own AI services.",
+    "Interconnects' Nathan Lambert argues Ergo is the best US open-weight model in a while. By his measure it surpassed the closed frontier of about six months ago, closer than the usual eight to nine months for US models and near the four to six months for Chinese ones. He cautions that this is an early read.",
+    "Ergo's tight coupling to Amazon silicon is partly the point. Diamant said joint work between chip and model teams showed that model shapes were not ideal for the hardware. Amazon hopes to cut its own costs and pass savings to customers. Diamant says Amazon engineers still use Claude in some cases and Ergo where time and cost per task matter most."
    ],
    "whatToWatch": [
-    "The license permits commercial use, fine-tuning and redistribution, but hosting Ergo as an API above the $20M revenue threshold needs a separate deal, and safety circumvention is restricted. How providers outside AWS respond to those terms is an open question.",
-    "Amazon's roadmap lists Trainium4 for the second half of 2027, with a claimed 10 times the compute and 5 times the memory bandwidth of Trainium3. Independent tests of Ergo's speed claims off Amazon's hardware will show how portable the performance is."
+    "The license is a revenue-sharing type, with a separate agreement required above $20M in revenue and an acceptable use policy on top. Lambert says it is unclear whether such licenses work for the labs in the long run.",
+    "Nvidia has pre-announced its Nemotron 4 Super for Q1 2027, which would add US open-weight competition. Latent Space also reports Amazon's Trainium4 is slated for the second half of 2027."
    ],
    "pullQuote": {
-    "text": "There are cases where we like using Claude, and again, there are cases where the time per task and cost per task are the main objective",
+    "text": "Customers want two things in particular. One is they they want to make sure that their prompts are private and no one sees their prompts",
     "by": "Ron Diamant, AWS chips vice president"
    }
   }
@@ -1953,6 +1996,46 @@
    "pullQuote": {
     "text": "Neither result describes our own universe directly, and neither has practical applications, but both contribute to a long-running theoretical effort",
     "by": "Anthropic"
+   }
+  }
+ },
+ "bef04c4cd1bf": {
+  "storyId": "bef04c4cd1bf",
+  "itemIds": [
+   "bef04c4cd1bf",
+   "ff3b97bdd1f2",
+   "2f48306cefe0"
+  ],
+  "writtenAt": "2026-12-03T18:55:24.460Z",
+  "headline": "Google launches Gemini 4 Live voice model, claiming 3x faster responses",
+  "dek": "Google says Gemini 4 Live cuts first-reply latency to 0.39 seconds, over three times faster than Gemini 3.8 Live, and adds proactive video for developers alongside a faster Live Translate model.",
+  "keyPoints": [
+   "Google says Gemini 4 Live is more than 3x faster than Gemini 3.8 Live, cutting initial latency to 0.39 seconds from over a second.",
+   "Proactive video lets the model watch a camera feed or screen and speak up when something changes; Aira is testing it for blind and low-vision users.",
+   "Gemini 4 Live Translate covers 70+ languages and cuts initial wait from over three seconds to under two, per Google; Ars Technica reports 3.2 to 1.83 seconds.",
+   "Developers get 2,000+ preset voices in AI Studio and the Gemini Live API; custom voice replication is limited to Tier 3 Gemini API projects.",
+   "Both models are rolling out now and will ship on Google's smart glasses on December 10; audio carries a SynthID watermark."
+  ],
+  "context": "Gemini 4 Live replaces Gemini 3.8 Live and Gemini 3.5 Live Translate, bringing the audio line to the Gemini 4 generation that began with text models this fall. Voice agents have long forced a tradeoff between speed and reasoning, and Google is pitching the new models as closing that gap as it prepares its first smart glasses.",
+  "whatsNext": "Google's smart glasses launch on December 10 with both models built in, and the models are due to reach Gemini for business and the Search rollout in the coming weeks.",
+  "article": {
+   "whatHappened": [
+    "Google has launched Gemini 4 Live and Gemini 4 Live Translate, the audio models of its Gemini 4 generation. The company says Gemini 4 Live is more than three times faster than Gemini 3.8 Live, bringing initial latency down to 0.39 seconds from over a second.",
+    "A headline addition for developers is a proactive video option, which lets the model analyze a live camera feed or screen and alert users when something changes. Google says Aira, a service that connects blind or low-vision users with people who interpret visual information, is testing it to describe surroundings and identify objects entering the frame.",
+    "Developers can also set thinking levels, keeping answers quick for simple requests and spending more time on multi-step tasks. When a request needs tool calls, the model acknowledges the user immediately and keeps talking while the work runs in parallel. At high thinking, Google reports a 79.6% Tau Voice v2 score, up from 65.1% for Gemini 3.8 Live.",
+    "Gemini 4 Live Translate works across more than 70 languages. Google says it cuts the initial wait from over three seconds to under two; Ars Technica cites 3.2 seconds falling to 1.83. On the S2S AutoMQM quality benchmark, Google reports 0.64, up from 0.54, slightly behind Qwen 3.8 at 0.66, which Ars says has nearly twice the latency."
+   ],
+   "whyItMatters": [
+    "Voice agents have typically made developers choose: fast models stumble on complex requests, while more capable ones leave callers in silence or filler. Google's pitch is that acknowledging requests instantly, adjustable thinking and parallel tool use soften that tradeoff. The speed and benchmark figures are Google's own, and the Qwen comparison comes from Google's testing.",
+    "Proactive video shifts assistants from answering questions to volunteering information, which matters for accessibility use cases like Aira's and for wearables. The timing is notable: both models are slated for Google's smart glasses, which use Gemini to identify what wearers see, give directions and translate speech."
+   ],
+   "whatToWatch": [
+    "The December 10 glasses launch will be the first broad test of the models in a hands-free setting, including Google's improved echo handling for live translation. Rollouts to Search, Google Meet and Gemini for business are still in progress, and Search Live is due to add audio with on-screen text and visuals in the coming weeks.",
+    "Independent testing of latency and translation quality will show whether Google's benchmark claims hold up outside its own evaluations."
+   ],
+   "pullQuote": {
+    "text": "build real-time assistants that can step in at the right moment without waiting to be asked.",
+    "by": "Google"
    }
   }
  },
@@ -2782,38 +2865,44 @@
    "7bc72847fe41",
    "e238c675d14d",
    "cdef79e1a209",
-   "0002da8f9802"
+   "0002da8f9802",
+   "97eeb16efc6f",
+   "902bface9520",
+   "945a856223db",
+   "ff0b544740bd",
+   "e25249f4f972"
   ],
-  "writtenAt": "2026-12-02T14:30:43.748Z",
-  "headline": "Anthropic publishes lattice cryptography results; RSA-2048 not broken, review group says",
-  "dek": "Anthropic released four papers showing a quantum algorithm against structured lattices behind ML-KEM and ML-DSA, but it and a 21-member review group say it has no practical impact today.",
+  "writtenAt": "2026-12-03T18:56:22.199Z",
+  "headline": "Anthropic papers weaken post-quantum lattice crypto; tech firms urge fast migration",
+  "dek": "Anthropic released four papers on attacks against structured lattices, used in post-quantum standards; it says RSA-2048 is unbroken and the results have no practical impact, though the NSA and eight tech firms urged faster migration.",
   "keyPoints": [
-   "Anthropic released four cryptography papers Monday, saying the results \"do not have practical, real-world consequences for today's security systems.\" Rumors had claimed its AI cracked 2048-bit RSA.",
-   "The work is a quantum algorithm against structured lattices, which underpin the post-quantum standards ML-KEM and ML-DSA, and it only beats prior methods at very large key sizes.",
-   "The Cryptography Incident Review Group, a panel of 21 experts, calls the attack's scale \"galactic\" and says it needs large-scale quantum computation; it urges continuing the move to post-quantum cryptography.",
-   "The group expects the attack to be improved soon; the open question is whether that would reduce the cost of breaking NIST standards.",
-   "The Verge reports Anthropic shares were up 40 percent on Tuesday from last Wednesday, before the papers were released."
+   "Anthropic published four cryptography papers Monday. It says the results \"do not have practical, real-world consequences for today's security systems\" and do not break RSA-2048, as rumored.",
+   "The algorithm targets structured lattices behind NIST standards ML-KEM and ML-DSA, but only at very large key sizes and on a large-scale quantum computer.",
+   "A 21-member Cryptography Incident Review Group says the attack falls far short of compromising NIST standards, but expects it to be improved soon.",
+   "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed US guidance to speed migration to NIST post-quantum standards after an NSA warning about undisclosed discoveries.",
+   "Bitcoin fell to about $52,000, a two-year low, on Thursday after the joint statement."
   ],
-  "context": "Post-quantum cryptography has been built up for years, with NIST running a competition for standards meant to resist future quantum computers, because RSA and elliptic-curve systems are expected to fall to such machines. Structured lattices underpin the replacement algorithms, so a weakness there matters even if theoretical. The episode also shows AI labs' models being used for cryptanalysis, with disclosure norms still being worked out.",
-  "whatsNext": "Watch whether researchers improve the attack in the coming months, which the review group calls reasonable to expect, and whether any improvement lowers the cost of breaking NIST standards.",
+  "context": "Post-quantum cryptography has been built up for years to replace RSA and elliptic-curve systems, which a large quantum computer could break. NIST ran a competition to pick standards, including the lattice-based ML-KEM and ML-DSA. Anthropic's result concerns those replacements rather than RSA, which is why it was both a relief and a dent in confidence.",
+  "whatsNext": "Watch for further details from the NSA and AI labs on the undisclosed discoveries, and for whether researchers improve the attack enough to threaten the NIST standards.",
   "article": {
    "whatHappened": [
-    "Anthropic on Monday published four papers on cryptography, ending days of speculation that one of its AI models had broken 2048-bit RSA, the encryption standard widely used for internet infrastructure and financial data. The company said the results \"do not have practical, real-world consequences for today's security systems.\"",
-    "The papers describe an algorithm, found with Anthropic's models, that could solve some of the math problems underlying two post-quantum standards, ML-KEM and ML-DSA, faster than previously known methods, but only for very large key sizes. It targets structured lattices, a branch of mathematics used in post-quantum cryptography.",
-    "The rumors began building last week. Scott Aaronson wrote about talk of AI labs holding \"bombshells for cryptography,\" Nature picked up the story, and Elon Musk replied that he had \"heard this from a few people.\" Early Sunday, Anthropic engineer Steve Weis posted a link to the Cryptography Incident Review Group, whose members come from institutions including Stanford, MIT and IBM Research.",
-    "The group's statement says Anthropic showed some members results on November 16th. It says the attack requires vastly more computation than earlier attacks, which are already beyond practical reach, and also needs large-scale quantum computation, which is far costlier than classical computing at comparable scale."
+    "Anthropic on Monday published four papers on cryptography showing an algorithm that can solve some of the math problems underlying two post-quantum standards, ML-KEM and ML-DSA, faster than previously known methods. The company says this works only for very large key sizes and says the results have no practical consequences for current security systems.",
+    "The release followed days of speculation, amplified by Scott Aaronson's blog, Nature, and posts on X, that an AI lab had broken 2048-bit RSA. Elon Musk replied that he had heard this from a few people. Cryptographer Nadim Kobeissi, who saw a draft, said the paper did not concern RSA.",
+    "A newly formed Cryptography Incident Review Group of 21 experts, with members from Stanford, MIT and IBM Research, published a statement. It says the new attack needs far more computation than earlier ones, which are already beyond practical reach, and calls its scale \"galactic\". It also requires large-scale quantum computation.",
+    "Later, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed US government guidance to move to NIST post-quantum standards as soon as possible. The NSA had said AI companies engaged with the government to responsibly disclose recent discoveries affecting some cryptographic systems in use."
    ],
    "whyItMatters": [
-    "The result is the reverse of what the rumors described. Instead of breaking RSA, which quantum computers are expected to threaten, it applies to the algorithms meant to replace it. Anthropic says it still considers ML-KEM and ML-DSA among the strongest public key algorithms available, but that the results lower its long-term confidence in structured lattices.",
-    "Christopher Peikert, a University of Michigan professor and group member, told The Verge the security gained from such systems is less than previously expected, though the required computer is \"difficult to conceive.\" Ali El Kaafarani, CEO of PQShield, said nothing in the findings suggests organisations should pause migration, and that the immediate quantum risk remains with RSA and elliptic-curve cryptography.",
-    "The episode also bears on how AI labs handle security findings. The review group urged labs to work with cryptographers to stress-test systems and to be transparent about what they tried and which systems resisted. MIT's Vinod Vaikuntanathan argued the future of cryptography cannot depend solely on hoping existing assumptions survive AI."
+    "Anthropic says it still considers ML-KEM and ML-DSA among the strongest public-key algorithms available, but the results lower its long-term confidence in structured lattices. Christopher Peikert, a CIRG member, said the security gained from such systems is less than previously expected. Cryptographers broadly describe it as a significant theoretical result rather than an emergency.",
+    "The messaging remains mixed. CISA says recent AI advances do not present an immediate and widespread threat to that cryptography, yet Cloudflare CEO Matthew Prince called the matter urgent and said systems using RSA or elliptic-curve cryptography could be affected. PQShield's CEO, Ali El Kaafarani, said the real immediate quantum risk remains with RSA and elliptic-curve systems still widely used.",
+    "Markets reacted. Bitcoin fell to roughly $52,000, its lowest since September 2024, and CoinDesk reported that long-dormant wallets moved 200 Bitcoin to more secure addresses. Binance's Yi He said recent advances pose no immediate threat to major networks."
    ],
    "whatToWatch": [
-    "The main open question is improvement. The group says it is reasonable to expect the attack to be refined soon, and that the key issue is whether such refinements reduce the cost of breaking NIST standards or other practical structured-lattice systems. Cryptographer Nadim Kobeissi noted that impractical attacks have sometimes been sharpened quickly, though he said he does not think that is likely here."
+    "The CIRG says it is reasonable to expect the attack to be improved in the near future. The key question is whether improvements reduce the cost of breaking NIST standards or other practical structured-lattice systems. Kobeissi noted impractical attacks have been refined before, though he does not think that is highly likely here.",
+    "The NSA, CISA and tech companies have not disclosed the full details of the discoveries behind their warnings, and Prince said more cannot yet be shared. The CIRG also urged AI labs to be transparent about what they tried and which systems resisted."
    ],
    "pullQuote": {
-    "text": "Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic",
-    "by": "Cryptography Incident Review Group"
+    "text": "The results do not have practical, real-world consequences for today’s security systems.",
+    "by": "Anthropic"
    }
   }
  },
