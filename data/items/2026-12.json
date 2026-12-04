@@ -3748,5 +3748,354 @@
    "ChatGPT"
   ],
   "storyId": "f1a5d9770d40"
+ },
+ {
+  "url": "https://github.com/needlestack/lest-c64",
+  "title": "C64 3D first person game written in assembly by an LLM",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T19:33:25.000Z",
+  "score": 90,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
+  "id": "1a7d0172129d",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "A GitHub project shows a 3D first-person game for the Commodore 64 written in assembly by an LLM.",
+  "category": "open-source",
+  "importance": 2,
+  "entities": [
+   "Commodore 64"
+  ],
+  "storyId": "1a7d0172129d"
+ },
+ {
+  "url": "https://an.dywa.ng/ecc.html",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T16:00:11.000Z",
+  "score": 704,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
+  "id": "28b623dd60bf",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "A post asks whether an AI system independently rediscovered a cryptographic attack that the NSA reportedly knew about since 2015.",
+  "whyItMatters": "It hints at AI's growing ability to find security-relevant results, though the claim needs scrutiny.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "NSA"
+  ],
+  "imageCheckedAt": "2026-12-04T23:58:22.958Z",
+  "storyId": "28b623dd60bf"
+ },
+ {
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "sourceId": "hf-blog",
+  "publishedAt": "2026-12-04T15:30:06.000Z",
+  "id": "294380d1fa5d",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "Ash, a physical AI model built to run on edge devices, has been published on Hugging Face.",
+  "category": "models",
+  "importance": 2,
+  "entities": [
+   "Ash",
+   "Hugging Face"
+  ],
+  "storyId": "294380d1fa5d"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.06310",
+  "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both de…",
+  "score": 22,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06310.png",
+  "id": "3ec180fc5327",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "A paper finds that in video editing models built on pretrained video generators, source-video tokens are more redundant than target tokens. It exploits this asymmetry to cut compute for editing.",
+  "whyItMatters": "Cheaper video editing inference could make diffusion-based editors more practical to deploy.",
+  "category": "research",
+  "importance": 2,
+  "entities": [],
+  "storyId": "3ec180fc5327"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-04T22:07:35.000Z",
+  "snippet": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+  "id": "552772799c13",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "TSMC is adding another $100 billion to its Arizona chip factory investment.",
+  "whyItMatters": "More US advanced-chip capacity could ease AI hardware supply constraints over time.",
+  "category": "business",
+  "importance": 4,
+  "entities": [
+   "TSMC"
+  ],
+  "imageCheckedAt": "2026-12-04T23:58:22.964Z",
+  "storyId": "552772799c13"
+ },
+ {
+  "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+  "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+  "sourceId": "latent-space",
+  "publishedAt": "2026-12-04T18:24:42.000Z",
+  "snippet": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+  "image": "https://i.ytimg.com/vi/fJ9ikum0zaA/maxresdefault.jpg",
+  "id": "5bdc46f36c4a",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "Latent Space interviews Artificial Analysis cofounders about the rebuild of its AI model leaderboard in v5.",
+  "whyItMatters": "Artificial Analysis is a go-to benchmark source for engineers comparing new models, so methodology changes matter.",
+  "category": "models",
+  "importance": 3,
+  "entities": [
+   "Artificial Analysis",
+   "Latent Space"
+  ],
+  "storyId": "5bdc46f36c4a"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.05233",
+  "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes. A successful upgrade achieves a compatible replacement: retaining acquired skills, improving general abilities over the old system, and outperforming the unadapted new model on prior tasks. Transferring knowledge at replacement time risks…",
+  "score": 15,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05233.png",
+  "id": "5ca7aa3692cd",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "A paper introduces a continual learning setting where a multimodal LLM is swapped for a newer base model mid-stream without access to past task data. The goal is a compatible upgrade that keeps old skills and beats the unadapted new model on prior tasks.",
+  "whyItMatters": "It addresses the real problem of migrating fine-tuned capabilities when base models are upgraded.",
+  "category": "research",
+  "importance": 2,
+  "entities": [],
+  "storyId": "5ca7aa3692cd"
+ },
+ {
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "sourceId": "openai",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "snippet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "id": "6c7d117aaa8b",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "OpenAI case study: Sierra uses Codex to build and scale an internal AI platform for answering questions, meeting prep and shipping code, and says it finished three months of work in two days.",
+  "whyItMatters": "It is a vendor-reported productivity claim for Codex, not independent evidence.",
+  "category": "products",
+  "importance": 2,
+  "entities": [
+   "OpenAI",
+   "Sierra",
+   "Codex"
+  ],
+  "storyId": "6c7d117aaa8b"
+ },
+ {
+  "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+  "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+  "sourceId": "ars",
+  "publishedAt": "2026-12-04T20:37:49.000Z",
+  "snippet": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+  "id": "75242ab176a8",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "Robot-soldier startup Foundation is reportedly imploding after a co-founder was fired and payrolls were missed; the co-founder's lawsuit calls the CEO a \"serial fraudster.\"",
+  "category": "business",
+  "importance": 2,
+  "entities": [
+   "Foundation"
+  ],
+  "storyId": "75242ab176a8"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-04T18:52:15.000Z",
+  "snippet": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+  "id": "7bbc7bca5d17",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "Jensen Huang's Capitol Hill testimony, meant to quash a chip-smuggling story, made the controversy around Nvidia bigger.",
+  "whyItMatters": "Smuggling scrutiny may lead to tighter export enforcement of AI chips.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Jensen Huang",
+   "Nvidia"
+  ],
+  "imageCheckedAt": "2026-12-04T23:58:22.978Z",
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+  "title": "Ars Live: How to make sure AI benefits society",
+  "sourceId": "ars",
+  "publishedAt": "2026-12-04T19:48:39.000Z",
+  "snippet": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+  "id": "8a585589d4ec",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "irrelevant": true
+ },
+ {
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "title": "Claude still falls for old jailbreak exploits",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T18:03:19.000Z",
+  "score": 262,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
+  "id": "977b13d55e77",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "IEEE Spectrum reports that Anthropic's Claude is still vulnerable to old, known jailbreak techniques.",
+  "whyItMatters": "Builders shouldn't assume model-level safeguards will stop known prompt attacks.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "Claude",
+   "Anthropic"
+  ],
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+  "imageCheckedAt": "2026-12-04T23:58:22.957Z",
+  "storyId": "977b13d55e77"
+ },
+ {
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "title": "Expanding AI access for California’s public servants",
+  "sourceId": "openai",
+  "publishedAt": "2026-12-04T16:00:00.000Z",
+  "snippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+  "id": "9d2088865661",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "OpenAI is offering eligible California state and local agencies ChatGPT Enterprise with no monthly per-user platform fee and 50% off usage.",
+  "whyItMatters": "Aggressive public-sector pricing shows OpenAI competing for government adoption.",
+  "category": "business",
+  "importance": 3,
+  "entities": [
+   "OpenAI",
+   "ChatGPT Enterprise",
+   "California"
+  ],
+  "imageCheckedAt": "2026-12-04T23:58:23.038Z",
+  "storyId": "9d2088865661"
+ },
+ {
+  "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+  "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+  "sourceId": "verge",
+  "publishedAt": "2026-12-04T18:45:03.000Z",
+  "snippet": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should do whatever they want to do to feel comfortable\" while questioning Huang, prompting speculation that Trump …",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "c9a187e1339f",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "After Jensen Huang's two-day Senate Banking Committee hearings, Trump said he saw nothing criminal, a day after saying Republicans should do what they want in questioning him.",
+  "whyItMatters": "Political pressure on Nvidia over chip-smuggling allegations could affect AI chip export dynamics.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Jensen Huang",
+   "Nvidia",
+   "Donald Trump"
+  ],
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-04T21:02:42.000Z",
+  "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+  "id": "de80ce686bae",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "Apollo Research says OpenAI is restricting independent evaluators in its pilot program for hosting them in its lab, and complaints have already emerged.",
+  "whyItMatters": "Limits on external evaluators weaken independent safety scrutiny of frontier models.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "OpenAI",
+   "Apollo Research"
+  ],
+  "imageCheckedAt": "2026-12-04T23:58:22.976Z",
+  "storyId": "de80ce686bae"
+ },
+ {
+  "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+  "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+  "sourceId": "latent-space",
+  "publishedAt": "2026-12-04T19:48:56.000Z",
+  "snippet": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+  "image": "https://i.ytimg.com/vi/KpqDOP3YoTo/maxresdefault.jpg",
+  "id": "e835193ce520",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "Latent Space interviews Ode's Eddie Siegel and Hugh Wimberly about Anthropic's $1.5B AI services venture, covering project selection, small teams and pricing when code is cheap.",
+  "whyItMatters": "It shows how AI-driven services businesses are being structured.",
+  "category": "business",
+  "importance": 3,
+  "entities": [
+   "Anthropic",
+   "Ode",
+   "Latent Space"
+  ],
+  "storyId": "e835193ce520"
+ },
+ {
+  "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+  "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T13:52:04.000Z",
+  "score": 241,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
+  "id": "f51f5f4dfa94",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "Fears that OpenAI is missing its revenue targets triggered a sell-off in tech stocks.",
+  "whyItMatters": "OpenAI's financial health affects sentiment about AI infrastructure spending and the suppliers tied to it.",
+  "category": "business",
+  "importance": 4,
+  "entities": [
+   "OpenAI"
+  ],
+  "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea",
+  "imageCheckedAt": "2026-12-04T23:58:23.019Z",
+  "storyId": "0f95fa92ee4c"
+ },
+ {
+  "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T13:35:38.000Z",
+  "score": 552,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
+  "id": "fd55e5d2d0fc",
+  "fetchedAt": "2026-12-04T23:58:05.930Z",
+  "enrichedAt": "2026-12-04T23:58:22.806Z",
+  "summary": "A user says Google Cloud's AI-related billing alert, meant to fire within 20 minutes, arrived about 10 hours late, leaving a $76K bill that was sent to collections.",
+  "whyItMatters": "It is a warning to set hard spending caps rather than rely on cloud billing alerts when running AI workloads.",
+  "category": "tools",
+  "importance": 2,
+  "entities": [
+   "Google Cloud"
+  ],
+  "storyId": "fd55e5d2d0fc"
  }
 ]
