@@ -1979,7 +1979,7 @@
    "Gemini 4 Live",
    "Gemini 4 Live Translate"
   ],
-  "storyId": "bef04c4cd1bf"
+  "storyId": "8b8a419f005f"
  },
  {
   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
@@ -1997,7 +1997,7 @@
    "Instagram",
    "Meta"
   ],
-  "storyId": "5601e9efd432"
+  "storyId": "36a210309c4f"
  },
  {
   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -2157,7 +2157,7 @@
    "Instagram",
    "Facebook"
   ],
-  "storyId": "5601e9efd432"
+  "storyId": "36a210309c4f"
  },
  {
   "url": "https://ruxytrace.com/research/thought-transfer/",
@@ -2422,7 +2422,7 @@
    "Leave a Nest",
    "George Yoshida"
   ],
-  "storyId": "94e1925493f4"
+  "storyId": "472e764eb88a"
  },
  {
   "url": "https://huggingface.co/papers/2612.03900",
@@ -2516,7 +2516,7 @@
    "SpaceX"
   ],
   "imageCheckedAt": "2026-12-03T18:55:08.339Z",
-  "storyId": "a2bbe8353314"
+  "storyId": "3492d6e522cb"
  },
  {
   "url": "https://huggingface.co/papers/2612.04359",
@@ -2558,7 +2558,7 @@
    "Dots"
   ],
   "imageCheckedAt": "2026-12-03T18:55:08.311Z",
-  "storyId": "a7ba952ed867"
+  "storyId": "472e764eb88a"
  },
  {
   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
@@ -2636,7 +2636,7 @@
   ],
   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
   "imageCheckedAt": "2026-12-03T18:55:08.246Z",
-  "storyId": "bef04c4cd1bf"
+  "storyId": "8b8a419f005f"
  },
  {
   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
@@ -2885,7 +2885,7 @@
    "Gemini 4",
    "Ustwo"
   ],
-  "storyId": "e4a60f519768"
+  "storyId": "8b8a419f005f"
  },
  {
   "url": "https://openai.com/index/how-we-measure-alignment",
@@ -3026,6 +3026,727 @@
    "Gemini 4 Live",
    "Aira"
   ],
-  "storyId": "bef04c4cd1bf"
+  "storyId": "8b8a419f005f"
+ },
+ {
+  "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+  "title": "Personal Finance in Claude",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T00:23:05.000Z",
+  "score": 188,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50754549",
+  "id": "00183b004892",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "Anthropic added a personal finance feature to Claude, per a claude.com page titled 'Personal Finance in Claude'. No details are available beyond the title.",
+  "whyItMatters": "It signals Claude expanding into consumer-facing vertical use cases.",
+  "category": "products",
+  "importance": 3,
+  "entities": [
+   "Claude",
+   "Anthropic"
+  ],
+  "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
+  "imageCheckedAt": "2026-12-04T14:02:41.898Z",
+  "storyId": "00183b004892"
+ },
+ {
+  "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+  "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+  "sourceId": "latent-space",
+  "publishedAt": "2026-12-04T04:16:07.000Z",
+  "snippet": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/55150236-586b-4beb-805b-6294b6b1cde6/grok-bot-1-0-beehiiv-cover.jpg?t=1796358755",
+  "id": "0330433367fc",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "Latent Space interviews Lauren Tan and Matt Palmer of SpaceXSI about Grok Bot 1.0, an internal bot given access to team knowledge bases. Palmer first used an early version at Cursor to onboard without pinging his manager.",
+  "whyItMatters": "It offers a practical look at knowledge-base-driven agent bots inside engineering teams.",
+  "category": "tools",
+  "importance": 2,
+  "entities": [
+   "Grok Bot",
+   "SpaceXSI",
+   "Cursor",
+   "Matt Palmer",
+   "Lauren Tan"
+  ],
+  "storyId": "0330433367fc"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+  "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-04T00:14:12.000Z",
+  "snippet": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
+  "id": "043c60839e64",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "Sen. Elizabeth Warren, the top Democrat on the Senate Banking Committee, says Nvidia CEO Jensen Huang lied to Congress and that she will discuss referring him to the Justice Department for possible criminal prosecution.",
+  "whyItMatters": "Escalating scrutiny of Nvidia over chip exports to China could shape export controls and GPU supply.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Jensen Huang",
+   "Nvidia",
+   "Elizabeth Warren"
+  ],
+  "imageCheckedAt": "2026-12-04T14:02:41.921Z",
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.05986",
+  "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical reliability for both models, lifting previously near-failing dynamics such as gravit…",
+  "score": 21,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05986.png",
+  "id": "088d46ea22fc",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "ABot-World-0.5 pairs Iris-5B for action-conditioned video with Halo-30B for audiovisual generation; scaling data from 150K to 1.2M samples more than doubles physical reliability.",
+  "whyItMatters": "Gives scaling evidence that data volume improves physical consistency in world models.",
+  "category": "models",
+  "importance": 2,
+  "entities": [
+   "ABot-World-0.5",
+   "Iris-5B",
+   "Halo-30B"
+  ],
+  "storyId": "088d46ea22fc"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+  "title": "The biggest obstacle to runaway AI is paying for compute",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-04T13:00:00.000Z",
+  "snippet": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+  "id": "0acf9cc3b8f6",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "TechCrunch argues that a mundane obstacle, finding and paying for compute, may be what keeps AI agents from spreading unchecked.",
+  "whyItMatters": "It reframes agent autonomy risk as an economic constraint.",
+  "category": "research",
+  "importance": 2,
+  "entities": [],
+  "storyId": "0acf9cc3b8f6"
+ },
+ {
+  "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+  "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T04:14:12.000Z",
+  "score": 300,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
+  "id": "0f95fa92ee4c",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "Futurism reports OpenAI is struggling to raise capital, quoting the view that 'air has come out of the bubble'.",
+  "whyItMatters": "Trouble funding the leading lab would be a notable signal for AI investment sentiment and compute spending.",
+  "category": "business",
+  "importance": 3,
+  "entities": [
+   "OpenAI"
+  ],
+  "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+  "imageCheckedAt": "2026-12-04T14:02:41.842Z",
+  "storyId": "0f95fa92ee4c"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+  "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-03T17:59:50.000Z",
+  "score": 113,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50749819",
+  "id": "157dc7ef0522",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Goldman Sachs says it is seeing the first signs of AI displacing American jobs.",
+  "whyItMatters": "A major bank's labor-market read is an early signal of AI's employment impact.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Goldman Sachs"
+  ],
+  "imageCheckedAt": "2026-12-04T14:02:42.159Z",
+  "storyId": "157dc7ef0522"
+ },
+ {
+  "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+  "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+  "sourceId": "ars",
+  "publishedAt": "2026-12-03T21:38:30.000Z",
+  "snippet": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+  "id": "1e92f47ed2c3",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Amazon tightened safety rules for chatbot-powered toys, requiring pre-approval and content filtering after AI toys told kids about knives and sex.",
+  "whyItMatters": "Sets a marketplace precedent for safety gating of AI consumer products aimed at children.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Amazon"
+  ],
+  "storyId": "e16c50072467"
+ },
+ {
+  "url": "https://github.com/NebuSec/ArtexPot",
+  "title": "Honeypots that hack the hacking agent back",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-03T21:20:34.000Z",
+  "score": 125,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50752625",
+  "id": "225bb71a6b4b",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "A GitHub project sets up honeypots that counterattack hacking agents.",
+  "whyItMatters": "Points to a defensive angle against autonomous offensive AI agents.",
+  "category": "open-source",
+  "importance": 2,
+  "entities": [],
+  "storyId": "82621b6b317e"
+ },
+ {
+  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "title": "Intellectual Debt After Generative AI",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T07:24:44.000Z",
+  "score": 258,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
+  "id": "25e8d7178483",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "A Noema essay examines 'intellectual debt' arising after generative AI, where we gain working outputs without understanding.",
+  "category": "policy",
+  "importance": 2,
+  "entities": [],
+  "storyId": "25e8d7178483"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-03T19:52:11.000Z",
+  "snippet": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+  "id": "28ab320617ef",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Nvidia CEO Jensen Huang told a Senate hearing that supply chain 'leakages' explain chip smuggling, saying Nvidia can't reliably track chips once customers resell them.",
+  "whyItMatters": "Shapes export-control debate and possible tracking requirements for AI chips.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Nvidia",
+   "Jensen Huang"
+  ],
+  "imageCheckedAt": "2026-12-04T14:02:41.926Z",
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.05396",
+  "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environments, with durations from one minute to one hour. Our evaluation uses shared equal-duration inverse-action scripts, local motion estimation to limit accumulated pose estimation drift, and gated revisit verification to exclude stationary or collapsed rollouts. We validate the metrics through controlled failure tests and…",
+  "score": 29,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05396.png",
+  "id": "28d8f4827aae",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "WBench-Long is a benchmark of 840 first-person navigation sessions across 120 environments, lasting one minute to one hour, for testing interactive world models' spatial memory and command following.",
+  "whyItMatters": "Existing benchmarks rarely test beyond a few minutes, so this exposes long-horizon drift.",
+  "category": "models",
+  "importance": 2,
+  "entities": [
+   "WBench-Long"
+  ],
+  "storyId": "28d8f4827aae"
+ },
+ {
+  "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+  "title": "DoorDash systems were hacked using ‘automated AI tools’",
+  "sourceId": "verge",
+  "publishedAt": "2026-12-04T13:57:34.000Z",
+  "snippet": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" DoorDash said. \"For a relatively small subset of Dashers, the number of deliveries made or assigned, da…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "2e4e456e3eb3",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "DoorDash disclosed a November data breach in which hackers used automated AI tools to access its systems, exposing user names, emails, phone numbers and delivery addresses, plus some Dasher data.",
+  "whyItMatters": "It is a concrete example of AI-automated attacks hitting a major consumer platform.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "DoorDash"
+  ],
+  "storyId": "2e4e456e3eb3"
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "title": "The latest AI news we announced in November 2026",
+  "sourceId": "google-ai",
+  "publishedAt": "2026-12-03T17:00:00.000Z",
+  "snippet": "Here are Google’s latest AI updates from November 2026",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+  "id": "42823a19708e",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Google published its monthly roundup of AI announcements for November 2026.",
+  "category": "products",
+  "importance": 1,
+  "entities": [
+   "Google"
+  ],
+  "storyId": "42823a19708e"
+ },
+ {
+  "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+  "sourceId": "verge",
+  "publishedAt": "2026-12-04T12:00:00.000Z",
+  "snippet": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a t…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "4d2616ecec33",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "New AI video tools can anchor generated footage to real recordings and render real people from camera angles that never existed, blurring real and fake. The Verge's Bo Moore demonstrates it using a selfie video shot on an iPhone.",
+  "whyItMatters": "Hybrid real/synthetic video makes authenticity harder to verify for platforms and viewers.",
+  "category": "products",
+  "importance": 3,
+  "entities": [
+   "The Verge"
+  ],
+  "storyId": "4d2616ecec33"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "sourceId": "verge",
+  "publishedAt": "2026-12-03T20:22:46.000Z",
+  "snippet": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" The company's plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the group…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "4dd266da4eda",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "A complaint to the UN Human Rights Council alleges OpenAI fails to prevent human rights harms from data center climate pollution, saying its capacity plans through 2030 would emit as much as Ireland and Norway combined.",
+  "whyItMatters": "Signals growing legal and regulatory pressure on AI's energy footprint.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "OpenAI",
+   "UN Human Rights Council"
+  ],
+  "storyId": "4dd266da4eda"
+ },
+ {
+  "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+  "title": "Redmond WA Police secretly implemented AI mass surveillance",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-03T20:58:47.000Z",
+  "score": 253,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50752383",
+  "id": "4e8d4627758b",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Redmond, Washington police reportedly implemented AI mass surveillance in secret.",
+  "whyItMatters": "Another example of AI surveillance deployed without public oversight.",
+  "category": "policy",
+  "importance": 2,
+  "entities": [
+   "Redmond Police"
+  ],
+  "storyId": "4e8d4627758b"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+  "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-03T22:22:38.000Z",
+  "snippet": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+  "id": "5b9ed455b436",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Vibe-coding startups Emergent and Replit are integrating Google Ads into their AI coding platforms so users can attract customers, raising spam concerns.",
+  "whyItMatters": "Shows these platforms seeking new revenue beyond subscriptions.",
+  "category": "business",
+  "importance": 2,
+  "entities": [
+   "Emergent",
+   "Replit",
+   "Google"
+  ],
+  "storyId": "5b9ed455b436"
+ },
+ {
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "sourceId": "google-ai",
+  "publishedAt": "2026-12-03T14:00:00.000Z",
+  "snippet": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+  "id": "62820b412c11",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Google highlights Gemini usage trends for 2026 holiday shopping, travel and cooking, with sample prompts.",
+  "category": "products",
+  "importance": 1,
+  "entities": [
+   "Google",
+   "Gemini"
+  ],
+  "storyId": "62820b412c11"
+ },
+ {
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "sourceId": "openai",
+  "publishedAt": "2026-12-03T08:00:00.000Z",
+  "snippet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+  "id": "66a22631f353",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Law firm Pillsbury's Chief AI Officer Oz Benamram describes using AI to let lawyers draw on the firm's prior work while keeping legal judgment with humans.",
+  "category": "business",
+  "importance": 2,
+  "entities": [
+   "OpenAI",
+   "Pillsbury",
+   "Oz Benamram"
+  ],
+  "storyId": "66a22631f353"
+ },
+ {
+  "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+  "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-03T20:30:54.000Z",
+  "score": 364,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50751970",
+  "id": "68bf163bbab6",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "A project claims to run the unmodified 748B-parameter DeepSeek-v4.1-Flash on a single RTX 4090.",
+  "whyItMatters": "If it holds up, it makes very large open models runnable on consumer hardware.",
+  "category": "open-source",
+  "importance": 3,
+  "entities": [
+   "DeepSeek",
+   "RTX 4090"
+  ],
+  "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
+  "imageCheckedAt": "2026-12-04T14:02:41.961Z",
+  "storyId": "68bf163bbab6"
+ },
+ {
+  "url": "https://drawsolve.com/blog/building-with-ai",
+  "title": "I quit big tech to build with AI",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T00:55:48.000Z",
+  "score": 698,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
+  "id": "6adc200fb4c4",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "A personal essay from a developer describes quitting big tech to build with AI.",
+  "category": "tools",
+  "importance": 1,
+  "entities": [],
+  "storyId": "6adc200fb4c4"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+  "title": "The most important indicator in AI hasn’t turned red yet",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-03T19:59:55.000Z",
+  "snippet": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588",
+  "id": "705fe42cbaad",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "GPU rental prices, a closely watched indicator of AI compute demand, are holding steady as the market assesses Nvidia's state.",
+  "whyItMatters": "Stable rental prices suggest compute demand hasn't collapsed, relevant for anyone budgeting for inference and training.",
+  "category": "business",
+  "importance": 3,
+  "entities": [
+   "Nvidia"
+  ],
+  "imageCheckedAt": "2026-12-04T14:02:41.923Z",
+  "storyId": "705fe42cbaad"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+  "title": "Silicon Valley, is this your king?",
+  "sourceId": "verge",
+  "publishedAt": "2026-12-03T23:15:00.000Z",
+  "snippet": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he w…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "815258062677",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "A Verge commentary mocks Jensen Huang's Senate Banking Committee testimony, arguing he professed to know little about where Nvidia's chips ended up.",
+  "category": "policy",
+  "importance": 1,
+  "entities": [
+   "Jensen Huang",
+   "Nvidia"
+  ],
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.06137",
+  "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task Intent (user goals and restrictions) and Execution Environment (action progress …",
+  "score": 28,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06137.png",
+  "id": "82316a6879d1",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "PrismGuard is a runtime protection framework for tool-using agents that tracks task intent and execution environment as structured risk signals rather than issuing monolithic verdicts.",
+  "whyItMatters": "Aims to cut false alarms and let builders set their own blocking policies for agent safety.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "PrismGuard"
+  ],
+  "storyId": "82316a6879d1"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.05524",
+  "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that tra…",
+  "score": 35,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05524.png",
+  "id": "868c7bbeaaab",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "AnyFlow 2.0 is a single-stage distillation framework for few-step video diffusion models that uses distributional trajectory regression to reduce the diversity loss seen in AnyFlow.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "AnyFlow 2.0"
+  ],
+  "storyId": "868c7bbeaaab"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.05439",
+  "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewpoints. From the air, the visible parts, projected shape, and scale of fine details change, so cues that distinguish models on the ground may no longer be reliable. To study this shift, we introduce \\datasetname, a multi-view dataset of parked ground vehicles photographed by a drone at varying elevation angles and flight altitudes. It provides vehicle crops with brand and model labels and links vi…",
+  "score": 22,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05439.png",
+  "id": "8787b089448c",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "AirViewCars is a multi-view dataset of parked vehicles photographed by drone at varying angles and altitudes, with brand and model labels for fine-grained recognition from the air.",
+  "category": "research",
+  "importance": 1,
+  "entities": [
+   "AirViewCars"
+  ],
+  "storyId": "8787b089448c"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.06322",
+  "title": "Agentic Geometric Perception",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inp…",
+  "score": 54,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
+  "id": "984c44d7e445",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "A paper applies AI agents that dynamically compose tools and adapt strategies to geometric perception, recovering 3D structure and motion from in-the-wild images and video instead of using fixed pipelines.",
+  "category": "research",
+  "importance": 2,
+  "entities": [],
+  "storyId": "984c44d7e445"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+  "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-04T00:35:52.000Z",
+  "snippet": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+  "id": "98d7e4733e76",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang's credibility at a hearing, pressing him on chip smuggling to China, his relationship with Trump, and an affair with a former Megaspeed executive.",
+  "whyItMatters": "Political pressure on Nvidia could affect export policy and the AI chip supply chain.",
+  "category": "policy",
+  "importance": 3,
+  "entities": [
+   "Jensen Huang",
+   "Nvidia",
+   "Megaspeed"
+  ],
+  "imageCheckedAt": "2026-12-04T14:02:42.000Z",
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+  "title": "Rumors of the encryption AI apocalypse keep coming",
+  "sourceId": "verge",
+  "publishedAt": "2026-12-03T22:59:14.000Z",
+  "snippet": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors of the end of encryption don't seem to be dying down. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech. It turned out that things weren't so immediately catastrophic. But tensions flared again Wednesd…",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "id": "a65897d85f12",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Fears that Anthropic research would break fundamental encryption spread over the weekend, with figures like Cloudflare's Matthew Prince issuing warnings; the initial claims proved overblown, but concerns flared again.",
+  "whyItMatters": "Raises the question of whether AI-driven cryptanalysis will accelerate migration to post-quantum standards.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "Anthropic",
+   "Cloudflare",
+   "Matthew Prince"
+  ],
+  "storyId": "f85e2047fdfb"
+ },
+ {
+  "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+  "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+  "sourceId": "latent-space",
+  "publishedAt": "2026-12-04T04:47:10.000Z",
+  "snippet": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1981b450-83a5-402c-b39c-b1d957f3aec9/cognition-baseten-funding.png?t=1796360025",
+  "id": "ad22a68f537b",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "Cognition, maker of Devin, reached a $78B valuation and inference provider Baseten reached $30B, with more than $6B raised across the two.",
+  "whyItMatters": "Huge valuations for coding agents and inference infrastructure show where capital is flowing.",
+  "category": "business",
+  "importance": 4,
+  "entities": [
+   "Cognition",
+   "Devin",
+   "Baseten"
+  ],
+  "storyId": "ad22a68f537b"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.04357",
+  "title": "Grounded Policy Learning for Computer Use Agents",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-01T19:00:00.000Z",
+  "snippet": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learnin…",
+  "score": 31,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04357.png",
+  "id": "cecc5f61e64a",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "A paper introduces Grounded Policy Learning for computer use agents, arguing that imitation learning on human demos lets agents guess the next action from instructions and history without actually reading the screen.",
+  "whyItMatters": "Addresses a core reliability failure in desktop agents: actions that look plausible but aren't grounded in the current screen.",
+  "category": "research",
+  "importance": 2,
+  "entities": [],
+  "storyId": "cecc5f61e64a"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.05086",
+  "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we prese…",
+  "score": 75,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05086.png",
+  "id": "d553d0b8be39",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Seoul World Model 2 extends a real-city world model to agentically decide what a hypothetical scenario implies and where and at what height to observe it, from street level to aerial views.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "Seoul World Model 2"
+  ],
+  "storyId": "d553d0b8be39"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.05163",
+  "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning …",
+  "score": 38,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05163.png",
+  "id": "d89b0219ac10",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "EviPilot is a vision-language model trained via a code-based harness with a persistent Python workspace to learn when to call perception tools and respond to execution feedback in embodied tasks.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "EviPilot"
+  ],
+  "storyId": "d89b0219ac10"
+ },
+ {
+  "url": "https://huggingface.co/blog/qwen4",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "sourceId": "hf-blog",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+  "id": "dbb2285f26a4",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:41.745Z",
+  "summary": "Hugging Face announced support for Qwen 4, the next Qwen model family, pitched as cutting-edge intelligence that runs on-device. No further details were provided in the title.",
+  "whyItMatters": "A new Qwen generation aimed at on-device use could give builders a strong open option for local and edge deployments.",
+  "category": "models",
+  "importance": 4,
+  "entities": [
+   "Qwen 4",
+   "Hugging Face",
+   "Alibaba"
+  ],
+  "imageCheckedAt": "2026-12-04T14:02:41.903Z",
+  "storyId": "dbb2285f26a4"
+ },
+ {
+  "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+  "title": "Mistral Crash Dynamics, aka Crashtral",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-03T14:02:25.000Z",
+  "score": 167,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
+  "id": "e6feb77fd1b3",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "Mistral published a post on Mistral Crash Dynamics, nicknamed Crashtral.",
+  "category": "models",
+  "importance": 2,
+  "entities": [
+   "Mistral"
+  ],
+  "storyId": "e6feb77fd1b3"
+ },
+ {
+  "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+  "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-02T21:04:24.000Z",
+  "score": 247,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50736151",
+  "id": "f1a5d9770d40",
+  "fetchedAt": "2026-12-04T14:02:04.999Z",
+  "enrichedAt": "2026-12-04T14:02:29.119Z",
+  "summary": "A man connected his 1994 Jeep Cherokee to ChatGPT.",
+  "category": "products",
+  "importance": 1,
+  "entities": [
+   "ChatGPT"
+  ],
+  "storyId": "f1a5d9770d40"
  }
 ]

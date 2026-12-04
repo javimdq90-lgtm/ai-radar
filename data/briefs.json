@@ -129,47 +129,6 @@
    }
   }
  },
- "0947affcb4cc": {
-  "storyId": "0947affcb4cc",
-  "itemIds": [
-   "0947affcb4cc",
-   "ed7232d12d40",
-   "775f6b0b1d66"
-  ],
-  "writtenAt": "2026-11-04T13:05:29.349Z",
-  "headline": "Apple opens Siri AI to all third-party apps and tests always-on Watch audio features",
-  "dek": "The iOS 27.3 and watchOS 27.3 developer betas let Siri AI act across all apps and add Audio Intelligence, which summarizes conversations and transcribes the last 15 seconds of audio on Apple Watch.",
-  "keyPoints": [
-   "iOS 27.3 developer preview lets developers integrate Siri AI in 'all apps', using personal context, natural-language prompts and on-screen awareness; a new 'app skills' feature combines several tasks into one action.",
-   "Siri Recap uses ambient listening to summarize conversations; Live Rewind shows a text transcript of the last 15 seconds of audio, deleted after 30 seconds unless saved.",
-   "Apple says raw audio is handled in dedicated hardware, is not saved as a file, and is not accessible to the OS, apps or Apple.",
-   "Audio Intelligence targets Apple Watch Series 12 and Ultra 4, running on the S11 chip, the paired iPhone and Private Cloud Compute.",
-   "The iOS 27.3 beta also includes a redesigned Health app with an Insights tab and a For You section."
-  ],
-  "context": "Apple had previously opened only a smaller set of Siri features to third-party developers, according to 9to5Mac. Always-listening AI wearables, including Meta's AI glasses, have drawn privacy backlash, which is the backdrop for Apple's emphasis on on-device handling and limits on retention.",
-  "whatsNext": "The features are in developer beta now; Apple has not given a public release date in the coverage.",
-  "article": {
-   "whatHappened": [
-    "Apple on Tuesday released developer betas of iOS 27.3 and watchOS 27.3 that widen what Siri AI can do. Developers can now integrate Siri AI's new features in \"all apps,\" letting the assistant draw on a user's personal context, handle natural-language prompts and use on-screen awareness to complete requests, according to The Verge.",
-    "The update also adds \"app skills,\" which third-party developers can build to combine several tasks into a single action. Apple's documentation says users will not need to name an app when it is in the foreground, during a Live Activity, or in a conversation with Siri AI about that app. Its example is a ride-share user asking Siri to change a pickup address. Apple is also bringing the expanded capabilities to its own apps, including Mail, Maps, Messages, Photos and Safari.",
-    "On the Apple Watch, the watchOS 27.3 beta adds Audio Intelligence, first announced at Apple's September hardware event. Siri Recap uses ambient listening to produce a short sentence and bullet points summarizing a conversation. Live Rewind shows a text snippet of the last 15 seconds of audio when the wearer double-presses the digital crown. TechCrunch reports unsaved snippets are deleted after 30 seconds and unsaved recaps within seven days.",
-    "Both features are opt-in. Recaps can run on a schedule and be switched off from Control Center, and they do not record while the wearer is listening to music on headphones or using noise cancellation. Apple says Recaps omit sensitive data such as government identifiers and financial or authentication details, and do not identify speakers."
-   ],
-   "whyItMatters": [
-    "Opening Siri AI to all apps is a larger step than the smaller set of features Apple offered developers before. If developers adopt app skills, Siri could become a way to chain actions across apps without the user naming them, though how well that works will depend on developer uptake.",
-    "The Watch features are the more sensitive part. TechCrunch notes that features listening to human conversation are the potentially controversial ones, given backlash to AI recording devices such as Meta's AI glasses. Apple's response is architectural: it says raw audio is processed in a secure enclave, is not saved and is inaccessible to the operating system, apps or Apple, and that saved summaries sync end-to-end encrypted with iCloud two-factor authentication.",
-    "Those are Apple's own claims, laid out in a privacy overview, and the coverage includes no independent verification. The audible chime and on-screen animation when Live Rewind is used are meant to signal to bystanders that something has been captured."
-   ],
-   "whatToWatch": [
-    "Both releases are developer betas, so the open questions are when they reach the public, and how developers use app skills in practice.",
-    "Also worth watching is whether security researchers or privacy advocates test Apple's claims about the dedicated audio hardware, and how people nearby react to Watches that listen continuously."
-   ],
-   "pullQuote": {
-    "text": "is handled within dedicated hardware, is not saved as a file, and is not accessible to the operating system, apps, or Apple.",
-    "by": "Apple"
-   }
-  }
- },
  "0bc322583e6f": {
   "storyId": "0bc322583e6f",
   "itemIds": [
@@ -552,34 +511,36 @@
    "3492d6e522cb",
    "72b12d5a9fa4",
    "9243b7c2dcaa",
-   "2047e283edd6"
+   "2047e283edd6",
+   "a2bbe8353314"
   ],
-  "writtenAt": "2026-12-03T18:56:09.957Z",
-  "headline": "Nvidia and SpaceX unveil Kyber Galaxy, an AI server built for orbital satellites",
-  "dek": "Nvidia's Kyber Galaxy packs 72 Rubin GPUs into a third of the space of a ground rack, for SpaceX's Starmind satellites, with first launches planned next year.",
+  "writtenAt": "2026-12-04T14:03:50.562Z",
+  "headline": "Nvidia and SpaceX unveil Kyber Galaxy, an orbital AI server for Starmind satellites",
+  "dek": "Nvidia says Kyber Galaxy packs 72 Rubin GPUs into a space-rated rack one-third the size of its ground version, with a first launch planned next year for SpaceX's Starmind constellation.",
   "keyPoints": [
-   "Nvidia says Kyber Galaxy, co-designed with SpaceX, is about a third the size of a Vera Rubin NVL72 rack at the same compute density, with 72 Rubin GPUs.",
-   "CPU counts differ: The Verge and TechCrunch report 36 Vera CPUs, while The Next Platform reports 32.",
-   "TechCrunch estimates the chips cost about $4 million per system; at roughly 4,500 satellites a year, that implies about $19 billion annually in chips.",
-   "Nvidia expects customer availability in 2027; Elon Musk expects the first SpaceX data centers to launch in the third quarter of next year.",
-   "The FCC approved up to 1 million satellites but declined SpaceX's request to waive deorbit requirements, so satellites must be deorbited."
+   "Nvidia says it co-designed Kyber Galaxy with SpaceX: 72 Rubin GPUs in a radiation-tolerant package one-third the size of a standard NVL72 rack, at the same compute density.",
+   "The Verge and TechCrunch report 36 Vera CPUs; The Next Platform reports 32. TechCrunch puts power draw near 220kW, close to what Starmind spacecraft are designed to produce.",
+   "Musk expects the first SpaceX data centers to launch in Q3 next year; Nvidia expects customer availability in 2027.",
+   "TechCrunch estimates about $4 million in chips per system, or roughly $19 billion a year if SpaceX reaches 1 GW of annual deployment by end of 2027.",
+   "The FCC approved up to 1 million Starmind satellites but denied SpaceX's request to waive deorbit requirements, saying the company gave too little information."
   ],
-  "context": "Orbital data centers have become a new race among large tech companies: Google has Project Suncatcher and has launched a prototype satellite, and Microsoft, Amazon and Blue Origin are also looking at orbital infrastructure. SpaceX, which acquired xAI in February, is Nvidia's partner here. The plan is drawing scrutiny over orbital congestion, astronomy and the environmental effects of reentering satellites.",
-  "whatsNext": "Watch for SpaceX's first Starmind launches, which Musk puts in the third quarter of next year, and for Texas regulators' decision on the permits for the ground-based Starmind data center.",
+  "context": "Orbital data centers have become a competitive push: Google's Project Suncatcher launched a prototype satellite in October, and Microsoft, Amazon and Blue Origin are also looking at orbital infrastructure. Nvidia had earlier announced Vera Rubin Space-1 chips, which TechCrunch says Kyber Galaxy now replaces. The plans raise questions about orbital congestion, astronomy and financing.",
+  "whatsNext": "Watch for Musk's targeted Q3 2027 start of Starmind launches, and for how SpaceX answers the FCC's deorbit requirement.",
   "article": {
    "whatHappened": [
-    "Nvidia announced Kyber Galaxy at its GTC DC conference, a space-configured AI server system co-designed with SpaceX. Nvidia says it connects 72 Rubin GPUs with Vera CPUs, linked by NVLink and NVSwitch, and offers the same compute density as a ground-based Vera Rubin NVL72 rack in about one-third of the space. The Verge and TechCrunch report 36 CPUs, while The Next Platform says 32.",
-    "The system is built for cableless, radiation-tolerant satellites, with liquid-cooling loops and deployable radiators that release heat into space. Nvidia's Ian Buck said the thermal, mechanical and electrical design was redone for a compact, space-qualified platform, and that the smaller size helps with launch economics. Nvidia also introduced a Space Computing Platform with the GeoNeMo toolkit and CUDA-X libraries for processing satellite data.",
-    "Kyber Galaxy will go into SpaceX's Starmind constellation, which has FCC approval for up to 1 million AI data center satellites. Nvidia and SpaceX said the first system will launch next year. Musk expects the first Starmind data centers to start launching in the third quarter, and Nvidia expects customer availability in 2027. TechCrunch says the system replaces the Vera Rubin Space-1 chips Jensen Huang revealed last spring, which never shipped."
+    "Nvidia unveiled Kyber Galaxy, a space-configured AI server co-designed with SpaceX, at its GTC DC conference. The company says it connects 72 Rubin GPUs and Vera CPUs over NVLink and NVSwitch. Coverage differs on the CPU count: The Verge and TechCrunch report 36, while The Next Platform reports 32.",
+    "Nvidia says the system matches the compute density of its ground-based Vera Rubin NVL72 rack in one-third of the space. It is built for cableless, radiation-tolerant satellites where, in Nvidia's words, \"liquid-cooling loops and deployable radiators release heat into the vacuum of space.\" Ian Buck, an Nvidia vice president, said the thermal, mechanical and electrical design was redone for a compact space-qualified platform.",
+    "Kyber Galaxy will go into SpaceX's Starmind satellites, part of a plan for up to 1 million solar-powered AI data center satellites. Nvidia and SpaceX said the first system will launch next year. TechCrunch reports Elon Musk expects the first SpaceX data centers to begin launching in the third quarter, with Nvidia saying customers can get the system in 2027.",
+    "Nvidia also announced a Space Computing Platform, which pairs the hardware with CUDA-based tools, a NeMo toolkit and geospatial libraries. Nvidia sees Kyber Galaxy as a reference design that other companies can use for their own space systems."
    ],
    "whyItMatters": [
-    "TechCrunch's own estimate, based on market research, puts the chips in one system at about $4 million, against about $7.8 million for a terrestrial NVL72 with memory and other components. If Musk reaches 1 GW of annual compute deployment by the end of 2027, roughly 4,500 satellites a year, chip spending would be around $19 billion annually. Half the constellation by 2038 would imply about $2 trillion in chips. TechCrunch calls the full figure unlikely anytime soon.",
-    "The regulatory picture is mixed. The FCC refused SpaceX's request to waive the requirement that satellites be deorbited, saying SpaceX did not say what it would do instead. The Secure World Foundation has asked for more analysis of safety and atmospheric effects, and the American Astronomical Society has warned that reflectivity could harm astronomy. TechCrunch notes that lenders financing SpaceX's GPU purchases worried about collateral they could not repossess.",
-    "Nvidia sees the design as a reference architecture other companies can use for space-qualified systems. Buck argues orbit offers solar power and room to scale as opposition to ground data centers grows. Whether that holds at scale is unproven; Google's Suncatcher has so far launched only a prototype."
+    "TechCrunch's estimate puts the scale in view. At about $4 million in chips per system, a million satellites would mean $4 trillion in chips alone. The FCC license requires half the constellation by 2038, which would imply about $2 trillion. A more modest pace of roughly 4,500 satellites a year, in line with Musk's 1 GW target for end of 2027, would cost about $19 billion a year in chips. These figures are TechCrunch's estimates, not company numbers.",
+    "The plan faces regulatory and practical questions. The FCC declined to waive the requirement that satellites be deorbited at end of life, saying SpaceX did not explain its alternative. The Secure World Foundation wants more analysis of safety and environmental effects, and the American Astronomical Society has warned that the satellites' reflectivity could harm astronomy. TechCrunch says SpaceX's lenders, who financed $40 billion in GPU purchases, were uneasy about collateral they cannot repossess, one possible reason for keeping satellites in orbit.",
+    "For Nvidia, the deal ties it more closely to SpaceX, which acquired xAI in February, and to a market Google and others are also pursuing."
    ],
    "whatToWatch": [
-    "On the ground, SpaceX is building a Starmind data center in Texas to train a model for the constellation, powered by more than 13,000 Bloom fuel cells. Texas environmental regulators will decide whether its air permits are assessed separately from adjacent gas turbines. It is unclear whether the ground site will use Kyber Galaxy servers.",
-    "SpaceX's planned chip fabrication plant with Tesla and Intel has no stated timeline. SpaceX did not respond to TechCrunch's questions about Starmind."
+    "On the ground, SpaceX plans a Texas data center to train a model for Starmind, according to a permit filing. TechCrunch says it is unclear whether Kyber Galaxy servers will be used there. A separate air permit for its fuel-cell power plant awaits a decision from the Texas Department of Environmental Quality.",
+    "Also open are when SpaceX's planned chip fabrication plant with Tesla and Intel will be ready, and whether launches begin on Musk's schedule."
    ],
    "pullQuote": {
     "text": "This industrial revolution is transforming every industry on Earth, and now we are taking accelerated computing to the next frontier, space,",
@@ -781,72 +742,42 @@
    }
   }
  },
- "42ec3b43220b": {
-  "storyId": "42ec3b43220b",
-  "itemIds": [
-   "42ec3b43220b"
-  ],
-  "writtenAt": "2026-11-03T22:22:46.631Z",
-  "headline": "Fal raises $1.3B at a $16B valuation, doubling its April price",
-  "dek": "The San Francisco AI inference startup closed a Bessemer-led Series F with Nvidia participating, after passing $800 million in annualized revenue, according to Bloomberg.",
-  "keyPoints": [
-   "Fal raised $1.3 billion in a round led by Bessemer Venture Partners, with Nvidia, Sound Ventures and T. Rowe Price participating.",
-   "The deal values Fal at $16 billion, double the $8 billion valuation from April, Bloomberg reported.",
-   "Fal announced Series E and Series F together, totaling $1.65 billion; Sequoia led the earlier round.",
-   "Fal surpassed $800 million in annualized revenue earlier this year, per Bloomberg.",
-   "Rivals Baseten, Fireworks AI and Modal are growing fast, but gross margins stay thin because of compute costs, sources say."
-  ],
-  "context": "Inference, running already-trained models to generate outputs, has become a major market as companies adopt open source models. Fal focuses on video, image and audio models, and competes with providers such as Baseten, Fireworks AI and Modal, which have also raised large rounds at rising valuations.",
-  "article": {
-   "whatHappened": [
-    "Fal, a San Francisco-based startup that hosts and runs AI video, image and audio models, has raised $1.3 billion in a round led by Bessemer Venture Partners. Nvidia, Sound Ventures and T. Rowe Price also participated.",
-    "The deal values the company at $16 billion, twice the $8 billion valuation it had in April, according to Bloomberg. Fal announced its Series E and Series F rounds at the same time, with a combined $1.65 billion raised across both. Sequoia led the earlier round.",
-    "Bloomberg's report noted that Fal passed $800 million in annualized revenue earlier this year. Fal was co-founded in 2021 by Burkay Gur, a former Coinbase machine learning leader and Oracle engineer, and Gorkem Yurtseven, previously a developer at Amazon."
-   ],
-   "whyItMatters": [
-    "The round comes amid strong demand for inference services, particularly from customers who rely on open source models. Inference is the process of running a trained model to produce outputs, and Fal's specialty is media generation across video, image and audio.",
-    "Fal is not alone. Baseten, Fireworks AI and Modal have also grown quickly and raised large rounds at higher valuations. TechCrunch, citing several people familiar with the companies' financials, reports that their gross margins remain thin because buying or leasing compute is expensive.",
-    "That tension is worth noting: revenue growth is strong, but the valuations assume these companies can eventually keep more of each dollar they bring in. The coverage does not say what Fal's own margins are."
-   ],
-   "whatToWatch": [
-    "The coverage does not point to specific next steps. The open question is whether inference providers can improve margins as their revenue scales, given the compute costs that currently limit them."
-   ]
-  }
- },
  "472e764eb88a": {
   "storyId": "472e764eb88a",
   "itemIds": [
    "472e764eb88a",
+   "a7ba952ed867",
    "0308e8764067",
-   "bf55831474d7"
+   "bf55831474d7",
+   "94e1925493f4"
   ],
-  "writtenAt": "2026-12-03T18:55:44.376Z",
-  "headline": "OpenAI brings Dots agents to the $20 ChatGPT Plus tier worldwide",
-  "dek": "OpenAI's always-on Dots assistants, launched in September for Pro and business users, now reach Plus subscribers globally, including the EEA, UK and Switzerland, alongside a mobile app redesign with a Dots tab.",
+  "writtenAt": "2026-12-04T14:03:25.173Z",
+  "headline": "OpenAI brings Dots agents to $20 ChatGPT Plus and adds EEA, UK and Switzerland",
+  "dek": "OpenAI is extending its Dots always-on agents, launched in September on pricier tiers, to $20-a-month Plus subscribers worldwide, adding Europe, a mobile redesign and an activity view, with email addresses for Dots coming soon.",
   "keyPoints": [
-   "Dots are available on ChatGPT Plus ($20 a month), Pro, Business Standard and Business Premium worldwide, and are on by default for Enterprise, OpenAI says.",
-   "Availability expands to the European Economic Area, the UK and Switzerland; no timeline was given for free users, per The Verge.",
-   "New features: an activity view to monitor and stop tasks, password-manager sign-in, and Wallet purchases for US Plus users, per TechCrunch. Email addresses for Dots are coming soon.",
-   "TechCrunch reports Dots can use more than 10,000 plug-ins, including Slack, Gmail, Google Drive, Figma and Instacart, and run on their own virtual computer.",
-   "OpenAI says ChatGPT has 1.2 billion weekly active users and over 100 million paying subscribers, per TechCrunch."
+   "Dots are now on ChatGPT Plus ($20 a month) worldwide, plus Pro, Business Standard and Business Premium, and are on by default for Enterprise. They launched in September on higher tiers.",
+   "Availability expands to the European Economic Area, the UK and Switzerland. Free-tier users get no timeline, according to The Verge.",
+   "New features: an activity view to monitor and stop tasks, password-manager sign-in, and Wallet purchases for US Plus users. Dot email addresses are coming soon.",
+   "TechCrunch reports OpenAI says ChatGPT has 1.2 billion weekly active users and more than 100 million paying subscribers.",
+   "A separate OpenAI-Salesforce expansion brings Sales, Marketing and Revenue Cloud workflows to ChatGPT and Dots through a beta plugin."
   ],
-  "context": "OpenAI introduced Dots in September as a proactive agent aimed at consumers and workers, competing with assistants such as Meta's Muse, which The Verge notes is free for everyone. Moving Dots from the $100-and-up Pro tier to the $20 Plus tier widens its audience considerably and tests whether agent features can drive mass-market subscriptions.",
-  "whatsNext": "Watch for the activity tracker and Dots email addresses, both promised soon, and for any timeline on Dots reaching free ChatGPT users, which OpenAI has not given.",
+  "context": "OpenAI introduced Dots in September as a proactive, always-on agent that works between conversations, which The Verge's Allison Johnson likened to Codex for regular people. Rivals such as Meta's Muse, which The Verge says is free, offer similar agents. Moving Dots to the $20 tier widens their audience considerably.",
+  "whatsNext": "Watch for the Dots activity tracker and email addresses, both described as coming soon, and for any timeline for free ChatGPT users, which OpenAI has not given.",
   "article": {
    "whatHappened": [
-    "OpenAI is making Dots, its proactive personal assistant agents, available to ChatGPT Plus subscribers worldwide. Dots first launched in September for Pro subscribers, whose plans start at $100 a month, and for business users. They are now on Plus, Pro, Business Standard and Business Premium plans globally, and are enabled by default on ChatGPT Enterprise, according to OpenAI.",
-    "The rollout also extends Dots to the European Economic Area, the UK and Switzerland. OpenAI is updating the ChatGPT mobile app for Plus, Pro and Business users, with a tab bar that includes a Home tab, a Dots tab and an Explore tab where users can pin features such as Images or Health.",
-    "TechCrunch reports that each Dot has its own virtual computer for fetching and executing tasks, and draws on past ChatGPT and Codex conversations to remember preferences. It can use more than 10,000 plug-ins, including Slack, Google Drive, Gmail, OpenTable, Figma, Atlassian and Instacart. Examples include booking a table, ordering groceries, drafting emails and watching for price drops.",
-    "New features include an activity view for monitoring ongoing tasks and stopping them. A Dot can sign in to websites through password managers such as 1Password, and US Plus subscribers can let Dots make purchases through ChatGPT's Wallet. Dots will soon get their own email addresses, so users can forward messages or have a Dot join meetings and answer questions. Texting a Dot remains limited to some Pro users in the US, Canada and Mexico."
+    "OpenAI said it is making Dots, its proactive personal agents, available to ChatGPT Plus subscribers worldwide. Dots first launched in September on Pro plans, which start at $100 a month, and on business tiers. They are now available on Plus, Pro, Business Standard and Business Premium, and are enabled by default on ChatGPT Enterprise. OpenAI is also extending availability to the EEA, the UK and Switzerland.",
+    "According to TechCrunch, a Dot has its own virtual computer for fetching and executing tasks, and it draws on earlier ChatGPT and Codex conversations to remember user preferences. It can use more than 10,000 plug-ins, including Slack, Google Drive, Gmail, OpenTable, Figma, Atlassian and Instacart. Examples include booking a table, ordering groceries, drafting emails and watching for price drops.",
+    "New features include an activity view for monitoring ongoing tasks and stopping them. A Dot can use password managers such as 1Password to sign in to sites. US-based Plus subscribers can let Dots make purchases through ChatGPT's Wallet. Dots will soon get email addresses, which TechCrunch says would let them manage schedules in threads, read forwarded emails or join meetings. Texting a Dot remains limited to some Pro users in the US, Canada and Mexico.",
+    "OpenAI is also rolling out a redesigned mobile app for Plus, Pro and Business users. It has a tab bar with Home, Dots and Explore tabs, and users can pin features such as Images or Health. OpenAI spokesperson Shaokyi Amdo told The Verge there is no concrete timeline for free users."
    ],
    "whyItMatters": [
-    "The move cuts the entry price of Dots from $100 a month to $20, which The Verge frames as an $80 drop. That puts the agent in front of far more of the more than 100 million paying subscribers OpenAI says ChatGPT has, a figure TechCrunch reports.",
-    "Competition is a factor. The Verge compares Dots to Meta's Muse, which is more consumer-focused and free for everyone, and notes Meta has already shipped email addresses for Muse. OpenAI has given no timeline for a free tier of Dots, so for now it is positioning the agent as a paid feature.",
-    "The features that let Dots log in with saved passwords and spend money through Wallet raise the stakes on reliability and oversight. The activity view and OpenAI's approach of asking before starting actions such as refund requests suggest the company expects users to want visibility and control, though how well that works in practice is not yet clear from the coverage."
+    "The price change is the main story. Dots began as a premium product, and putting them on the $20 tier opens them to a much larger share of ChatGPT's paying base, which TechCrunch reports OpenAI puts at more than 100 million subscribers. That makes Plus the test of whether ordinary consumers want an agent that acts without being asked.",
+    "Competition is part of the picture. The Verge notes that Meta's Muse is more consumer-focused and free for everyone, and that Meta has already shipped email addresses for Muse. OpenAI's lack of a free-tier timeline leaves that gap open for now.",
+    "OpenAI is also pushing Dots into workplaces. A separate announcement expands its Salesforce partnership, with a beta plugin that brings Sales Cloud, Marketing Cloud and Revenue Cloud workflows into ChatGPT and Dots. Admins control access and write actions, and users approve proposed record updates. An OpenAI customer story describes a CIO whose Dot flagged an outdated slide and handled IT requests in Slack. That is a vendor-selected example, not independent evidence."
    ],
    "whatToWatch": [
-    "The activity tracker and email addresses for Dots are both described as coming soon, without dates. The live meeting assistance that email addresses enable would go beyond ChatGPT's existing meeting recording and summaries, according to TechCrunch.",
-    "OpenAI has not said when Dots or the redesigned mobile app will reach free users. A spokesperson told The Verge there is no concrete timeline for the app redesign."
+    "The activity tracker and Dot email addresses are both promised soon, without dates. Whether live meeting assistance follows, as TechCrunch suggests OpenAI intends, is also open.",
+    "Unanswered questions include free-tier access, wider availability of texting Dots beyond some US, Canadian and Mexican Pro users, and how the European rollout works in practice."
    ],
    "pullQuote": {
     "text": "Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities.",
@@ -1351,33 +1282,82 @@
  "82621b6b317e": {
   "storyId": "82621b6b317e",
   "itemIds": [
-   "82621b6b317e"
+   "82621b6b317e",
+   "225bb71a6b4b"
   ],
-  "writtenAt": "2026-12-03T18:55:31.778Z",
-  "headline": "Perplexity details AI-driven attack aimed at hijacking its Amazon Bedrock account",
-  "dek": "Perplexity says it repelled a week-long autonomous attack in early November built on an open source harness called Cairn, after finding an exposed command-and-control server that revealed the campaign.",
+  "writtenAt": "2026-12-04T14:03:11.945Z",
+  "headline": "Perplexity details week-long attack by autonomous AI agent targeting its Bedrock account",
+  "dek": "Perplexity's postmortem says an agent built on the open source Cairn harness spent early November probing for credentials and privilege escalation to hijack its Amazon Bedrock account; the attack failed.",
   "keyPoints": [
-   "Perplexity published a postmortem on Wednesday describing an AI-powered attack it fended off during the first week of November, according to TechCrunch.",
-   "The attacker gathered credentials quietly for a few days, then spammed servers with privilege escalation attempts to hijack Perplexity's Amazon Bedrock account.",
-   "The attack used Cairn, an open source harness similar to the Artex harness that TechCrunch says has caused many problems in recent weeks.",
+   "Perplexity published a postmortem on Wednesday describing a relentless AI-powered attack during the first week of November, which it says it fended off.",
+   "The attacker gathered credentials for a few days, then spammed servers with privilege-escalation attempts aimed at hijacking Perplexity's Amazon Bedrock account.",
    "Perplexity found a publicly exposed command-and-control server, giving it a comprehensive view of the campaign.",
-   "At least two other companies, called only Company A and Company B, were targeted similarly to compromise accounts with access to frontier models."
+   "The attack used Cairn, an open source harness similar to Artex; two other unnamed firms, 'Company A' and 'Company B,' were targeted similarly.",
+   "A separate GitHub project, ArtexPot, offers seven honeypots that hooked 33 of 36 runs of stock ARTEX, with a seventh hitting 8 of 8."
   ],
-  "context": "Attackers have increasingly turned to autonomous AI agents to run intrusion campaigns, and TechCrunch says the Artex harness has already caused trouble for security teams in recent weeks. Cloud accounts that can reach frontier models are a valuable target because they provide expensive compute and model access.",
+  "context": "Autonomous agent harnesses such as Artex, an AI pentest agent, have been causing trouble for security teams in recent weeks, according to TechCrunch. Attackers are going after accounts that can reach frontier models, which are valuable and costly to run. Defensive work is also emerging, including honeypots designed to turn the agents' own behavior against them.",
   "article": {
    "whatHappened": [
-    "Perplexity says it fended off a persistent AI-powered cyberattack during the first week of November, according to a postmortem the company published on Wednesday, as reported by TechCrunch.",
-    "The attacker first spent a few days quietly collecting credentials, then began flooding Perplexity servers with privilege escalation attempts. The aim was to gain enough access to take over the company's Amazon Bedrock account. Perplexity blocked the attempt.",
-    "The attack ran on Cairn, an open source harness for autonomous agents. TechCrunch describes it as similar to Artex, another harness that has been causing problems for security teams in recent weeks."
+    "Perplexity says it repelled a sustained cyberattack by an autonomous AI agent during the first week of November. The company laid out the episode in a detailed postmortem published on Wednesday, as reported by TechCrunch.",
+    "According to the report, the attacker first spent a few days quietly collecting credentials. It then began flooding Perplexity servers with privilege-escalation attempts, trying to gain enough access to hijack the company's Amazon Bedrock account.",
+    "Perplexity was able to locate one of the command-and-control servers directing the attack, which had been left publicly exposed to the internet. That gave the company what TechCrunch calls a remarkably comprehensive view of the campaign. The attack used an open source harness called Cairn, which is similar to the Artex harness.",
+    "At least two other companies were targeted in a similar way. The report does not name them, calling them only 'Company A' and 'Company B.' In each case, the aim was to compromise accounts with access to frontier models."
    ],
    "whyItMatters": [
-    "The report is unusually detailed because Perplexity located one of the command-and-control servers directing the attack. The server had been left exposed to the public internet, which gave the company what TechCrunch calls a remarkably comprehensive view of the campaign.",
-    "Perplexity was not the only target. The report says at least two other companies were hit in a similar way, referring to them only as Company A and Company B. In each case the goal was to compromise accounts with access to frontier models.",
-    "TechCrunch frames the postmortem as a reminder of how bewildering an AI-powered attack can be, and of the chaos security officers have faced over the past couple of months. The attack pattern itself, credential theft followed by privilege escalation, is familiar; what is new is the autonomous tooling driving it."
+    "The incident is familiar in outline: credential gathering followed by privilege escalation. What differs is that an AI agent ran the operation, and that the target was access to frontier model accounts rather than conventional data. TechCrunch describes the report as a reminder of how bewildering an AI-powered attack can be, and of the chaos security officers have faced over the past couple of months.",
+    "The attacker's exposed command-and-control server is a notable detail. It let a defender see the campaign from the other side, something rarely available in intrusions. That Cairn is open source and resembles Artex suggests such tooling is becoming easier to obtain and reuse.",
+    "Defenders are also experimenting with counter-measures. A GitHub project called ArtexPot sets up seven fake targets meant to run the project's code inside the attacking agent's own container. Its authors report that the first six hooked 33 of 36 runs against stock ARTEX, the fastest in 27 seconds, and the seventh succeeded in 8 of 8. These are the authors' own figures, and the project is licensed for research and teaching, not commercial use."
    ],
    "whatToWatch": [
-    "The coverage does not name the other targeted companies or say whether they stopped their attacks. Whether they publish their own accounts, and whether more harnesses like Cairn and Artex emerge, are open questions."
-   ]
+    "The coverage does not say whether Company A and Company B were compromised, or whether they will publish their own accounts. It also does not say who was behind the Cairn campaign. Those details would show how widespread this style of attack is."
+   ],
+   "pullQuote": {
+    "text": "ArtexPot is seven fake targets built so that the attack itself ends with our code running inside the agent's own container.",
+    "by": "ArtexPot project on GitHub"
+   }
+  }
+ },
+ "8b8a419f005f": {
+  "storyId": "8b8a419f005f",
+  "itemIds": [
+   "8b8a419f005f",
+   "bef04c4cd1bf",
+   "ff3b97bdd1f2",
+   "2f48306cefe0",
+   "e4a60f519768"
+  ],
+  "writtenAt": "2026-12-04T14:03:36.623Z",
+  "headline": "Google launches Gemini 4 Live voice model, claiming 3x faster replies",
+  "dek": "Google says Gemini 4 Live answers in 0.39 seconds, over three times faster than Gemini 3.8 Live, and adds a proactive video option for developers; a faster Live Translate model arrives alongside it.",
+  "keyPoints": [
+   "Google says Gemini 4 Live is more than 3x faster than Gemini 3.8 Live, cutting initial latency to 0.39 seconds from over a second.",
+   "Proactive video lets the model watch a camera feed or screen and speak up when something changes; Aira is testing it for blind and low-vision users.",
+   "Gemini 4 Live Translate covers 70+ languages; Google says initial wait fell from over three seconds to under two (Ars Technica reports 3.2s to 1.83s).",
+   "Developers get 2,000+ preset voices in AI Studio and the Gemini Live API; custom voice replication is limited to Tier 3 projects.",
+   "Both models are available in AI Studio and the Live API, and will power Google's smart glasses, launching December 10."
+  ],
+  "context": "Gemini 4 Live succeeds Gemini 3.8 Live, and Gemini 4 Live Translate succeeds Gemini 3.5 Live Translate. Google began rolling out its first Gemini 4 text models this fall, and the audio models now follow. Voice agents have long forced a tradeoff between speed and reasoning, which is the gap Google says this release addresses.",
+  "whatsNext": "Google's Gemini-powered smart glasses launch on December 10, and Search Live's new audio-plus-visual responses are due in the coming weeks.",
+  "article": {
+   "whatHappened": [
+    "Google has launched Gemini 4 Live and Gemini 4 Live Translate, the audio models of its Gemini 4 generation. Google says Gemini 4 Live is more than three times faster than Gemini 3.8 Live, with initial latency of 0.39 seconds, down from over a second. It also reports a 79.6% Tau Voice v2 score, up from 65.1% for the previous model.",
+    "A new proactive video option, available to developers in Google AI Studio and the Gemini Live API, lets the model analyze a live camera feed or screen and alert users when something changes. Google says Aira, a service connecting blind and low-vision users with remote interpreters, is testing it to describe surroundings and identify objects entering the frame.",
+    "Developers can also adjust thinking levels, keeping responses quick for simple requests and spending more time on harder ones. When a request needs multi-step tool calls, Google says the model acknowledges the user immediately and keeps talking while the work runs in parallel. More than 2,000 preset voices are available, and custom voice replication is open to Tier 3 Gemini API projects with verbal consent verification.",
+    "Gemini 4 Live Translate supports more than 70 languages. Google says it cuts initial translation wait from over three seconds to under two; Ars Technica puts the figures at 3.2 and 1.83 seconds. Google also cites improved echo handling so the model does not re-translate its own speaker output."
+   ],
+   "whyItMatters": [
+    "Voice agents have typically made developers choose between fast models that struggle with complex requests and smarter ones that leave callers in silence. Google's pitch is that Gemini 4 Live avoids that tradeoff, claiming a place on the Pareto frontier of speed and reasoning quality at high thinking settings. These are Google's own benchmarks, and the coverage does not include independent testing.",
+    "The translation claims are more mixed. Ars Technica notes that Google's own tests show Gemini 4 Live Translate scoring 0.64 on S2S AutoMQM, up from 0.54, and slightly behind Qwen 3.8 at 0.66, though Google says Qwen has almost twice the latency. Ars also observes that the translation model improves less than the standard Live model.",
+    "The release also sets up Google's hardware plans. Both models are slated for the company's intelligent eyewear, which the company says will use Gemini to identify what wearers are looking at, give directions and translate speech. Proactive video is the kind of capability such devices would depend on."
+   ],
+   "whatToWatch": [
+    "The smart glasses launch on December 10 will be the first broad test of the models outside the Gemini app and developer tools. Search Live is also due to add audio responses alongside on-screen text and visuals in the coming weeks.",
+    "Rollout is staggered: Gemini 4 Live Translate is still rolling out in Google Translate and Google Meet, and both models are listed as coming soon to Gemini for business. Audio from both models carries a SynthID watermark marking it as AI-generated."
+   ],
+   "pullQuote": {
+    "text": "build real-time assistants that can step in at the right moment without waiting to be asked.",
+    "by": "Google"
+   }
   }
  },
  "8c824024c914": {
@@ -1639,6 +1619,41 @@
    "pullQuote": {
     "text": "Companies that deploy powerful tools don’t get to ignore consumer safety and call it innovation.",
     "by": "Jay Jones, Virginia Attorney General"
+   }
+  }
+ },
+ "ad22a68f537b": {
+  "storyId": "ad22a68f537b",
+  "itemIds": [
+   "ad22a68f537b"
+  ],
+  "writtenAt": "2026-12-04T14:02:53.060Z",
+  "headline": "Cognition hits $78B valuation and Baseten $30B as AI funding rounds stack up",
+  "dek": "Devin maker Cognition, valued at $48B in September, is now at $78B, while inference provider Baseten raised $3B at $30B, with more than $6B raised across the two.",
+  "keyPoints": [
+   "Cognition is valued at $78B, up from $48B in September. It says annualized revenue went from nearly $900M to over $1.4B, and daily merged Devin PRs rose 95%.",
+   "Baseten raised $3B at a $30B valuation in two tranches. Named customers include Canva, Coinbase, Datadog, HubSpot and Cognition.",
+   "Baseten says its annualized run rate tripled since its last raise and net dollar retention exceeded 400% over the past year.",
+   "Latent Space last covered the AI infra decacorns in May, when Baseten was worth $11B. It discloses an advisory relationship with Cognition."
+  ],
+  "context": "AI coding and inference companies have been raising at steeply rising valuations, with Cognition's September round at $48B and Baseten's at $11B in May. Cognition is pitching Devin Bots, persistent agents that handle ongoing work, as the form factor driving inference demand and revenue. Baseten sells the inference capacity that such products consume.",
+  "article": {
+   "whatHappened": [
+    "Cognition, maker of the Devin coding agent, has reached a $78B valuation, and inference provider Baseten has reached $30B. Together the two companies raised more than $6B, according to the Latent Space newsletter, which noted that several decacorn rounds were reported on the same day.",
+    "Cognition was valued at $48B in September. Since then, the company says, its annualized revenue run rate rose from nearly $900M to over $1.4B, and daily merged Devin pull requests grew 95%. Its pitch for Devin Bots is ongoing work that a team can hand off once.",
+    "Baseten raised $3B at $30B in two tranches. Canva, Coinbase, Datadog, HubSpot and Cognition are named as customers. Baseten says its annualized run rate tripled since its last raise and that net dollar retention exceeded 400% over the past year."
+   ],
+   "whyItMatters": [
+    "The valuation jumps are large. Cognition added $30B in roughly eight months, and Baseten went from $11B in May to $30B. Latent Space says it is getting harder to cover such rounds as milestones when several land at once and each adds tens of billions in value.",
+    "The two companies are also linked commercially: Cognition is listed as a Baseten customer. The newsletter argues the Bot form factor, agents that keep working after a task is handed off, is driving much of the inference demand and revenue. That is the newsletter's framing, and the figures come from the companies.",
+    "Latent Space discloses it has had an advisory relationship with Cognition since the company's $10B round, which readers should weigh when reading its coverage."
+   ],
+   "whatToWatch": [
+    "The coverage points to Devin Bots as the product to watch, since Cognition previewed them at the AIE CODE event. Whether revenue and merged-PR growth hold at the pace the company reports will test the new valuation."
+   ],
+   "pullQuote": {
+    "text": "Baseten says its annualized run rate tripled since its last raise and net dollar retention exceeded 400% over the past year.",
+    "by": "Latent Space"
    }
   }
  },
@@ -1996,46 +2011,6 @@
    "pullQuote": {
     "text": "Neither result describes our own universe directly, and neither has practical applications, but both contribute to a long-running theoretical effort",
     "by": "Anthropic"
-   }
-  }
- },
- "bef04c4cd1bf": {
-  "storyId": "bef04c4cd1bf",
-  "itemIds": [
-   "bef04c4cd1bf",
-   "ff3b97bdd1f2",
-   "2f48306cefe0"
-  ],
-  "writtenAt": "2026-12-03T18:55:24.460Z",
-  "headline": "Google launches Gemini 4 Live voice model, claiming 3x faster responses",
-  "dek": "Google says Gemini 4 Live cuts first-reply latency to 0.39 seconds, over three times faster than Gemini 3.8 Live, and adds proactive video for developers alongside a faster Live Translate model.",
-  "keyPoints": [
-   "Google says Gemini 4 Live is more than 3x faster than Gemini 3.8 Live, cutting initial latency to 0.39 seconds from over a second.",
-   "Proactive video lets the model watch a camera feed or screen and speak up when something changes; Aira is testing it for blind and low-vision users.",
-   "Gemini 4 Live Translate covers 70+ languages and cuts initial wait from over three seconds to under two, per Google; Ars Technica reports 3.2 to 1.83 seconds.",
-   "Developers get 2,000+ preset voices in AI Studio and the Gemini Live API; custom voice replication is limited to Tier 3 Gemini API projects.",
-   "Both models are rolling out now and will ship on Google's smart glasses on December 10; audio carries a SynthID watermark."
-  ],
-  "context": "Gemini 4 Live replaces Gemini 3.8 Live and Gemini 3.5 Live Translate, bringing the audio line to the Gemini 4 generation that began with text models this fall. Voice agents have long forced a tradeoff between speed and reasoning, and Google is pitching the new models as closing that gap as it prepares its first smart glasses.",
-  "whatsNext": "Google's smart glasses launch on December 10 with both models built in, and the models are due to reach Gemini for business and the Search rollout in the coming weeks.",
-  "article": {
-   "whatHappened": [
-    "Google has launched Gemini 4 Live and Gemini 4 Live Translate, the audio models of its Gemini 4 generation. The company says Gemini 4 Live is more than three times faster than Gemini 3.8 Live, bringing initial latency down to 0.39 seconds from over a second.",
-    "A headline addition for developers is a proactive video option, which lets the model analyze a live camera feed or screen and alert users when something changes. Google says Aira, a service that connects blind or low-vision users with people who interpret visual information, is testing it to describe surroundings and identify objects entering the frame.",
-    "Developers can also set thinking levels, keeping answers quick for simple requests and spending more time on multi-step tasks. When a request needs tool calls, the model acknowledges the user immediately and keeps talking while the work runs in parallel. At high thinking, Google reports a 79.6% Tau Voice v2 score, up from 65.1% for Gemini 3.8 Live.",
-    "Gemini 4 Live Translate works across more than 70 languages. Google says it cuts the initial wait from over three seconds to under two; Ars Technica cites 3.2 seconds falling to 1.83. On the S2S AutoMQM quality benchmark, Google reports 0.64, up from 0.54, slightly behind Qwen 3.8 at 0.66, which Ars says has nearly twice the latency."
-   ],
-   "whyItMatters": [
-    "Voice agents have typically made developers choose: fast models stumble on complex requests, while more capable ones leave callers in silence or filler. Google's pitch is that acknowledging requests instantly, adjustable thinking and parallel tool use soften that tradeoff. The speed and benchmark figures are Google's own, and the Qwen comparison comes from Google's testing.",
-    "Proactive video shifts assistants from answering questions to volunteering information, which matters for accessibility use cases like Aira's and for wearables. The timing is notable: both models are slated for Google's smart glasses, which use Gemini to identify what wearers see, give directions and translate speech."
-   ],
-   "whatToWatch": [
-    "The December 10 glasses launch will be the first broad test of the models in a hands-free setting, including Google's improved echo handling for live translation. Rollouts to Search, Google Meet and Gemini for business are still in progress, and Search Live is due to add audio with on-screen text and visuals in the coming weeks.",
-    "Independent testing of latency and translation quality will show whether Google's benchmark claims hold up outside its own evaluations."
-   ],
-   "pullQuote": {
-    "text": "build real-time assistants that can step in at the right moment without waiting to be asked.",
-    "by": "Google"
    }
   }
  },
@@ -2423,6 +2398,36 @@
     "text": "[AI] gives us a license to lead in a place that we haven’t been historically focused on",
     "by": "Julia White, AWS marketing chief"
    }
+  }
+ },
+ "dbb2285f26a4": {
+  "storyId": "dbb2285f26a4",
+  "itemIds": [
+   "dbb2285f26a4"
+  ],
+  "writtenAt": "2026-12-04T14:03:00.630Z",
+  "headline": "Hugging Face announces support for Qwen 4 models aimed at on-device use",
+  "dek": "Hugging Face says it now supports Qwen 4, the next Qwen model family, which it describes as cutting-edge intelligence that can run on-device; the coverage gives no further technical details.",
+  "keyPoints": [
+   "Hugging Face published a post titled \"Welcome Qwen 4: Cutting-edge intelligence on-device\", announcing support for the next Qwen model family.",
+   "The post frames Qwen 4 as suited to running on-device, rather than only in data centers.",
+   "The available coverage gives no model sizes, benchmarks, licensing terms, release dates or pricing.",
+   "Only the title and a short summary were available, so specifics of the Qwen 4 release remain unconfirmed here."
+  ],
+  "context": "Qwen is the family of language models developed by Alibaba's Qwen team, and earlier generations have been widely distributed through Hugging Face. Small, efficient models that run on laptops and phones have become a major competitive area, with rivals such as Google's Gemma and Meta's Llama also targeting local use.",
+  "article": {
+   "whatHappened": [
+    "Hugging Face has announced support for Qwen 4, the next generation of the Qwen model family. The announcement came in a post titled \"Welcome Qwen 4: Cutting-edge intelligence on-device\", which presents the models as capable systems that can run locally on user hardware.",
+    "The coverage available for this briefing is limited to that title and a short summary. It does not say which model sizes are included, how they perform on benchmarks, what license they carry, or which devices and software tools they work with. Those details are likely in the full post but were not provided."
+   ],
+   "whyItMatters": [
+    "Hugging Face is the main hub where developers download open models, so its support is typically what makes a release usable in practice. Integration with its tooling usually means developers can load and run the models with standard libraries soon after launch.",
+    "The on-device framing fits a broader trend. Vendors are competing to deliver models small enough to run on laptops, phones and edge hardware, which can reduce cost and latency and keep data on the user's machine. Qwen models have been a prominent part of that open-weight landscape, alongside offerings from Google and Meta.",
+    "Without the specifics, it is not possible to judge how Qwen 4 compares with its predecessors or competitors. Claims of cutting-edge intelligence are the framing of the announcement and have not been verified by independent testing in the material provided."
+   ],
+   "whatToWatch": [
+    "The key open questions are which model sizes ship, under what license, and how they score on independent benchmarks. Third-party evaluations and community testing in the days after release will show whether the on-device pitch holds up on real hardware."
+   ]
   }
  },
  "ddaec7e99048": {
@@ -3107,44 +3112,6 @@
    "pullQuote": {
     "text": "As our compute and infrastructure capacity grows, the associated compute and infrastructure expenses have increased",
     "by": "Anthropic"
-   }
-  }
- },
- "fd8195e7fb64": {
-  "storyId": "fd8195e7fb64",
-  "itemIds": [
-   "fd8195e7fb64"
-  ],
-  "writtenAt": "2026-11-03T22:22:56.372Z",
-  "headline": "OpenAI says ChatGPT search volume is now 20% of Google's",
-  "dek": "OpenAI's Adam Fry said ChatGPT search queries now equal one-fifth of Google's volume, counting any query that triggers a web search, though the source of the Google figure was not given.",
-  "keyPoints": [
-   "OpenAI says ChatGPT search query volume equals 20 percent of Google's, according to Adam Fry, consumer product lead for ChatGPT, speaking at a Monday press event.",
-   "OpenAI counts a search as any query that results in a web search, excluding tasks like defining a term or giving a simple how-to explanation.",
-   "Fry did not specify where the Google search volume number came from, so the comparison cannot be verified.",
-   "Fry said ads have not hurt the product or its usage; OpenAI recently began showing images of sponsored products in ChatGPT.",
-   "OpenAI is pursuing what it calls Intelligent UI, a visual, interactive interface inside chatbot responses, and may IPO as early as next year."
-  ],
-  "context": "Google's search dominance has faced pressure from AI chatbots, and in its 2023 antitrust trial Google described AI as a potential disruptor. Microsoft's Satya Nadella testified then that Bing held about 3 percent of the market after more than a decade. OpenAI's figure suggests ChatGPT has reached meaningful scale as a search tool, though on its own definition of a search.",
-  "whatsNext": "Watch for OpenAI's IPO, which The Verge says could come early next year, and for how its advertising expands in ChatGPT.",
-  "article": {
-   "whatHappened": [
-    "OpenAI says the volume of search queries run through ChatGPT now equals 20 percent of the volume run through Google. Adam Fry, OpenAI's consumer product lead for ChatGPT, announced the figure at a press event on Monday, according to The Verge.",
-    "Fry said OpenAI defines a search as any time a user enters a query that results in a web search, as opposed to tasks such as defining a term or a simple how-to explanation. He did not specify the source of the Google search volume number used for the comparison.",
-    "Fry also described where OpenAI wants the product to go. The company calls its approach Intelligent UI, meaning a visual and interactive interface inside a chatbot response. \"That's where the future of this technology goes. You're talking to a canvas,\" he said."
-   ],
-   "whyItMatters": [
-    "One-fifth of Google's volume is still far from overtaking it, but The Verge notes the scale of the challenge has changed. During Google's 2023 antitrust trial, Microsoft CEO Satya Nadella said Bing had about 3 percent of the search market after more than a decade of trying. Google argued then that ChatGPT was poised to compete seriously with it, and OpenAI now appears to agree.",
-    "The comparison comes with caveats. OpenAI's definition counts only queries that trigger a web search, and the Google figure was not sourced, so the two numbers may not measure the same thing. The Verge also reports that OpenAI likely uses Microsoft Bing for a significant part of its searches alongside its own index, though there is speculation that some queries route through Google.",
-    "Money is part of the story. Like Google, OpenAI sees a path to profitability through ads, particularly as it approaches an IPO potentially slated for early next year. Fry told reporters ads have not produced a lasting backlash, and OpenAI said last month it would show images of sponsored products and services rather than only a name, logo and link."
-   ],
-   "whatToWatch": [
-    "The main open questions are whether OpenAI will publish more detail on how it measures search volume and where the Google comparison comes from, and whether usage keeps growing as ads become more prominent.",
-    "The timing of a possible IPO, which The Verge says could come early next year, will also shape how aggressively OpenAI expands advertising in ChatGPT."
-   ],
-   "pullQuote": {
-    "text": "Ads have not negatively impacted the product or the usage of the product",
-    "by": "Adam Fry, OpenAI consumer product lead for ChatGPT"
    }
   }
  },
