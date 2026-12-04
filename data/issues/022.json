@@ -1,0 +1,245 @@
+{
+ "number": 22,
+ "date": "2026-12-04T14:42:37.106Z",
+ "subject": "Cognition hits $78B, Baseten $30B as funding stacks up",
+ "preview": "Qwen 4 lands on Hugging Face, and AI shopping agents barely showed up on Black Friday.",
+ "intro": "Money keeps flowing to coding agents and the inference capacity behind them, while the demand signals elsewhere are more mixed. Consumer agents had a quiet holiday weekend, and the safety stories this round were about toys and a breach.",
+ "sections": [
+  {
+   "heading": "The big one",
+   "stories": [
+    {
+     "storyId": "ad22a68f537b",
+     "headline": "Cognition is now valued at $78B, and Baseten raised $3B at $30B",
+     "body": "Cognition, the Devin maker, is valued at $78B, up from $48B in September. It says annualized revenue rose from nearly $900M to over $1.4B and daily merged Devin PRs are up 95%. Inference provider Baseten raised $3B at $30B in two tranches. It says its run rate tripled since its last raise and net dollar retention topped 400% over the past year. Customers include Canva, Coinbase, Datadog, HubSpot and Cognition.",
+     "why": "Coding agents and the inference behind them are where the money is clustering, and these figures are company-reported. Latent Space, the source, discloses an advisory relationship with Cognition."
+    }
+   ]
+  },
+  {
+   "heading": "Models and tools",
+   "stories": [
+    {
+     "storyId": "dbb2285f26a4",
+     "headline": "Hugging Face announces support for Qwen 4, pitched for on-device use",
+     "body": "Hugging Face published \"Welcome Qwen 4: Cutting-edge intelligence on-device\", announcing support for the next Qwen model family and framing it for running locally rather than only in data centers. The coverage so far has no model sizes, benchmarks, licensing terms, release dates or pricing, so this is an announcement that the models exist, not yet a verdict on how good they are.",
+     "why": "Small models that run locally are a crowded race, with Gemma and Llama also aiming at it. Worth waiting for the actual numbers."
+    },
+    {
+     "storyId": "36c7f1e7a273",
+     "headline": "Gemini API adds mid-conversation instructions",
+     "body": "Google added mid-conversation instructions to the Gemini API. Developers can update system instructions and tools partway through a conversation, and the prompt cache is preserved. That means a long-running session can change its behavior without throwing away the cached context it has built up.",
+     "why": "For anyone running long-lived agents on Gemini, it should cut cost and latency when behavior needs to change midstream."
+    }
+   ]
+  },
+  {
+   "heading": "Money and demand",
+   "stories": [
+    {
+     "storyId": "705fe42cbaad",
+     "headline": "GPU rental prices are holding steady as the market sizes up Nvidia",
+     "body": "TechCrunch reports that GPU rental prices, a closely watched indicator of AI compute demand, are holding steady even as the market assesses the state of Nvidia. The piece calls it the most important indicator in AI that hasn't turned red yet, which is a polite way of saying nobody is panicking, at least not in the rental market.",
+     "why": "Steady rental prices suggest demand for compute hasn't cracked, which matters if you are budgeting for training or inference."
+    },
+    {
+     "storyId": "41f654663dd3",
+     "headline": "AI shopping agents barely registered on Black Friday and Cyber Monday",
+     "body": "AI shopping agents that can read your email, browse and buy on your behalf made little impact over Black Friday and Cyber Monday. The New York Times reported few orders placed by agents, and The Verge's author found their own agent failed them. The category has been heavily promoted, so the thin showing stands out.",
+     "why": "A reality check on consumer agent adoption. The capability exists, but people are not yet handing over their wallets."
+    }
+   ]
+  },
+  {
+   "heading": "Safety and security",
+   "stories": [
+    {
+     "storyId": "e16c50072467",
+     "headline": "Amazon will require approval for AI toys and pull most unapproved ones",
+     "body": "Amazon will now require sellers of AI toys to get approval before listing, and is removing most unapproved chatbot toys for children. The move follows tests by the US PIRG Education Fund that found inadequate guardrails, including toys giving kids content about bondage and how to find knives. Ars Technica reports the rules also call for content filtering.",
+     "why": "Retail gatekeepers are starting to enforce safety standards on child-facing AI before regulators do."
+    },
+    {
+     "storyId": "2e4e456e3eb3",
+     "headline": "DoorDash says hackers used automated AI tools in a November breach",
+     "body": "DoorDash disclosed a breach that happened in November, in which hackers used what it describes as automated AI tools to access its systems. The exposed data covers user names, emails, phone numbers and delivery addresses, plus some data on Dashers, its delivery workers.",
+     "why": "A concrete case of AI-automated attacks hitting a large consumer platform, rather than a hypothetical."
+    },
+    {
+     "storyId": "4d2616ecec33",
+     "headline": "AI video tools can now anchor fake footage to real recordings",
+     "body": "New AI video tools can anchor generated footage to real recordings and render real people from camera angles that never existed. The Verge's Bo Moore demonstrates it with a selfie video shot on an iPhone, which makes the line between captured and generated footage harder to see.",
+     "why": "Hybrid real and synthetic video is harder to spot than fully generated clips, which makes authenticity harder for platforms and viewers to verify."
+    }
+   ]
+  }
+ ],
+ "quickHits": [
+  {
+   "storyId": "0f95fa92ee4c",
+   "text": "Futurism reports OpenAI is struggling to raise capital, quoting the view that \"air has come out of the bubble.\""
+  },
+  {
+   "storyId": "4dd266da4eda",
+   "text": "A UN Human Rights Council complaint says OpenAI's capacity plans through 2030 would emit as much as Ireland and Norway combined."
+  },
+  {
+   "storyId": "68bf163bbab6",
+   "text": "A project claims to run the unmodified 748B-parameter DeepSeek-v4.1-Flash on a single RTX 4090. Treat as unverified."
+  },
+  {
+   "storyId": "c794660dc50f",
+   "text": "Molmo 3 is an open vision-language model with added 3D understanding and grounding, presented on Hugging Face."
+  },
+  {
+   "storyId": "b05b887b7baf",
+   "text": "Aikido quadrupled its valuation to $4B, making it Europe's most valuable cybersecurity startup, with revenue up 400% in 10 months to about $100M."
+  },
+  {
+   "storyId": "00183b004892",
+   "text": "Anthropic added a personal finance feature to Claude. Nothing beyond the page title is available yet."
+  },
+  {
+   "storyId": "ec02305e0a9f",
+   "text": "OpenAI explains how it measures alignment: static evals, monitoring in training and deployment, and adversarial auditing, with limits for each."
+  },
+  {
+   "storyId": "c5a025eff7a5",
+   "text": "Families are suing Microsoft over constant noise and high-pitched squealing from a New Jersey data center."
+  }
+ ],
+ "links": {
+  "ad22a68f537b": [
+   {
+    "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+    "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+    "source": "Latent Space"
+   }
+  ],
+  "dbb2285f26a4": [
+   {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "source": "Hugging Face"
+   }
+  ],
+  "36c7f1e7a273": [
+   {
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "source": "Google AI"
+   }
+  ],
+  "705fe42cbaad": [
+   {
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "source": "TechCrunch"
+   }
+  ],
+  "41f654663dd3": [
+   {
+    "title": "My AI shopping agent failed me on Black Friday",
+    "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "source": "The Verge"
+   }
+  ],
+  "e16c50072467": [
+   {
+    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "source": "The Verge"
+   },
+   {
+    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "source": "Ars Technica"
+   }
+  ],
+  "2e4e456e3eb3": [
+   {
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "source": "The Verge"
+   }
+  ],
+  "4d2616ecec33": [
+   {
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "source": "The Verge"
+   }
+  ],
+  "0f95fa92ee4c": [
+   {
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "source": "futurism.com"
+   },
+   {
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "url": "https://news.ycombinator.com/item?id=50756365",
+    "source": "HN discussion"
+   }
+  ],
+  "4dd266da4eda": [
+   {
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "source": "The Verge"
+   }
+  ],
+  "68bf163bbab6": [
+   {
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "source": "axel-labs.com"
+   },
+   {
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://news.ycombinator.com/item?id=50751970",
+    "source": "HN discussion"
+   }
+  ],
+  "c794660dc50f": [
+   {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "source": "Hugging Face"
+   }
+  ],
+  "b05b887b7baf": [
+   {
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "source": "TechCrunch"
+   }
+  ],
+  "00183b004892": [
+   {
+    "title": "Personal Finance in Claude",
+    "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+    "source": "claude.com"
+   },
+   {
+    "title": "Personal Finance in Claude",
+    "url": "https://news.ycombinator.com/item?id=50754549",
+    "source": "HN discussion"
+   }
+  ],
+  "ec02305e0a9f": [
+   {
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "source": "OpenAI"
+   }
+  ],
+  "c5a025eff7a5": [
+   {
+    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+    "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+    "source": "Ars Technica"
+   }
+  ]
+ }
+}
