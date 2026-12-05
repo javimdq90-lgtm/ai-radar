@@ -20,39 +20,39 @@
    "043c60839e64",
    "98d7e4733e76",
    "c9a187e1339f",
-   "7bbc7bca5d17"
+   "7bbc7bca5d17",
+   "0b74c056464b",
+   "1df613d9bd9b"
   ],
-  "writtenAt": "2026-12-04T23:59:09.143Z",
-  "headline": "Huang tells House panels he doesn't recall key Megaspeed facts in 12-hour closed session",
-  "dek": "Nvidia CEO Jensen Huang testified nearly 12 hours behind closed doors, denied knowing Alice Huang was a spy, and faces a public Senate Banking hearing Thursday, per TechCrunch and The Verge.",
+  "writtenAt": "2026-12-05T14:29:55.131Z",
+  "headline": "Huang testifies to Congress: 12 hours behind closed doors, Senate hearing next",
+  "dek": "Nvidia CEO Jensen Huang denied export violations and said he never believed Alice Huang was a spy, but House leaders say he answered key questions on Megaspeed chip sales with \"I do not recall.\"",
   "keyPoints": [
-   "Huang testified nearly 12 hours in closed session before House Foreign Affairs and China Select Committees on Tuesday, December 1; he faces a public Senate Banking hearing Thursday.",
-   "In a five-page statement, Huang said he 'did not believe' Alice Huang was a spy and never got a defensive intelligence briefing about her.",
-   "Committee chair Brian Mast says Huang answered 'I do not recall' or 'I don't know' on Megaspeed chip sales, due diligence and revenue.",
-   "Rep. Ro Khanna says Huang admitted VP JD Vance called Nvidia's board to push for his reinstatement; Reuters reports Megaspeed had $13.3 billion in contracts for controlled Nvidia hardware.",
-   "General Counsel Tim Teter faces closed-door questioning Wednesday; Huang repeatedly pointed to him as responsible for export compliance and customer due diligence."
+   "Huang testified nearly 12 hours in closed session on Tuesday before the House Foreign Affairs and China Select Committees; a public Senate Banking hearing follows Thursday.",
+   "In a five-page statement, Huang said Nvidia complied with all export control laws and he did not believe Alice Huang was a Chinese spy.",
+   "House Foreign Affairs Chair Brian Mast criticized Huang's \"willful blindness\"; Huang could not say how many chips Nvidia sold to Megaspeed, according to a committee readout.",
+   "Rep. Ro Khanna says Huang admitted Vice President JD Vance called Nvidia's board to push for his reinstatement.",
+   "Reuters reports Megaspeed recorded $13.3 billion in contracts for export-controlled Nvidia hardware; Nvidia General Counsel Tim Teter faces closed-door questioning Wednesday."
   ],
-  "context": "Huang stepped down as Nvidia CEO last month after reports of affairs, including one with Megaspeed executive Alice Huang, whom US officials suspect of spying for Beijing. The board reinstated him on November 23 after reported pressure from President Trump. Megaspeed, a Singapore-based firm that reportedly bought $4.8 billion of Nvidia chips, is under investigation over suspected diversion of chips to China.",
-  "whatsNext": "Huang testifies publicly before the Senate Banking Committee on Thursday, and Tim Teter is questioned in closed session Wednesday.",
+  "context": "Huang stepped down as Nvidia CEO in November after reports of affairs, including one with Megaspeed executive Alice Huang, whom U.S. officials suspect of spying for China. The board reinstated him on November 23rd after President Trump reportedly intervened. Megaspeed, a Singapore-based firm, is under Justice Department investigation over suspected chip diversion, and the case bears on U.S. export controls in the AI race with China.",
+  "whatsNext": "Huang is due to testify publicly before the Senate Banking Committee on Thursday, and Teter faces closed-door questioning from House committees on Wednesday.",
   "article": {
    "whatHappened": [
-    "Nvidia CEO Jensen Huang testified for nearly 12 hours behind closed doors before House lawmakers on Tuesday, according to TechCrunch. The session, with the House Foreign Affairs Committee and the House Select Committee on China, covered his relationship with Alice Huang, the diversion of AI chips to China and his reinstatement as CEO.",
-    "In a five-page prepared statement released shortly before the hearing, Huang said he did not believe Alice Huang, a former Megaspeed executive, was a Chinese intelligence asset or spy. He said he never received a defensive intelligence briefing about her from the US government. He also said Nvidia has complied with all applicable export control and national security laws, and that he did not believe he gave her sensitive information. He added: 'I made serious mistakes in my personal life.'",
-    "House Foreign Affairs Chair Brian Mast criticized Huang for 'willful blindness,' saying he often answered with 'I do not recall' or 'I don't know' despite 27 days to prepare. According to the committee's readout, Huang could not say how many chips Nvidia sold to Megaspeed, what due diligence it did, or how much revenue the sales produced. TechCrunch reports he also did not recall whether he held a security clearance.",
-    "TechCrunch reports Huang acknowledged under oath that some Nvidia chips had been diverted to China, despite his 2025 testimony that there was 'no evidence of any AI chip diversion.' Rep. Ro Khanna said Huang admitted that Vice President JD Vance called Nvidia's board to urge his reinstatement."
+    "Nvidia CEO Jensen Huang testified for nearly 12 hours behind closed doors on Tuesday before the House Foreign Affairs Committee and the House Select Committee on China. Lawmakers questioned him about his relationship with Alice Huang, a former Megaspeed executive whom U.S. officials suspect of spying for Beijing, about chip diversion to China, and about his reinstatement as CEO.",
+    "In a five-page prepared statement released minutes before the session, Huang said Nvidia has \"complied with all applicable export control and national security laws.\" He said Nvidia did not sell restricted chips to any customer it believed was diverting them. He said he did not believe he gave Alice Huang sensitive information, and that he never received a defensive intelligence briefing about her. He also said: \"I made serious mistakes in my personal life.\"",
+    "House leaders described the closed session less kindly. Chair Brian Mast said Huang often answered basic questions with \"I do not recall\" or \"I don't know,\" including how many chips Nvidia sold to Megaspeed and what due diligence it did. Committee readouts also said Huang could not recall whether he held a security clearance. TechCrunch reports that he pointed to General Counsel Tim Teter as responsible for export compliance."
    ],
    "whyItMatters": [
-    "The testimony tests Huang's long-held argument that selling chips to China, within limits, is the best way to keep the US ahead in AI. In his statement he warned that restricting US suppliers could give Huawei a protected home market. He also conceded that not every sale should be permitted and that national security must set the boundaries.",
-    "Critics say the answers undercut Nvidia's compliance claims. House China committee chair John Moolenaar called Huang 'naive' and said the testimony showed Nvidia does not take national security seriously. Chris McGuire of the Council on Foreign Relations noted Huang told Bloomberg in October that Nvidia had 'counted every' Megaspeed deployment, yet could not give Congress a number. Reuters reported Megaspeed recorded $13.3 billion in contracts for controlled Nvidia hardware.",
-    "The political stakes are bipartisan, according to The Verge. House Democrats and Senate Minority Leader Chuck Schumer are pressing the issue, and some Republicans have voiced skepticism about Huang's return and the alleged pressure campaign by President Trump on his behalf. Nvidia has said it is adding chief compliance and chief security officers and requiring non-US neocloud customers to use its Fleet Intelligence monitoring software."
+    "The testimony sits on top of an unresolved factual question: how many advanced Nvidia chips reached China. TechCrunch notes that Huang said in 2025 there was \"no evidence of any AI chip diversion\" and told Bloomberg in October that Nvidia had \"counted every one\" of Megaspeed's deployments. Chris McGuire of the Council on Foreign Relations said both statements cannot be true. Reuters reports Megaspeed recorded $13.3 billion in contracts for export-controlled Nvidia hardware.",
+    "The politics are also unsettled. Rep. Ro Khanna says Huang admitted Vice President JD Vance called Nvidia's board to push for his return, and Trump has publicly backed him. Coverage says Democrats, including Chuck Schumer, and some Republicans remain skeptical. Huang's policy case, that selling to China with limits keeps American technology the global standard, is now tied to questions about his own judgment and Nvidia's compliance."
    ],
    "whatToWatch": [
-    "Nvidia General Counsel Tim Teter is scheduled for closed-door questioning Wednesday. Huang repeatedly named Teter as responsible for export compliance, customer due diligence and government liaison, so his answers may differ from Huang's. A transcript of Huang's session had not yet been released.",
-    "On Thursday Huang faces the Senate Banking Committee in a public hearing. The central open question, in McGuire's framing, is how many advanced Nvidia chips China obtained and how badly national security was compromised."
+    "Teter faces closed-door questioning from the same House committees on Wednesday, and Huang appears before the Senate Banking Committee in public on Thursday. Whether Huang can supply the Megaspeed chip figures that he did not provide in the House session is the central open question.",
+    "Nvidia has said it is creating chief compliance officer and chief security officer roles and will require non-U.S. neocloud customers to use its Fleet Intelligence monitoring software. The Justice Department's investigation into Megaspeed is continuing."
    ],
    "pullQuote": {
-    "text": "These answers show one of America's most important companies is led by a CEO with no understanding of how the products his company makes are a target of Chinese espionage",
-    "by": "John Moolenaar, House Select Committee on China Chair"
+    "text": "Restricting U.S. suppliers can give companies such as Huawei a protected home market to build scale, develop technologies and standards that compete with ours, and expand Chinese influence around the world",
+    "by": "Jensen Huang, Nvidia CEO"
    }
   }
  },
@@ -246,34 +246,37 @@
   "storyId": "0f95fa92ee4c",
   "itemIds": [
    "0f95fa92ee4c",
-   "f51f5f4dfa94"
+   "f51f5f4dfa94",
+   "c41741ad761b"
   ],
-  "writtenAt": "2026-12-04T23:58:43.566Z",
-  "headline": "OpenAI reportedly misses revenue targets, hitting tech stocks and its funding round",
-  "dek": "OpenAI ended November with $50bn in annualised revenue, flat for two months and nearly a fifth below its Q4 forecast, the WSJ reports, as Asian tech stocks fell and the FT reports its fundraising is struggling.",
+  "writtenAt": "2026-12-05T14:29:43.881Z",
+  "headline": "OpenAI reportedly misses revenue targets at $50bn annualised, triggering tech sell-off",
+  "dek": "The Wall Street Journal reports OpenAI ended November at about $50bn annualised revenue, flat for two months and nearly a fifth below forecast, as Kospi fell 5.2% and Nikkei 2.7%.",
   "keyPoints": [
-   "The WSJ reports OpenAI's annualised revenue was $50bn at end of November, roughly flat since September and almost a fifth below its internal fourth-quarter forecast, largely due to a weak GPT-6.2 debut.",
-   "South Korea's Kospi fell 5.2% and Japan's Nikkei 2.7% on the news; the FTSE 100 avoided the sell-off, with fewer AI-exposed stocks.",
-   "The FT reports OpenAI is struggling to close a $20bn round after cutting its target from $30bn at a valuation above $1.4tn; the Guardian says the target valuation is now $1.25tn.",
-   "OpenAI's advertising in ChatGPT has reached $3bn in annualised revenue. A spokesperson said the business is 'scaling rapidly'.",
-   "The FT says OpenAI posted $13.5bn in operating losses last quarter, more than Anthropic's lifetime operating losses."
+   "OpenAI ended November with about $50bn in annualised revenue, roughly flat since two months earlier and almost a fifth below its internal fourth-quarter forecast, per the WSJ.",
+   "The WSJ attributes the shortfall mostly to the lacklustre debut of GPT-6.2; OpenAI says it is early in realising the technology's potential.",
+   "South Korea's Kospi fell 5.2% and Japan's Nikkei 2.7%; the FTSE 100 avoided the sell-off, with fewer stocks directly exposed to AI.",
+   "OpenAI says ChatGPT advertising hit $3bn annualised, but CFO Sarah Friar said that figure was extrapolated from a single day, Cyber Monday.",
+   "The FT reports OpenAI is struggling to close a $20bn round, after cutting its target from $30bn amid weak investor demand."
   ],
-  "context": "OpenAI has long been the bellwether for AI demand, partly because it is a major customer of chipmakers such as Nvidia and Oracle. In October it told investors its projected revenue was about $20bn lower than previously indicated. Rival Anthropic has since listed on the stock market, sharpening comparisons between the two.",
-  "whatsNext": "Watch whether OpenAI closes its reduced funding round and at what valuation, and whether its fourth-quarter revenue recovers.",
+  "context": "OpenAI has long been treated as a bellwether for AI demand, partly because it is a leading customer of chip and cloud firms such as Nvidia and Oracle. In October it told investors to expect about $20bn less in projected revenue than previously indicated. Rival Anthropic's recent stock market debut has sharpened comparisons between the two companies.",
+  "whatsNext": "Watch whether OpenAI can close its scaled-back funding round and whether it returns to plans for a public listing, which would force it to disclose its financials.",
   "article": {
    "whatHappened": [
-    "OpenAI is missing its internal revenue targets, according to the Wall Street Journal, as reported by the Guardian. The company has struggled to grow sales since September and is behind plan for the final three months of the year, mostly because of the lacklustre debut of its latest model, GPT-6.2.",
-    "OpenAI ended November with annualised revenue of $50bn. That is roughly where it stood two months earlier and almost a fifth below the company's internal forecast for the quarter. An OpenAI spokesperson said the company is still in the early stages of realising the technology's economic potential, and pointed to a fast-growing advertising business and new opportunities in cybersecurity.",
-    "The report fed a wider sell-off. South Korea's tech-heavy Kospi fell 5.2% and Japan's Nikkei slid 2.7%, while London's FTSE 100 avoided the losses because it holds fewer stocks directly exposed to AI.",
-    "Separately, the Financial Times reports that OpenAI has struggled to close a $20bn funding round even after lowering its goal. It had originally sought $30bn at a valuation above $1.4tn. Investors are reportedly frustrated by opaque financials and concerned about the company's cash burn."
+    "OpenAI is missing its internal revenue targets, according to a Wall Street Journal report summarised by the Guardian and TechCrunch. The company ended November with annualised revenue of about $50bn, roughly the same as two months earlier and almost a fifth below its own forecast for the fourth quarter.",
+    "The WSJ attributes the shortfall mostly to the lacklustre debut of GPT-6.2, which OpenAI released on November 17. TechCrunch notes that the lack of an immediate revenue bump could suggest the new models have not taken off as quickly as the lab hoped.",
+    "The report fed a wider sell-off in tech stocks. South Korea's tech-heavy Kospi fell 5.2% and Japan's Nikkei slid 2.7%. London's FTSE 100 avoided the drop because it has fewer stocks directly exposed to AI.",
+    "An OpenAI spokesperson said the company is still in the very early stages of realising the technology's economic potential, and pointed to a fast-scaling advertising business and new opportunities in areas such as cybersecurity."
    ],
    "whyItMatters": [
-    "OpenAI is treated as a bellwether for the health of the AI industry, in part because it is a leading customer of Nvidia and Oracle. Weak growth at the company therefore raises questions well beyond its own balance sheet. In October it had already cut its projected revenue by about $20bn relative to what it had told investors.",
-    "The comparison with Anthropic is unfavourable. Anthropic listed last month, closing its first day at a $1.3tn valuation, and the FT says it raised a record $81bn after going public. One investor in both companies told the FT that the biggest loser from Anthropic's IPO is OpenAI. The FT also says OpenAI posted $13.5bn in operating losses last quarter and has lost ground in the enterprise market, where Anthropic's coding tools and agents are strong.",
-    "There are mitigating factors. OpenAI says it holds more than $130bn on its balance sheet, and its ChatGPT advertising has reached $3bn in annualised revenue. Futurism notes that the downturn is industry-wide, driven by worries over spending and possible regulation after the Democratic midterm wins. Annualised figures are also a flattering metric, which critics say adds to investor scepticism."
+    "OpenAI's results are read as a gauge of the broader AI trade because it is a major customer of Nvidia and Oracle. Slowing growth raises questions about whether demand can justify the spending on chips and data centres. In October, OpenAI had already told investors to expect about $20bn less in projected revenue than it had previously indicated.",
+    "Fundraising looks harder too. The Financial Times, as relayed by Futurism, reports OpenAI is struggling to close a $20bn round after cutting its target from $30bn, with investors frustrated by opaque financials and a fast cash burn. The FT says OpenAI posted $13.5bn in operating losses last quarter. Guardian coverage says the company has also lowered its target valuation to $1.25tn.",
+    "The comparison with Anthropic is unflattering. Anthropic went public last month and, per the FT, raised a record $81bn. One investor in both companies told the FT that OpenAI is the biggest loser from that IPO.",
+    "The advertising numbers need caution. TechCrunch notes that Sarah Friar's $3bn run-rate figure came from one day, Cyber Monday, and she herself said not to oversell it. TechCrunch also reports a billing error at the GPT-6.2 launch that wrongly discounted usage, which OpenAI fixed. Users will now hit limits faster, which could lift paid upgrades, though that is TechCrunch's inference."
    ],
    "whatToWatch": [
-    "The key questions are whether OpenAI completes its funding round at the reduced valuation of $1.25tn and whether fourth-quarter revenue recovers. Investors have also asked for clearer financial disclosure, which the coverage suggests is a sticking point."
+    "OpenAI has more than $130bn on its balance sheet, per the WSJ, so near-term liquidity is not the issue. The questions are whether the scaled-back round closes and whether growth recovers enough to support a return to IPO plans.",
+    "TechCrunch expects the company to wait for a stronger growth story before going public, particularly as its disclosures are expected to show substantial debt and data-centre commitments."
    ],
    "pullQuote": {
     "text": "We are still in the very early stages of realising the economic potential of this technology",
@@ -746,6 +749,45 @@
    "pullQuote": {
     "text": "It is an amazing moment in the history of mathematics",
     "by": "Timothy Gowers, University of Cambridge mathematician"
+   }
+  }
+ },
+ "4087016f96fa": {
+  "storyId": "4087016f96fa",
+  "itemIds": [
+   "4087016f96fa",
+   "adf0b0fa9efb"
+  ],
+  "writtenAt": "2026-12-05T14:29:32.945Z",
+  "headline": "OpenAI posts papers claiming to disprove the smooth four-dimensional Poincaré conjecture",
+  "dek": "OpenAI-published papers on GitHub claim to construct exotic smooth homotopy four-spheres using skein lasagna modules and framed Khovanov homology, a result that has not been independently verified in the coverage.",
+  "keyPoints": [
+   "OpenAI papers on GitHub claim to construct smooth homotopy four-spheres that disprove the smooth four-dimensional Poincaré conjecture.",
+   "Each example uses surfaces made of j pairs of parallel torus copies with opposite orientations; these give linearly independent classes in the rational skein lasagna module as j varies.",
+   "The paper says every handle decomposition of each example needs both one- and three-handles, using gluing theory for framed Khovanov homology.",
+   "Removing an open coordinate ball yields an exotic compact four-ball that, per the paper, cannot embed smoothly in the standard four-sphere.",
+   "Both obstructions are said to persist under connected sum with any smooth homotopy four-sphere. The coverage reports no outside verification."
+  ],
+  "context": "The smooth four-dimensional Poincaré conjecture asks whether every smooth manifold homotopy equivalent to the four-sphere is diffeomorphic to it. It has been one of the main open problems in low-dimensional topology, unlike the higher-dimensional cases and the three-dimensional case, which were settled earlier. Skein lasagna modules, built from Khovanov homology, are a relatively recent invariant used to tell smooth four-manifolds apart.",
+  "whatsNext": "Watch for scrutiny from topologists and any independent check or formal review of the proof, since the coverage reports none yet.",
+  "article": {
+   "whatHappened": [
+    "OpenAI has published papers on GitHub that claim to disprove the smooth four-dimensional Poincaré conjecture. The main paper says it constructs smooth homotopy four-spheres that are not diffeomorphic to the standard one, so-called exotic four-spheres. The material is labeled as a December 4, 2026 edition, and a PDF of the result is linked from a separate listing.",
+    "The construction is based on surfaces formed by j pairs of parallel copies of a fixed torus, with opposite orientations within each pair. According to the paper, as j ranges over the nonnegative integers, these surfaces represent linearly independent classes in the rational skein lasagna module. On the standard sphere, by contrast, the empty surface spans that module, which is what separates the examples from the standard sphere.",
+    "The paper also uses gluing theory for framed Khovanov homology to argue that every handle decomposition of each example requires both one-handles and three-handles. It says that removing an open coordinate ball gives an exotic compact four-ball that cannot embed smoothly in the standard four-sphere, and that both obstructions persist under connected sum with any smooth homotopy four-sphere. The repository also includes the LaTeX source and bibliography, with instructions to rebuild the PDF using pdfLaTeX through latexmk."
+   ],
+   "whyItMatters": [
+    "If correct, the result would settle one of the best-known open questions in four-dimensional topology. Four dimensions are unusual because smooth and topological structures diverge sharply, and whether the four-sphere has a unique smooth structure has remained unresolved. An exotic four-sphere would be a significant discovery in the field.",
+    "The source is also notable. The coverage describes papers published by OpenAI, not by an academic group, and it gives no detail on how the work was produced or checked. That is an open question here, and nothing in the material says what role AI systems played, so it would be a mistake to infer one.",
+    "A claim of this size depends on verification by specialists. The tools named, skein lasagna modules and framed Khovanov homology, are specialized, so careful expert review will probably take time."
+   ],
+   "whatToWatch": [
+    "The next step is response from topologists who work on Khovanov homology and smooth four-manifolds, including any independent checks of the linear independence argument and the handle-decomposition claims.",
+    "It is also unclear whether the papers will be submitted to a journal or posted to a preprint server. The coverage mentions neither, and says nothing about outside confirmation."
+   ],
+   "pullQuote": {
+    "text": "The paper constructs smooth homotopy four-spheres that disprove the smooth four-dimensional Poincaré conjecture.",
+    "by": "OpenAI"
    }
   }
  },

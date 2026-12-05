@@ -4097,5 +4097,188 @@
    "Google Cloud"
   ],
   "storyId": "fd55e5d2d0fc"
+ },
+ {
+  "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+  "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T22:12:40.000Z",
+  "score": 203,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50767641",
+  "id": "0b74c056464b",
+  "fetchedAt": "2026-12-05T14:29:09.537Z",
+  "enrichedAt": "2026-12-05T14:29:19.290Z",
+  "summary": "Nvidia has delayed its quarterly report, citing material weaknesses in internal controls.",
+  "whyItMatters": "A late filing at the dominant AI chip supplier raises governance questions that could ripple across the AI supply chain and markets.",
+  "category": "business",
+  "importance": 4,
+  "entities": [
+   "Nvidia"
+  ],
+  "imageCheckedAt": "2026-12-05T14:29:19.387Z",
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-05T01:29:08.000Z",
+  "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+  "id": "1df613d9bd9b",
+  "fetchedAt": "2026-12-05T14:29:09.537Z",
+  "enrichedAt": "2026-12-05T14:29:19.290Z",
+  "summary": "In a new SEC filing explaining its late quarterly report, Nvidia blames a problem with the \"tone at the top\" of its own leadership while a probe involving Jensen Huang continues.",
+  "whyItMatters": "Leadership and governance issues at Nvidia could affect investor confidence and the AI hardware ecosystem that depends on it.",
+  "category": "business",
+  "importance": 4,
+  "entities": [
+   "Nvidia",
+   "Jensen Huang"
+  ],
+  "imageCheckedAt": "2026-12-05T14:29:19.370Z",
+  "storyId": "00d9fb80f81b"
+ },
+ {
+  "url": "https://echo.ls/dots-cwc/",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-05T00:32:42.000Z",
+  "score": 702,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
+  "id": "2ced144ca303",
+  "fetchedAt": "2026-12-05T14:29:09.537Z",
+  "enrichedAt": "2026-12-05T14:29:19.290Z",
+  "summary": "A user describes their OpenAI Dot device making a discovery on its own without being asked.",
+  "category": "products",
+  "importance": 2,
+  "entities": [
+   "OpenAI"
+  ],
+  "storyId": "2ced144ca303"
+ },
+ {
+  "url": "https://huggingface.co/papers/2612.05210",
+  "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+  "sourceId": "hf-papers",
+  "publishedAt": "2026-12-02T19:00:00.000Z",
+  "snippet": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it. However, it treats the draft and the teacher as alternatives, ignoring that an accepted draft can still be improved and that a rejected one still carries useful information. To tackle this, we present SpecWAM, a draft-and-correct framework in which the draft and the frozen teacher …",
+  "score": 19,
+  "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05210.png",
+  "id": "383cbc0d48af",
+  "fetchedAt": "2026-12-05T14:29:09.537Z",
+  "enrichedAt": "2026-12-05T14:29:19.290Z",
+  "summary": "SpecWAM is a draft-and-correct speculative decoding framework for world action models. A cheap draft proposes each action chunk and a frozen teacher verifies and corrects it, instead of treating the two as alternatives, cutting the ten sequential denoising steps that dominate inference time.",
+  "whyItMatters": "Faster action generation brings real-time robotics policies closer to practical deployment on modest hardware.",
+  "category": "research",
+  "importance": 2,
+  "entities": [
+   "SpecWAM"
+  ],
+  "storyId": "383cbc0d48af"
+ },
+ {
+  "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+  "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-05T01:08:51.000Z",
+  "score": 97,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50769076",
+  "id": "4087016f96fa",
+  "fetchedAt": "2026-12-05T14:29:09.537Z",
+  "enrichedAt": "2026-12-05T14:29:19.290Z",
+  "summary": "OpenAI math papers claim exotic four-spheres exist and that the smooth Poincaré conjecture in four dimensions is false.",
+  "whyItMatters": "If the results hold, an AI lab would have contributed to a landmark open problem in topology, a major milestone for AI in mathematics.",
+  "category": "research",
+  "importance": 5,
+  "entities": [
+   "OpenAI"
+  ],
+  "image": "https://opengraph.githubassets.com/711112278c68ddc2a2637d1da39c30d6e51264c0998bf9c173fdc610a9b0beab/openai/math",
+  "imageCheckedAt": "2026-12-05T14:29:19.618Z",
+  "storyId": "4087016f96fa"
+ },
+ {
+  "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+  "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-04T22:01:24.000Z",
+  "score": 220,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
+  "id": "6359d7780e5a",
+  "fetchedAt": "2026-12-05T14:29:09.537Z",
+  "enrichedAt": "2026-12-05T14:29:19.290Z",
+  "summary": "New Scientist reports that OpenAI's matrix multiplication paper solved a harder computer science problem than it first appeared to.",
+  "whyItMatters": "It points to AI systems producing real algorithmic and mathematical results, not just benchmark gains.",
+  "category": "research",
+  "importance": 3,
+  "entities": [
+   "OpenAI"
+  ],
+  "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
+  "imageCheckedAt": "2026-12-05T14:29:20.096Z",
+  "storyId": "6359d7780e5a"
+ },
+ {
+  "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+  "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+  "sourceId": "latent-space",
+  "publishedAt": "2026-12-05T02:53:58.000Z",
+  "snippet": "December 4, 2026 — Is this loss?",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,width=1024,quality=80,onerror=redirect/uploads/asset/file/684f6e85-b5bf-444f-983b-05c7bbc70748/HYt8flGa8AAaHvI.jpeg?t=1796424776",
+  "id": "a44dfd924a6c",
+  "fetchedAt": "2026-12-05T14:29:09.537Z",
+  "enrichedAt": "2026-12-05T14:29:19.290Z",
+  "summary": "Latent Space's AINews roundup says Anthropic has joined OpenAI and MAI in showing its pretraining scaling curve.",
+  "whyItMatters": "More labs publishing pretraining curves gives outsiders a better read on whether scaling gains are continuing.",
+  "category": "models",
+  "importance": 2,
+  "entities": [
+   "Anthropic",
+   "OpenAI",
+   "MAI"
+  ],
+  "storyId": "a44dfd924a6c"
+ },
+ {
+  "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+  "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+  "sourceId": "hn",
+  "publishedAt": "2026-12-05T01:56:13.000Z",
+  "score": 223,
+  "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
+  "id": "adf0b0fa9efb",
+  "fetchedAt": "2026-12-05T14:29:09.537Z",
+  "enrichedAt": "2026-12-05T14:29:19.290Z",
+  "summary": "OpenAI published a paper claiming to disprove the smooth four-dimensional Poincaré conjecture.",
+  "whyItMatters": "A resolution of this long-standing problem would be a historic result for AI-assisted mathematics.",
+  "category": "research",
+  "importance": 5,
+  "entities": [
+   "OpenAI"
+  ],
+  "image": "https://opengraph.githubassets.com/711112278c68ddc2a2637d1da39c30d6e51264c0998bf9c173fdc610a9b0beab/openai/math",
+  "imageCheckedAt": "2026-12-05T14:29:19.724Z",
+  "storyId": "4087016f96fa"
+ },
+ {
+  "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "sourceId": "techcrunch",
+  "publishedAt": "2026-12-05T00:14:47.000Z",
+  "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+  "id": "c41741ad761b",
+  "fetchedAt": "2026-12-05T14:29:09.537Z",
+  "enrichedAt": "2026-12-05T14:29:19.290Z",
+  "summary": "OpenAI's annualized revenue reportedly sits around $50B, stagnant for the quarter. The company cited a billing issue with its two new frontier models and said ad revenue may be improving.",
+  "whyItMatters": "Flat revenue at the leading lab signals that growth may be slowing or lumpy, which matters for the AI spending outlook.",
+  "category": "business",
+  "importance": 4,
+  "entities": [
+   "OpenAI"
+  ],
+  "imageCheckedAt": "2026-12-05T14:29:19.365Z",
+  "storyId": "0f95fa92ee4c"
  }
 ]
